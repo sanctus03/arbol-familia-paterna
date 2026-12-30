@@ -209,7 +209,7 @@ window.FAMILIA = {
     "guiaisora"
    ],
    "notaVida": "Murió antes de 1954; falta la fecha exacta.",
-   "historia": "Una maestra de Guía de Isora, {{maria-catalina-hernandez|María Hernández Jorge}}, tuvo siete hijos con {{agustin-gonzalez|Agustín González Hernández}}. Entre ellos hubo una Dalmacia y un Agustín. Encajan el nombre, los dos apellidos, el pueblo y el hermano. Falta la partida que lo cierre. Si es ella, nació antes de octubre de 1891, cuando murió su madre. Dos árboles dicen que nació en 1863, pero ese es el año de su hermano mayor. Su muerte sale en 1939 o en 1950. El periódico que contó su boda, en 1913, la llama «bella y simpática señorita».",
+   "historia": "Una maestra de Guía de Isora, {{maria-catalina-hernandez|María Hernández Jorge}}, tuvo siete hijos con {{agustin-gonzalez|Agustín González Hernández}}. Entre ellos hubo una Dalmacia y un {{agustin-gonzalez-hijo|Agustín}}. Encajan el nombre, los dos apellidos, el pueblo y el hermano. Falta la partida que lo cierre. Si es ella, nació antes de octubre de 1891, cuando murió su madre. Dos árboles dicen que nació en 1863, pero ese es el año de su hermano mayor, {{jose-gonzalez-hernandez|José}}. Su muerte sale en 1939 o en 1950. El periódico que contó su boda, en 1913, la llama «bella y simpática señorita».",
    "estados": {
     "pareja": [
      "confirmado por documento",
@@ -433,6 +433,8 @@ window.FAMILIA = {
    "ap1": "González",
    "ap2": "Hernández",
    "sexo": "h",
+   "padre": "jose-gonzalez-trujillo",
+   "madre": "antonia-hernandez-diaz",
    "pareja": "maria-catalina-hernandez",
    "vida": "fallecido",
    "base": [
@@ -458,6 +460,10 @@ window.FAMILIA = {
      "isora"
     ],
     "segundo apellido": [
+     "probable",
+     "isora"
+    ],
+    "padres": [
      "probable",
      "isora"
     ],
@@ -1716,6 +1722,8 @@ window.FAMILIA = {
    "ap2": "Jorge",
    "apellidos": "Hernández y Jorge",
    "pareja": "agustin-gonzalez",
+   "padre": "miguel-hernandez-martel",
+   "madre": "maria-ignacia-jorge",
    "enlace": "probable",
    "nac": {
     "fecha": "1839-10-29",
@@ -1733,6 +1741,538 @@ window.FAMILIA = {
     "texto": "Maestra de la escuela de niñas de Guía de Isora durante 25 años"
    },
    "historia": "Fue la primera maestra nacida en Guía de Isora. Empezó en Adeje en 1863 y desde 1866 llevó la escuela de niñas de su pueblo. En 1882 el Ayuntamiento le debía 1.464 pesetas y media. Tuvo siete hijos. Murió de tuberculosis. Dos árboles la llaman María Catalina; el estudio que cita su bautismo dice María Claudina de la Luz."
+  },
+  {
+   "id": "jose-gonzalez-trujillo",
+   "nombre": "José",
+   "sexo": "h",
+   "ap1": "González",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "isoranos"
+   ],
+   "ap2": "Trujillo",
+   "apellidos": "González y Trujillo",
+   "pareja": "antonia-hernandez-diaz",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "guiaisora"
+   ],
+   "oficio": {
+    "texto": "Propietario"
+   },
+   "historia": "Él y su mujer reservaron unos bienes para que su hijo {{vicente-gonzalez-hernandez|Vicente}} pudiera ser cura. En el siglo XVIII hubo en Guía otros González Trujillo, militares y alcaldes. No sabemos si eran sus antepasados."
+  },
+  {
+   "id": "antonia-hernandez-diaz",
+   "nombre": "Antonia María",
+   "sexo": "m",
+   "ap1": "Hernández",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "isoranos"
+   ],
+   "ap2": "Díaz",
+   "apellidos": "Hernández y Díaz",
+   "pareja": "jose-gonzalez-trujillo",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "guiaisora"
+   ],
+   "oficio": {
+    "texto": "Propietaria"
+   }
+  },
+  {
+   "id": "vicente-gonzalez-hernandez",
+   "nombre": "Vicente",
+   "sexo": "h",
+   "ap1": "González",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "isoranos"
+   ],
+   "ap2": "Hernández",
+   "apellidos": "González y Hernández",
+   "padre": "jose-gonzalez-trujillo",
+   "madre": "antonia-hernandez-diaz",
+   "enlace": "probable",
+   "nac": {
+    "fecha": "1834-10-09",
+    "lugar": "guiaisora"
+   },
+   "def": {
+    "fecha": "1898-05-27",
+    "lugar": "tenerife"
+   },
+   "lugares": [
+    "gomera"
+   ],
+   "oficio": {
+    "texto": "Cura. Capellán de coro de la catedral de La Laguna"
+   },
+   "historia": "Se ordenó en 1862. Fue cura de Alajeró y de Chipude, en La Gomera. Después vivió en La Laguna, donde murió."
+  },
+  {
+   "id": "miguel-hernandez-martel",
+   "nombre": "Miguel",
+   "sexo": "h",
+   "ap1": "Hernández Martel",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "isoranos"
+   ],
+   "ap2": "González",
+   "apellidos": "Hernández Martel y González",
+   "pareja": "maria-ignacia-jorge",
+   "padre": "miguel-hernandez-isora",
+   "madre": "maria-gonzalez-martel",
+   "enlace": "probable",
+   "nac": {
+    "fecha": "1810",
+    "lugar": "guiaisora",
+    "aprox": true
+   },
+   "def": {
+    "fecha": "1883-07-12",
+    "lugar": "guiaisora"
+   },
+   "boda": {
+    "fecha": "1836",
+    "lugar": "adeje"
+   },
+   "oficio": {
+    "texto": "Propietario"
+   },
+   "historia": "Vivía en la calle Nueva de Guía de Isora. Murió con 73 años. Tuvo nueve hijos.",
+   "estados": {
+    "padres": [
+     "probable",
+     "jorge"
+    ]
+   }
+  },
+  {
+   "id": "maria-ignacia-jorge",
+   "nombre": "María Ignacia",
+   "sexo": "m",
+   "ap1": "Jorge",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "isoranos"
+   ],
+   "ap2": "Brito",
+   "apellidos": "Jorge y Brito",
+   "pareja": "miguel-hernandez-martel",
+   "padre": "jose-jorge-acevedo",
+   "madre": "rosario-brito",
+   "enlace": "probable",
+   "nac": {
+    "fecha": "1811",
+    "lugar": "adeje",
+    "estado": "probable",
+    "fuente": "jorge"
+   },
+   "def": {
+    "fecha": "1885-01-08",
+    "lugar": "guiaisora"
+   },
+   "boda": {
+    "fecha": "1836",
+    "lugar": "adeje",
+    "estado": "probable",
+    "fuente": "jorge"
+   },
+   "oficio": {
+    "texto": "Propietaria"
+   }
+  },
+  {
+   "id": "jose-gonzalez-hernandez",
+   "nombre": "José",
+   "sexo": "h",
+   "ap1": "González",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "isoranos"
+   ],
+   "ap2": "Hernández",
+   "apellidos": "González y Hernández",
+   "padre": "agustin-gonzalez",
+   "madre": "maria-catalina-hernandez",
+   "enlace": "probable",
+   "nac": {
+    "fecha": "1863-05-05",
+    "lugar": "guiaisora"
+   },
+   "def": {
+    "fecha": "1892-10-02",
+    "lugar": "guiaisora"
+   },
+   "lugares": [
+    "vallehermoso"
+   ],
+   "oficio": {
+    "texto": "Maestro"
+   },
+   "historia": "Estudió en el seminario y después se hizo maestro. Dio clase en Vallehermoso, en La Gomera. Murió de tuberculosis con 29 años, un año después que su madre."
+  },
+  {
+   "id": "maria-gonzalez-hernandez",
+   "nombre": "María",
+   "sexo": "m",
+   "ap1": "González",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "isoranos"
+   ],
+   "ap2": "Hernández",
+   "apellidos": "González y Hernández",
+   "padre": "agustin-gonzalez",
+   "madre": "maria-catalina-hernandez",
+   "enlace": "probable",
+   "nac": {
+    "fecha": "1874"
+   },
+   "def": {
+    "fecha": "1908"
+   },
+   "oficio": {
+    "texto": "Maestra"
+   }
+  },
+  {
+   "id": "maximina-gonzalez-hernandez",
+   "nombre": "Maximina",
+   "sexo": "m",
+   "ap1": "González",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "isora"
+   ],
+   "ap2": "Hernández",
+   "apellidos": "González y Hernández",
+   "padre": "agustin-gonzalez",
+   "madre": "maria-catalina-hernandez",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "domingo-gonzalez-hernandez",
+   "nombre": "Domingo",
+   "sexo": "h",
+   "ap1": "González",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "isora"
+   ],
+   "ap2": "Hernández",
+   "apellidos": "González y Hernández",
+   "padre": "agustin-gonzalez",
+   "madre": "maria-catalina-hernandez",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "agustin-gonzalez-hijo",
+   "nombre": "Agustín",
+   "sexo": "h",
+   "ap1": "González",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "isora"
+   ],
+   "ap2": "Hernández",
+   "apellidos": "González y Hernández",
+   "padre": "agustin-gonzalez",
+   "madre": "maria-catalina-hernandez",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "En septiembre de 1913 acompañó a {{dalmacia-gonzalez|Dalmacia}} y a {{miguel-mora|Miguel}} a Vallehermoso, recién casados. El periódico lo llama «hermano político» de Miguel.",
+   "estados": {
+    "septiembre de 1913": [
+     "confirmado por documento",
+     "laprensa"
+    ]
+   }
+  },
+  {
+   "id": "maria-ignacia-gonzalez",
+   "nombre": "María Ignacia",
+   "sexo": "m",
+   "ap1": "González",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "isora"
+   ],
+   "ap2": "Hernández",
+   "apellidos": "González y Hernández",
+   "padre": "agustin-gonzalez",
+   "madre": "maria-catalina-hernandez",
+   "enlace": "probable",
+   "notaVida": "Murió antes de octubre de 1891, sin hijos."
+  },
+  {
+   "id": "miguel-hernandez-isora",
+   "nombre": "Miguel",
+   "sexo": "h",
+   "ap1": "Hernández",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "jorge"
+   ],
+   "pareja": "maria-gonzalez-martel",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "maria-gonzalez-martel",
+   "nombre": "María",
+   "sexo": "m",
+   "ap1": "González",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "jorge"
+   ],
+   "ap2": "Martel",
+   "apellidos": "González y Martel",
+   "pareja": "miguel-hernandez-isora",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "jose-jorge-acevedo",
+   "nombre": "José",
+   "sexo": "h",
+   "ap1": "Jorge",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "jorge"
+   ],
+   "ap2": "Acevedo",
+   "apellidos": "Jorge y Acevedo",
+   "pareja": "rosario-brito",
+   "padre": "pedro-jorge-castellano",
+   "madre": "antonia-acevedo",
+   "enlace": "probable",
+   "nac": {
+    "fecha": "1772-01-06",
+    "lugar": "adeje"
+   },
+   "def": {
+    "fecha": "1834-03-20",
+    "lugar": "adeje"
+   },
+   "boda": {
+    "fecha": "1806-02-23",
+    "lugar": "adeje"
+   },
+   "oficio": {
+    "texto": "Teniente de Milicias. Comandante de armas y alcalde de Adeje"
+   },
+   "historia": "De joven fue soldado en la guerra contra Francia. Lo apresaron en el mar y pasó meses prisionero en ese país. Sirvió 44 años en las Milicias. Antes estuvo casado con Isabel Casañas de Torres, desde 1800. {{rosario-brito|María del Rosario}} era prima suya."
+  },
+  {
+   "id": "rosario-brito",
+   "nombre": "María del Rosario",
+   "sexo": "m",
+   "ap1": "Brito",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "jorge"
+   ],
+   "ap2": "Casañas",
+   "apellidos": "Brito y Casañas",
+   "pareja": "jose-jorge-acevedo",
+   "padre": "gabriel-brito",
+   "madre": "francisca-casanas",
+   "enlace": "probable",
+   "nac": {
+    "fecha": "1784-10-10",
+    "lugar": "adeje"
+   },
+   "def": {
+    "fecha": "1855-01-16",
+    "lugar": "adeje"
+   },
+   "boda": {
+    "fecha": "1806-02-23",
+    "lugar": "adeje"
+   }
+  },
+  {
+   "id": "pedro-jorge-castellano",
+   "nombre": "Pedro",
+   "sexo": "h",
+   "ap1": "Jorge",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "jorge"
+   ],
+   "ap2": "Castellano",
+   "apellidos": "Jorge y Castellano",
+   "pareja": "antonia-acevedo",
+   "padre": "pedro-jorge",
+   "madre": "ursula-castellano",
+   "enlace": "probable",
+   "nac": {
+    "fecha": "1742",
+    "lugar": "adeje",
+    "aprox": true
+   },
+   "def": {
+    "fecha": "1818-06-03",
+    "lugar": "adeje"
+   },
+   "oficio": {
+    "texto": "Albañil"
+   },
+   "historia": "En 1779 vivía en la casa 52 de Adeje con su mujer y cuatro hijos. Tenían una vaca, una burra y un cochino."
+  },
+  {
+   "id": "antonia-acevedo",
+   "nombre": "Antonia Francisca",
+   "sexo": "m",
+   "ap1": "Acevedo",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "jorge"
+   ],
+   "ap2": "Alayón",
+   "apellidos": "Acevedo y Alayón",
+   "pareja": "pedro-jorge-castellano",
+   "padre": "bernardo-acevedo",
+   "madre": "isabel-alayon",
+   "enlace": "probable",
+   "nac": {
+    "fecha": "1744",
+    "lugar": "adeje",
+    "aprox": true
+   },
+   "historia": "En 1779 tenía 35 años. Tejía y cosía."
+  },
+  {
+   "id": "gabriel-brito",
+   "nombre": "Gabriel",
+   "sexo": "h",
+   "ap1": "Brito",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "jorge"
+   ],
+   "ap2": "Fernández de Herrera",
+   "apellidos": "Brito y Fernández de Herrera",
+   "pareja": "francisca-casanas",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "vallehermoso",
+    "adeje"
+   ],
+   "historia": "Era de Vallehermoso, en La Gomera. Algún papel dice que nació en San Sebastián de La Gomera."
+  },
+  {
+   "id": "francisca-casanas",
+   "nombre": "Francisca de la Concepción",
+   "sexo": "m",
+   "ap1": "Casañas",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "jorge"
+   ],
+   "pareja": "gabriel-brito",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "adeje"
+   ]
+  },
+  {
+   "id": "pedro-jorge",
+   "nombre": "Pedro",
+   "sexo": "h",
+   "ap1": "Jorge",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "jorge"
+   ],
+   "pareja": "ursula-castellano",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Era de Garachico, en Tenerife."
+  },
+  {
+   "id": "ursula-castellano",
+   "nombre": "Úrsula",
+   "sexo": "m",
+   "ap1": "Castellano",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "jorge"
+   ],
+   "pareja": "pedro-jorge",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "adeje"
+   ]
+  },
+  {
+   "id": "bernardo-acevedo",
+   "nombre": "Bernardo",
+   "sexo": "h",
+   "ap1": "Acevedo",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "jorge"
+   ],
+   "pareja": "isabel-alayon",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "adeje"
+   ]
+  },
+  {
+   "id": "isabel-alayon",
+   "nombre": "Isabel",
+   "sexo": "m",
+   "ap1": "Alayón",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "jorge"
+   ],
+   "pareja": "bernardo-acevedo",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "adeje"
+   ]
   }
  ],
  "documentos": [
@@ -2606,6 +3146,50 @@ window.FAMILIA = {
    ]
   },
   {
+   "id": "familia-isora",
+   "anio": 1834,
+   "fecha": "De 1742 a 1908",
+   "titulo": "La familia de Dalmacia en Guía de Isora y Adeje",
+   "ramas": [
+    "r2"
+   ],
+   "personas": [
+    "jose-jorge-acevedo",
+    "rosario-brito",
+    "pedro-jorge-castellano",
+    "antonia-acevedo",
+    "gabriel-brito",
+    "francisca-casanas",
+    "pedro-jorge",
+    "ursula-castellano",
+    "bernardo-acevedo",
+    "isabel-alayon",
+    "miguel-hernandez-isora",
+    "maria-gonzalez-martel",
+    "miguel-hernandez-martel",
+    "maria-ignacia-jorge",
+    "jose-gonzalez-trujillo",
+    "antonia-hernandez-diaz",
+    "vicente-gonzalez-hernandez",
+    "jose-gonzalez-hernandez",
+    "maria-gonzalez-hernandez"
+   ],
+   "fuente": [
+    "isoranos",
+    "jorge"
+   ],
+   "que": "De dónde venían los padres de {{dalmacia-gonzalez|Dalmacia}}. Hay un teniente que fue alcalde de Adeje, un albañil, un cura y varios maestros.",
+   "procede": "Cuatro artículos de Octavio Rodríguez Delgado, que citan los libros de las parroquias. Es un resumen con palabras propias",
+   "paginas": [
+    {
+     "texto": "El teniente:\n\nJosé Jorge Acevedo nació en Adeje el 6 de enero de 1772. Era hijo de Pedro Jorge Castellano, albañil, y de Antonia Francisca Acevedo. Se casó por segunda vez el 23 de febrero de 1806, con María del Rosario Brito Casañas. Fue alcalde de Adeje. Murió el 20 de marzo de 1834.\n\nSus abuelos:\n\nPor su padre, Pedro Jorge, de Garachico, y Úrsula Castellano. Por su madre, Bernardo de Acevedo e Isabel de Alayón.\n\nSu hija:\n\nMaría Ignacia Jorge Brito se casó en Adeje en 1836 con Miguel Hernández Martel, de Guía de Isora. Tuvieron nueve hijos. Una fue la maestra María Hernández Jorge."
+    },
+    {
+     "texto": "El cura:\n\nVicente González y Hernández nació en Guía de Isora el 9 de octubre de 1834. Era hijo de José González Trujillo y de Antonia María Hernández Díaz, y hermano de Agustín. Fue cura en La Gomera y capellán de la catedral de La Laguna. Murió allí el 27 de mayo de 1898.\n\nLos hijos maestros:\n\nJosé González Hernández nació el 5 de mayo de 1863. Dio clase en Vallehermoso, en La Gomera. Murió el 2 de octubre de 1892, con 29 años.\n\nSu hermana María, nacida en 1874, también fue maestra. Murió en 1908."
+    }
+   ]
+  },
+  {
    "id": "agustin-1918",
    "anio": 1918,
    "fecha": "24 de enero de 1918",
@@ -3192,6 +3776,17 @@ window.FAMILIA = {
     ]
    },
    {
+    "titulo": "Más artículos de Octavio Rodríguez Delgado sobre Guía de Isora y Adeje",
+    "dio": "Los hermanos, los abuelos y los bisabuelos de {{dalmacia-gonzalez|Dalmacia}}, hasta los padres del albañil {{pedro-jorge-castellano|Pedro Jorge}}. Citan las partidas.",
+    "claves": [
+     "isoranos",
+     "jorge"
+    ],
+    "doc": [
+     "familia-isora"
+    ]
+   },
+   {
     "titulo": "El Progreso, de Tenerife, y Diario de la Marina, de La Habana, 1913",
     "dio": "Otras dos noticias de la boda de {{miguel-mora|Miguel}} y {{dalmacia-gonzalez|Dalmacia}}.",
     "claves": [
@@ -3418,6 +4013,8 @@ window.FAMILIA = {
   "registro1924": "registro civil de Santa Cruz de Tenerife, en El Progreso, 24 de diciembre de 1924, página 2",
   "gaceta1926": "La Gaceta de Tenerife, 11 de mayo de 1926, página 2",
   "isora": "«Doña María Hernández Jorge (1839-1891)», de Octavio Rodríguez Delgado, con las partidas de la parroquia de Guía de Isora",
+  "isoranos": "artículos de Octavio Rodríguez Delgado sobre José y Vicente González Hernández y Miguel Hernández Jorge, con las partidas de la parroquia de Guía de Isora",
+  "jorge": "«Don José Jorge Acevedo (1772-1834)», de Octavio Rodríguez Delgado, con las partidas de la parroquia de Adeje",
   "bodacanaria": "El Progreso, de Santa Cruz de Tenerife, 15 de agosto de 1913, página 2, y Diario de la Marina, de La Habana, 26 de septiembre de 1913, página 4",
   "prensa1918": "La Prensa, de Santa Cruz de Tenerife, 24 de enero de 1918, página 1",
   "castilla": "La Voz de Castilla, de Burgos, 6 de octubre de 1953, página 2",
@@ -3676,6 +4273,17 @@ window.FAMILIA = {
    "texto": "Pueblo de Tenerife donde se casaron en 1913 {{miguel-mora|Miguel Mora}} y {{dalmacia-gonzalez|Dalmacia González}}. No sale en el dibujo."
   },
   {
+   "id": "adeje",
+   "nombre": "Adeje",
+   "lat": 28.1227,
+   "lon": -16.726,
+   "ramas": [
+    "r2"
+   ],
+   "fuera": true,
+   "texto": "Pueblo de Tenerife, tierra de {{jose-jorge-acevedo|José Jorge Acevedo}}, que fue su alcalde. No sale en el dibujo."
+  },
+  {
    "id": "gomera",
    "nombre": "La Gomera",
    "lat": 28.0916,
@@ -3685,7 +4293,8 @@ window.FAMILIA = {
     34
    ],
    "ramas": [
-    "r1"
+    "r1",
+    "r2"
    ],
    "texto": "La isla de {{miguel-mora|Miguel Mora}}. La distancia es hasta San Sebastián de La Gomera."
   },
@@ -3706,7 +4315,8 @@ window.FAMILIA = {
    "lat": 28.1806,
    "lon": -17.265,
    "ramas": [
-    "r1"
+    "r1",
+    "r2"
    ],
    "fuera": true,
    "texto": "Pueblo de La Gomera, tierra de los Mora y los Roldán. Aquí nació en 1851, probablemente, {{mauricio-mora|Mauricio Mora}}. No sale en el dibujo."
@@ -3980,6 +4590,98 @@ window.FAMILIA = {
   "ana-borsone": {
    "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
    "paso": "Buscar las bodas de 1852 y 1823, que nombran a los padres."
+  },
+  "jose-gonzalez-trujillo": {
+   "donde": "Libro «Linajes isoranos», de Nelson Díaz Frías, 2012",
+   "paso": "Buscar a los González Trujillo y a los Hernández Martel, y ver si dice con quién se casó {{dalmacia-gonzalez|Dalmacia}}."
+  },
+  "antonia-hernandez-diaz": {
+   "donde": "Libro «Linajes isoranos», de Nelson Díaz Frías, 2012",
+   "paso": "Buscar a los González Trujillo y a los Hernández Martel, y ver si dice con quién se casó {{dalmacia-gonzalez|Dalmacia}}."
+  },
+  "vicente-gonzalez-hernandez": {
+   "donde": "Libro «Linajes isoranos», de Nelson Díaz Frías, 2012",
+   "paso": "Buscar a los González Trujillo y a los Hernández Martel, y ver si dice con quién se casó {{dalmacia-gonzalez|Dalmacia}}."
+  },
+  "miguel-hernandez-martel": {
+   "donde": "Libro «Linajes isoranos», de Nelson Díaz Frías, 2012",
+   "paso": "Buscar a los González Trujillo y a los Hernández Martel, y ver si dice con quién se casó {{dalmacia-gonzalez|Dalmacia}}."
+  },
+  "maria-ignacia-jorge": {
+   "donde": "Libro «Linajes isoranos», de Nelson Díaz Frías, 2012",
+   "paso": "Buscar a los González Trujillo y a los Hernández Martel, y ver si dice con quién se casó {{dalmacia-gonzalez|Dalmacia}}."
+  },
+  "miguel-hernandez-isora": {
+   "donde": "Libro «Linajes isoranos», de Nelson Díaz Frías, 2012",
+   "paso": "Buscar a los González Trujillo y a los Hernández Martel, y ver si dice con quién se casó {{dalmacia-gonzalez|Dalmacia}}."
+  },
+  "maria-gonzalez-martel": {
+   "donde": "Libro «Linajes isoranos», de Nelson Díaz Frías, 2012",
+   "paso": "Buscar a los González Trujillo y a los Hernández Martel, y ver si dice con quién se casó {{dalmacia-gonzalez|Dalmacia}}."
+  },
+  "jose-gonzalez-hernandez": {
+   "donde": "Libro «Linajes isoranos», de Nelson Díaz Frías, 2012",
+   "paso": "Buscar a los González Trujillo y a los Hernández Martel, y ver si dice con quién se casó {{dalmacia-gonzalez|Dalmacia}}."
+  },
+  "maria-gonzalez-hernandez": {
+   "donde": "Libro «Linajes isoranos», de Nelson Díaz Frías, 2012",
+   "paso": "Buscar a los González Trujillo y a los Hernández Martel, y ver si dice con quién se casó {{dalmacia-gonzalez|Dalmacia}}."
+  },
+  "maximina-gonzalez-hernandez": {
+   "donde": "Libro «Linajes isoranos», de Nelson Díaz Frías, 2012",
+   "paso": "Buscar a los González Trujillo y a los Hernández Martel, y ver si dice con quién se casó {{dalmacia-gonzalez|Dalmacia}}."
+  },
+  "domingo-gonzalez-hernandez": {
+   "donde": "Libro «Linajes isoranos», de Nelson Díaz Frías, 2012",
+   "paso": "Buscar a los González Trujillo y a los Hernández Martel, y ver si dice con quién se casó {{dalmacia-gonzalez|Dalmacia}}."
+  },
+  "agustin-gonzalez-hijo": {
+   "donde": "Libro «Linajes isoranos», de Nelson Díaz Frías, 2012",
+   "paso": "Buscar a los González Trujillo y a los Hernández Martel, y ver si dice con quién se casó {{dalmacia-gonzalez|Dalmacia}}."
+  },
+  "maria-ignacia-gonzalez": {
+   "donde": "Libro «Linajes isoranos», de Nelson Díaz Frías, 2012",
+   "paso": "Buscar a los González Trujillo y a los Hernández Martel, y ver si dice con quién se casó {{dalmacia-gonzalez|Dalmacia}}."
+  },
+  "jose-jorge-acevedo": {
+   "donde": "Libro «Genealogías del municipio de Adeje», de Nelson Díaz Frías, 2003",
+   "paso": "Leer las páginas 298 a 303, que tratan de los Jorge."
+  },
+  "rosario-brito": {
+   "donde": "Libro «Genealogías del municipio de Adeje», de Nelson Díaz Frías, 2003",
+   "paso": "Leer las páginas 298 a 303, que tratan de los Jorge."
+  },
+  "pedro-jorge-castellano": {
+   "donde": "Libro «Genealogías del municipio de Adeje», de Nelson Díaz Frías, 2003",
+   "paso": "Leer las páginas 298 a 303, que tratan de los Jorge."
+  },
+  "antonia-acevedo": {
+   "donde": "Libro «Genealogías del municipio de Adeje», de Nelson Díaz Frías, 2003",
+   "paso": "Leer las páginas 298 a 303, que tratan de los Jorge."
+  },
+  "gabriel-brito": {
+   "donde": "Libro «Genealogías del municipio de Adeje», de Nelson Díaz Frías, 2003",
+   "paso": "Leer las páginas 298 a 303, que tratan de los Jorge."
+  },
+  "francisca-casanas": {
+   "donde": "Libro «Genealogías del municipio de Adeje», de Nelson Díaz Frías, 2003",
+   "paso": "Leer las páginas 298 a 303, que tratan de los Jorge."
+  },
+  "pedro-jorge": {
+   "donde": "Libro «Genealogías del municipio de Adeje», de Nelson Díaz Frías, 2003",
+   "paso": "Leer las páginas 298 a 303, que tratan de los Jorge."
+  },
+  "ursula-castellano": {
+   "donde": "Libro «Genealogías del municipio de Adeje», de Nelson Díaz Frías, 2003",
+   "paso": "Leer las páginas 298 a 303, que tratan de los Jorge."
+  },
+  "bernardo-acevedo": {
+   "donde": "Libro «Genealogías del municipio de Adeje», de Nelson Díaz Frías, 2003",
+   "paso": "Leer las páginas 298 a 303, que tratan de los Jorge."
+  },
+  "isabel-alayon": {
+   "donde": "Libro «Genealogías del municipio de Adeje», de Nelson Díaz Frías, 2003",
+   "paso": "Leer las páginas 298 a 303, que tratan de los Jorge."
   },
   "maria-catalina-hernandez": {
    "donde": "Registro civil de Guía de Isora",
