@@ -2084,9 +2084,21 @@ window.FAMILIA = {
     "lugar": "adeje"
    },
    "oficio": {
-    "texto": "Teniente de Milicias. Comandante de armas y alcalde de Adeje"
+    "texto": "Teniente de Milicias. Comandante de armas y alcalde de Adeje",
+    "estado": "confirmado por documento",
+    "fuente": "municipalismo"
    },
-   "historia": "De joven fue soldado en la guerra contra Francia. Lo apresaron en el mar y pasó meses prisionero en ese país. Sirvió 44 años en las Milicias. Antes estuvo casado con Isabel Casañas de Torres, desde 1800. {{rosario-brito|María del Rosario}} era prima suya."
+   "historia": "En abril de 1809 los 24 votos fueron para él, y siguió de alcalde. Lo era también en 1810 y en 1822. En 1823 fue secretario del Ayuntamiento. De joven fue soldado en la guerra contra Francia. Lo apresaron en el mar y pasó meses prisionero en ese país. Sirvió 44 años en las Milicias. Antes estuvo casado con Isabel Casañas de Torres, desde 1800. {{rosario-brito|María del Rosario}} era prima suya.",
+   "estados": {
+    "alcalde en 1809, 1810 y 1822": [
+     "confirmado por documento",
+     "municipalismo"
+    ],
+    "prisionero en Francia": [
+     "confirmado por documento",
+     "municipalismo"
+    ]
+   }
   },
   {
    "id": "rosario-brito",
@@ -2145,7 +2157,13 @@ window.FAMILIA = {
    "oficio": {
     "texto": "Albañil"
    },
-   "historia": "En 1779 vivía en la casa 52 de Adeje con su mujer y cuatro hijos. Tenían una vaca, una burra y un cochino."
+   "historia": "En 1779 vivía en la casa 52 de Adeje con su mujer y cuatro hijos. Tenían una vaca, una burra y un cochino. A finales de 1809 fue uno de los 24 vecinos elegidos para votar los cargos del pueblo.",
+   "estados": {
+    "elegido en 1809": [
+     "confirmado por documento",
+     "municipalismo"
+    ]
+   }
   },
   {
    "id": "antonia-acevedo",
@@ -3190,6 +3208,29 @@ window.FAMILIA = {
    ]
   },
   {
+   "id": "alcalde-adeje",
+   "anio": 1809,
+   "fecha": "De 1809 a 1823",
+   "titulo": "El alcalde de Adeje",
+   "ramas": [
+    "r2"
+   ],
+   "personas": [
+    "jose-jorge-acevedo",
+    "pedro-jorge-castellano"
+   ],
+   "fuente": [
+    "municipalismo"
+   ],
+   "que": "Lo que hizo {{jose-jorge-acevedo|José Jorge Acevedo}} en el Ayuntamiento de Adeje. Sale también su padre, {{pedro-jorge-castellano|Pedro}}.",
+   "procede": "«Los orígenes del municipalismo en Adeje», de Carmen Rosa Pérez Barrios, 2022, páginas 30, 31, 36, 54, 72, 154, 175 y 176. PDF guardado por {{santiago|Santiago}}. Es un resumen con palabras propias",
+   "paginas": [
+    {
+     "texto": "1809:\n\nEl 30 de abril, 24 vecinos votaron los cargos del pueblo. Los 24 votaron a José Jorge Acevedo, que ya era alcalde mayor. El administrador del marqués de Bélgida lo confirmó, y juró el cargo ese mismo día.\n\nA finales de año se eligió a otros 24 vecinos para votar. Entre ellos estaban Pedro Jorge Castellano, su padre, y Bernardo Jorge Acevedo, su hermano.\n\n1822:\n\nVolvió a ser alcalde. El 1 de julio, el Ayuntamiento defendió que Garachico siguiera siendo la capital del partido, y no Icod.\n\nEn octubre murió Baltasar Valcárcel, que llevaba los bienes del marqués. En Adeje no había escribano, así que el testamento cerrado se hizo ante el alcalde. Se abrió días después en su casa.\n\n1823:\n\nFue secretario del Ayuntamiento.\n\nDe joven:\n\nEl libro también cuenta que luchó contra los franceses entre 1794 y 1796. Lo apresaron en el golfo de Valencia y pasó varios meses en Francia."
+    }
+   ]
+  },
+  {
    "id": "agustin-1918",
    "anio": 1918,
    "fecha": "24 de enero de 1918",
@@ -3787,6 +3828,16 @@ window.FAMILIA = {
     ]
    },
    {
+    "titulo": "«Los orígenes del municipalismo en Adeje», de Carmen Rosa Pérez Barrios",
+    "dio": "Los años en que {{jose-jorge-acevedo|José Jorge Acevedo}} fue alcalde y secretario de Adeje. Usa los papeles del Archivo Municipal.",
+    "claves": [
+     "municipalismo"
+    ],
+    "doc": [
+     "alcalde-adeje"
+    ]
+   },
+   {
     "titulo": "El Progreso, de Tenerife, y Diario de la Marina, de La Habana, 1913",
     "dio": "Otras dos noticias de la boda de {{miguel-mora|Miguel}} y {{dalmacia-gonzalez|Dalmacia}}.",
     "claves": [
@@ -4015,6 +4066,7 @@ window.FAMILIA = {
   "isora": "«Doña María Hernández Jorge (1839-1891)», de Octavio Rodríguez Delgado, con las partidas de la parroquia de Guía de Isora",
   "isoranos": "artículos de Octavio Rodríguez Delgado sobre José y Vicente González Hernández y Miguel Hernández Jorge, con las partidas de la parroquia de Guía de Isora",
   "jorge": "«Don José Jorge Acevedo (1772-1834)», de Octavio Rodríguez Delgado, con las partidas de la parroquia de Adeje",
+  "municipalismo": "«Los orígenes del municipalismo en Adeje», de Carmen Rosa Pérez Barrios, Ayuntamiento de Adeje, 2022, con papeles del Archivo Municipal de Adeje",
   "bodacanaria": "El Progreso, de Santa Cruz de Tenerife, 15 de agosto de 1913, página 2, y Diario de la Marina, de La Habana, 26 de septiembre de 1913, página 4",
   "prensa1918": "La Prensa, de Santa Cruz de Tenerife, 24 de enero de 1918, página 1",
   "castilla": "La Voz de Castilla, de Burgos, 6 de octubre de 1953, página 2",
