@@ -3400,6 +3400,50 @@ window.FAMILIA = {
      "boe-1938"
     ],
     "texto": "{{santiago-mora|Santiago Mora}} pasó por la Academia de Toledo y salió teniente provisional de Infantería. El BOE lo publicó el 7 de agosto de 1938."
+   },
+   {
+    "titulo": "El escultor que quiso irse a Manila",
+    "rama": "r4",
+    "doc": [
+     "exposicion",
+     "manila-1889"
+    ],
+    "texto": "{{quirino-ruiz|Quirino Ruiz de Cenzano}} llevó una estatua, «El Estudiantillo», a la Exposición Universal de Barcelona de 1888. Al año siguiente pidió una plaza de profesor en Manila, que entonces era española. No se la dieron: en 1893 archivaron su carta porque la plaza ya estaba ocupada."
+   },
+   {
+    "titulo": "De Jerusalén a Kenia",
+    "rama": "r3",
+    "doc": [
+     "hermanos-velarde"
+    ],
+    "texto": "{{angel-velarde-ruiz-de-cenzano|Miguel Ángel Velarde}}, el tío Ángel, ganó la oposición de diplomático en 1946. Dos años después lo mandaron a Jerusalén. En 1971 lo nombraron embajador en Taiwán y, siete meses más tarde, en Kenia."
+   },
+   {
+    "titulo": "El maestro de Vada",
+    "rama": "r3",
+    "doc": [
+     "maestros-1882",
+     "vada-1888"
+    ],
+    "texto": "{{mateo-velarde|Mateo Velarde}}, probablemente antepasado nuestro, fue maestro en Vada casi cuarenta años. Murió con deudas. En 1888 el juez de Potes buscó a su hijo José para repartir la herencia, pero José estaba en Cuba y nadie sabía dónde."
+   }
+  ],
+  "Recuerdos": [
+   {
+    "titulo": "Flor de acacia",
+    "rama": "r3",
+    "doc": [
+     "velarde-palencia"
+    ],
+    "texto": "En marzo de 1934, {{angel-velarde|Ángel Velarde}} era gobernador de Vizcaya y visitó la Casa Palentina de Bilbao. Allí contó que de niño vivía en Palencia, cerca de la iglesia de San Miguel, y que comía flor de acacia."
+   },
+   {
+    "titulo": "Una boda en el periódico",
+    "rama": "r1",
+    "doc": [
+     "boda-1913"
+    ],
+    "texto": "En agosto de 1913, La Prensa de Tenerife contó la boda de {{miguel-mora|Miguel Mora}} y {{dalmacia-gonzalez|Dalmacia González}} en Guía de Isora. A ella la llamó «bella y simpática señorita». En septiembre volvió a hablar de ellos: estaban de visita en Vallehermoso, en La Gomera, con tres hermanos de él y uno de ella."
    }
   ]
  },
