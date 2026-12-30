@@ -209,7 +209,7 @@ window.FAMILIA = {
     "guiaisora"
    ],
    "notaVida": "Murió antes de 1954; falta la fecha exacta.",
-   "historia": "Dos árboles dicen que nació en 1863. No lo usamos: se habría casado con 50 años. Su muerte sale en 1939 o en 1950. El periódico que contó su boda, en 1913, la llama «bella y simpática señorita».",
+   "historia": "Una maestra de Guía de Isora, {{maria-catalina-hernandez|María Hernández Jorge}}, tuvo siete hijos con {{agustin-gonzalez|Agustín González Hernández}}. Entre ellos hubo una Dalmacia y un Agustín. Encajan el nombre, los dos apellidos, el pueblo y el hermano. Falta la partida que lo cierre. Si es ella, nació antes de octubre de 1891, cuando murió su madre. Dos árboles dicen que nació en 1863, pero ese es el año de su hermano mayor. Su muerte sale en 1939 o en 1950. El periódico que contó su boda, en 1913, la llama «bella y simpática señorita».",
    "estados": {
     "pareja": [
      "confirmado por documento",
@@ -225,11 +225,15 @@ window.FAMILIA = {
     ],
     "padres": [
      "probable",
-     "aficionados"
+     "isora"
     ],
     "Guía de Isora": [
      "probable",
-     "aficionados"
+     "isora"
+    ],
+    "antes de octubre de 1891": [
+     "probable",
+     "isora"
     ],
     "año aproximado de su muerte": [
      "confirmado por la familia",
@@ -427,6 +431,7 @@ window.FAMILIA = {
    "id": "agustin-gonzalez",
    "nombre": "Agustín",
    "ap1": "González",
+   "ap2": "Hernández",
    "sexo": "h",
    "pareja": "maria-catalina-hernandez",
    "vida": "fallecido",
@@ -440,15 +445,25 @@ window.FAMILIA = {
     "estado": "probable",
     "fuente": "prensa1918"
    },
-   "historia": "Lo contó su nieto {{victor-mora-gonzalez|Víctor}}. Sabía que su mujer se apellidaba Hernández. El nombre de ella sale de dos árboles. En enero de 1918 murió en Santa Cruz un anciano llamado Agustín González Hernández, de Guía de Isora. Encajan el nombre y el pueblo, pero hubo otros que se llamaban igual.",
+   "boda": {
+    "fecha": "1861",
+    "lugar": "guiaisora",
+    "estado": "probable",
+    "fuente": "isora"
+   },
+   "historia": "Lo contó su nieto {{victor-mora-gonzalez|Víctor}}. Sabía que su mujer se apellidaba Hernández. Un estudio de Guía de Isora habla de un Agustín González Hernández, casado con la maestra del pueblo y padre de siete hijos. Dos se llamaban Dalmacia y Agustín. Se quedó viudo en 1891. En enero de 1918 murió en Santa Cruz un anciano con su nombre y sus apellidos, también de Guía de Isora.",
    "estados": {
     "Guía de Isora": [
      "probable",
-     "prensa1918"
+     "isora"
+    ],
+    "segundo apellido": [
+     "probable",
+     "isora"
     ],
     "pareja": [
      "probable",
-     "aficionados"
+     "isora"
     ]
    }
   },
@@ -1690,17 +1705,34 @@ window.FAMILIA = {
   },
   {
    "id": "maria-catalina-hernandez",
-   "nombre": "María Catalina",
+   "nombre": "María Claudina",
    "sexo": "m",
    "ap1": "Hernández",
    "vida": "fallecido",
    "base": [
     "probable",
-    "aficionados"
+    "isora"
    ],
+   "ap2": "Jorge",
+   "apellidos": "Hernández y Jorge",
    "pareja": "agustin-gonzalez",
    "enlace": "probable",
-   "notaVida": "No tenemos sus fechas."
+   "nac": {
+    "fecha": "1839-10-29",
+    "lugar": "guiaisora"
+   },
+   "def": {
+    "fecha": "1891-10-23",
+    "lugar": "guiaisora"
+   },
+   "boda": {
+    "fecha": "1861",
+    "lugar": "guiaisora"
+   },
+   "oficio": {
+    "texto": "Maestra de la escuela de niñas de Guía de Isora durante 25 años"
+   },
+   "historia": "Fue la primera maestra nacida en Guía de Isora. Empezó en Adeje en 1863 y desde 1866 llevó la escuela de niñas de su pueblo. En 1882 el Ayuntamiento le debía 1.464 pesetas y media. Tuvo siete hijos. Murió de tuberculosis. Dos árboles la llaman María Catalina; el estudio que cita su bautismo dice María Claudina de la Luz."
   }
  ],
  "documentos": [
@@ -2056,9 +2088,10 @@ window.FAMILIA = {
     "dalmacia-gonzalez"
    ],
    "fuente": [
-    "laprensa"
+    "laprensa",
+    "bodacanaria"
    ],
-   "que": "El periódico cuenta que {{miguel-mora|Miguel Mora Trujillo}} se ha casado en Guía de Tenerife con {{dalmacia-gonzalez|Dalmacia González Hernández}}. Dos semanas después los recién casados visitan Vallehermoso. Van con ellos Camila, Conchita y Domingo, hermanos de Miguel, y Agustín, su hermano político.",
+   "que": "El periódico cuenta que {{miguel-mora|Miguel Mora Trujillo}} se ha casado en Guía de Tenerife con {{dalmacia-gonzalez|Dalmacia González Hernández}}. Dos semanas después los recién casados visitan Vallehermoso. Van con ellos Camila, Conchita y Domingo, hermanos de Miguel, y Agustín, su hermano político. También la contaron El Progreso, de Tenerife, y el Diario de la Marina, de La Habana.",
    "procede": "La Prensa, de Santa Cruz de Tenerife, 15 de agosto y 8 de septiembre de 1913, página 1. Biblioteca Virtual de Prensa Histórica. Páginas guardadas por {{santiago|Santiago}}",
    "paginas": [
     {
@@ -2545,6 +2578,30 @@ window.FAMILIA = {
       18
      ],
      "pie": "La Rioja, 30 de agosto de 1904"
+    }
+   ]
+  },
+  {
+   "id": "maestra-isora",
+   "anio": 1891,
+   "fecha": "De 1839 a 1891",
+   "titulo": "La maestra de Guía de Isora",
+   "ramas": [
+    "r2"
+   ],
+   "personas": [
+    "maria-catalina-hernandez",
+    "agustin-gonzalez",
+    "dalmacia-gonzalez"
+   ],
+   "fuente": [
+    "isora"
+   ],
+   "que": "La vida de {{maria-catalina-hernandez|María Hernández Jorge}}, la primera maestra nacida en Guía de Isora. Probablemente es la madre de {{dalmacia-gonzalez|Dalmacia}}, pero falta la partida que lo diga.",
+   "procede": "Artículo de Octavio Rodríguez Delgado, que cita los libros de la parroquia. Es un resumen con palabras propias",
+   "paginas": [
+    {
+     "texto": "Lo que cuenta el estudio:\n\nMaría Claudina de la Luz Hernández Jorge nació en Guía de Isora el 29 de octubre de 1839. La bautizaron el 5 de noviembre.\n\nSe casó en 1861, en la parroquia de su pueblo, con Agustín González Hernández.\n\nEn octubre de 1863 empezó de maestra en Adeje. Desde el 1 de agosto de 1866 llevó la escuela de niñas de Guía, 25 años.\n\nMurió el 23 de octubre de 1891 de tuberculosis, a punto de cumplir 52 años. Dejó viudo a Agustín. Habían tenido siete hijos. Una se llamaba Dalmacia, y otro, Agustín.\n\nPor qué creemos que es la madre de nuestra Dalmacia:\n\nSe llama igual, con los dos apellidos.\nSe casó en 1913 en ese mismo pueblo.\nVíctor contó que su abuelo se llamaba Agustín y que su abuela era Hernández.\nEl periódico de 1913 nombra a un hermano de ella que se llama Agustín.\n\nQué falta:\n\nEl estudio no dice con quién se casó Dalmacia. Lo diría su partida de matrimonio de 1913."
     }
    ]
   },
@@ -3125,6 +3182,26 @@ window.FAMILIA = {
     ]
    },
    {
+    "titulo": "«Doña María Hernández Jorge», de Octavio Rodríguez Delgado",
+    "dio": "La vida de la maestra de Guía de Isora, {{maria-catalina-hernandez|María}}, su boda con {{agustin-gonzalez|Agustín}} y sus siete hijos, entre ellos una Dalmacia.",
+    "claves": [
+     "isora"
+    ],
+    "doc": [
+     "maestra-isora"
+    ]
+   },
+   {
+    "titulo": "El Progreso, de Tenerife, y Diario de la Marina, de La Habana, 1913",
+    "dio": "Otras dos noticias de la boda de {{miguel-mora|Miguel}} y {{dalmacia-gonzalez|Dalmacia}}.",
+    "claves": [
+     "bodacanaria"
+    ],
+    "doc": [
+     "boda-1913"
+    ]
+   },
+   {
     "titulo": "La Prensa, de Santa Cruz de Tenerife, 24 de enero de 1918",
     "dio": "La muerte de un Agustín González Hernández que puede ser {{agustin-gonzalez|Agustín}}.",
     "claves": [
@@ -3340,6 +3417,8 @@ window.FAMILIA = {
   "rioja1925": "La Rioja, 18 de julio de 1925, página 2",
   "registro1924": "registro civil de Santa Cruz de Tenerife, en El Progreso, 24 de diciembre de 1924, página 2",
   "gaceta1926": "La Gaceta de Tenerife, 11 de mayo de 1926, página 2",
+  "isora": "«Doña María Hernández Jorge (1839-1891)», de Octavio Rodríguez Delgado, con las partidas de la parroquia de Guía de Isora",
+  "bodacanaria": "El Progreso, de Santa Cruz de Tenerife, 15 de agosto de 1913, página 2, y Diario de la Marina, de La Habana, 26 de septiembre de 1913, página 4",
   "prensa1918": "La Prensa, de Santa Cruz de Tenerife, 24 de enero de 1918, página 1",
   "castilla": "La Voz de Castilla, de Burgos, 6 de octubre de 1953, página 2",
   "logrono": "La Rioja y Nueva Rioja, de Logroño: noticias, esquelas y registro civil de 1904, 1922, 1939, 1940 y 1952",
@@ -3700,7 +3779,7 @@ window.FAMILIA = {
   },
   "agustin-gonzalez": {
    "donde": "En la partida de nacimiento de {{dalmacia-gonzalez|Dalmacia}}",
-   "paso": "Buscar ahí su segundo apellido y comprobar el nombre de su mujer. Preguntar en casa si murió en Santa Cruz en 1918."
+   "paso": "Comprobar ahí que su mujer era la maestra {{maria-catalina-hernandez|María Hernández Jorge}}. Preguntar en casa si murió en Santa Cruz en 1918."
   },
   "dalmacia-victoria-mora-gonzalez": {
    "donde": "En casa",
@@ -3904,7 +3983,7 @@ window.FAMILIA = {
   },
   "maria-catalina-hernandez": {
    "donde": "Registro civil de Guía de Isora",
-   "paso": "Buscarla en la partida de matrimonio de {{dalmacia-gonzalez|Dalmacia}}, de 1913."
+   "paso": "La partida de matrimonio de {{dalmacia-gonzalez|Dalmacia}}, de 1913, tiene que decir «María Hernández Jorge». Con eso queda confirmada."
   }
  },
  "titulos": {
