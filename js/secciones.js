@@ -21,12 +21,16 @@ function portada() {
     <div class="leyenda">${Object.keys(RAMAS).map(r => `<span><i class="punto" style="--c:${color(r)}"></i>${RAMAS[r]}</span>`).join("")}<span><i class="mues"></i>Confirmado</span><span><i class="mues p"></i>Probable o sin nombre</span><span><i class="mues q">?</i>Faltan sus padres</span><span><svg width="26" height="16" fill="none" stroke="currentColor" stroke-width="1.700">${anillos(13, 8)}</svg>Pareja, con el año de la boda si se sabe</span></div></div></div>`;
 }
 
+// Una línea por familia que se abre y se cierra. La usan anécdotas, documentos y títulos
+const apellidoRama = r => { const p = A[3 + +r[1]]; return p ? p.ap1.replace(/^de (?!la )/, "") : RAMAS[r]; };
+const desplegable = (r, cuenta, dentro) => { const t = `<span class="cual"><h3>${esc(apellidoRama(r))}</h3><small>${RAMAS[r]}, ${cuenta}</small></span>`; return dentro ? `<details class="familia" data-rama="${r}" style="--c:var(--${r})"><summary>${t}</summary><div class="panel">${dentro}</div></details>` : `<div class="familia sin" style="--c:var(--${r})">${t}</div>`; };
 const tituloDoc = id => F.documentos.find(d => d.id === id).titulo, botonDoc = (id, t) => `<span role="button" tabindex="0" class="enlace" data-doc="${id}">${esc(t)}</span>`;
 const docsDe = p => F.documentos.filter(d => d.personas.includes(p.id)).sort((a, b) => a.anio - b.anio);
 function anecdotas() {
-  const c = Object.entries(F.anecdotas).filter(([, l]) => l.length);
+  const c = Object.entries(F.anecdotas).flatMap(([tema, l]) => l.map(a => ({ ...a, tema })));
   if (!c.length) return vacia("anecdotas", "Anécdotas", "Todavía no hay ninguna.");
-  $("#anecdotas").innerHTML = `<div class="dentro"><h2>${F.titulos.anecdotas}</h2><div class="tres">${c.map(([t, l]) => `<div><h3>${t}</h3>${l.map(a => `<article class="anec"><h4><span class="punto" style="--c:${color(a.rama)}"></span>${esc(a.titulo)}</h4><p>${rico(a.texto)}</p>${a.doc ? `<p>${[a.doc].flat().map((d, i, l) => botonDoc(d, l.length > 1 ? tituloDoc(d) : "Ver el documento")).join(", ")}</p>` : ""}</article>`).join("")}</div>`).join("")}</div></div>`;
+  const una = a => `<article class="anec"><small>${a.tema}</small><h4>${esc(a.titulo)}</h4><p>${rico(a.texto)}</p>${a.doc ? `<p>${[a.doc].flat().map((d, i, l) => botonDoc(d, l.length > 1 ? tituloDoc(d) : "Ver el documento")).join(", ")}</p>` : ""}</article>`;
+  $("#anecdotas").innerHTML = `<div class="dentro"><h2>${F.titulos.anecdotas}</h2>${Object.keys(RAMAS).map(r => { const l = c.filter(a => a.rama === r); return desplegable(r, l.length ? plural(l.length, "anécdota", "anécdotas") : "todavía sin anécdotas", l.length && `<div class="anecs">${l.map(una).join("")}</div>`); }).join("")}</div>`;
 }
 
 const tapaDoc = d => d.tapa || (d.personas || d.quien || []).some(i => P[i] && vivo(P[i])) ? " vivo" : "";
@@ -36,20 +40,19 @@ function fotos() {
   $("#fotos").innerHTML = `<div class="dentro"><h2>${F.titulos.fotos || "Las caras de la familia"}</h2><div class="minis">${F.fotos.map((f, i) => `<button class="mini" data-foto="${i}"><span class="img${tapaDoc(f)}">${medio(f)}</span><b>${f.anio || "Sin fecha"}</b><span class="${tapaDoc(f)}">${(f.quien || []).map(q => esc(P[q].nombre)).join(", ")}</span>${f.lugar ? `<span class="anio">${lugar(f.lugar).nombre}</span>` : ""}</button>`).join("")}</div></div>`;
 }
 
-let filtroDoc = null;
-const docsVisibles = () => F.documentos.filter(d => !filtroDoc || d.ramas.includes(filtroDoc)).sort((a, b) => a.anio - b.anio);
+// Un papel de varias familias sale en cada una
+const docsRama = r => F.documentos.filter(d => !r || d.ramas.includes(r)).sort((a, b) => a.anio - b.anio);
 function documentos() {
   if (!F.documentos.length) return vacia("documentos", "Documentos", "Todavía no hay ninguno.");
-  const l = docsVisibles();
-  $("#documentos").innerHTML = `<div class="dentro"><h2>${F.titulos.documentos}</h2><div class="filtros" role="group" aria-label="Filtrar por rama"><button class="pildora" data-filtro="" aria-pressed="${!filtroDoc}">Todos</button>${Object.keys(RAMAS).map(r => boton(r, RAMAS[r], filtroDoc === r, "data-filtro")).join("")}</div>
-  ${l.length ? `<div class="minis">${l.map(d => `<button class="mini" data-doc="${d.id}"><span class="img${tapaDoc(d)}">${d.paginas[0].img ? `<img src="${d.paginas[0].img}" alt="" loading="lazy">` : `<span class="copiado">${esc(d.paginas[0].texto)}</span>`}</span><b><span class="punto" style="--c:${color(d.ramas[0])}"></span>${esc(d.titulo)}</b><span class="anio">${esc(d.fecha)}</span></button>`).join("")}</div>` : "<p>De esta rama aún no hay papeles.</p>"}</div>`;
+  const mini = d => `<button class="mini" data-doc="${d.id}"><span class="img${tapaDoc(d)}">${d.paginas[0].img ? `<img src="${d.paginas[0].img}" alt="" loading="lazy">` : `<span class="copiado">${esc(d.paginas[0].texto)}</span>`}</span><b>${esc(d.titulo)}</b><span class="anio">${esc(d.fecha)}</span></button>`;
+  $("#documentos").innerHTML = `<div class="dentro"><h2>${F.titulos.documentos}</h2>${Object.keys(RAMAS).map(r => { const l = docsRama(r); return desplegable(r, l.length ? plural(l.length, "documento", "documentos") : "todavía sin documentos", l.length && `<div class="minis">${l.map(mini).join("")}</div>`); }).join("")}</div>`;
 }
 
 // Visor
 let vis = { l: [], i: 0, z: 1 };
-function abreDoc(id) {
-  if (!docsVisibles().some(d => d.id === id)) { filtroDoc = null; documentos(); }
-  vis = { l: docsVisibles().flatMap(d => d.paginas.map((p, k) => ({ d, p, k }))), i: 0, z: 1 };
+// Si se abre desde una familia, las flechas pasan solo por los papeles de esa familia
+function abreDoc(id, r) {
+  vis = { l: docsRama(r).flatMap(d => d.paginas.map((p, k) => ({ d, p, k }))), i: 0, z: 1 };
   vis.i = vis.l.findIndex(x => x.d.id === id); pintaVisor(); cierraFicha(); $("#visor").showModal();
 }
 function abreFoto(i) {
@@ -89,7 +92,7 @@ function titulos() {
   const N = F.nobleza || {};
   $("#titulos").innerHTML = `<div class="dentro"><h2>${F.titulos.titulos}</h2><p class="entrada">Los títulos que llevaron nuestros antepasados, del más reciente al más antiguo. Algunos les llegaron por su boda. Que un antepasado tuviera un título no quiere decir que hoy lo tengamos nosotros.</p>${Object.keys(RAMAS).map(r => {
     const l = N[r] || [], t = l.filter(x => !x.senorio), s = l.filter(x => x.senorio);
-    return `<div class="leido noble" style="--c:var(--${r})"><div class="rama"><h3>${RAMAS[r]}</h3><p>${t.length ? plural(t.length, "título", "títulos") + (s.length ? " y " + plural(s.length, "señorío", "señoríos") : "") : "Sin títulos"}</p></div>${t.length ? `<div>${t.map(uno).join("")}</div>` : "<p>No hemos encontrado ninguno en esta rama.</p>"}${s.length ? `<details class="lejos"><summary>Ver los señoríos</summary><p>Un señor mandaba en un pueblo o en unas tierras, pero no era un título como conde o marqués.</p><div>${s.map(uno).join("")}</div></details>` : ""}</div>`;
+    return desplegable(r, t.length ? plural(t.length, "título", "títulos") + (s.length ? " y " + plural(s.length, "señorío", "señoríos") : "") : "sin títulos", l.length && `<div class="nobles">${t.map(uno).join("")}</div>${s.length ? `<details class="lejos"><summary>Ver los señoríos</summary><p>Un señor mandaba en un pueblo o en unas tierras, pero no era un título como conde o marqués.</p><div class="nobles">${s.map(uno).join("")}</div></details>` : ""}`);
   }).join("")}</div>`;
 }
 

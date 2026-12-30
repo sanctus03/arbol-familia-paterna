@@ -85,19 +85,18 @@ let ini = ""; try { ini = localStorage.getItem("ojo"); } catch { } ojo(!!ini);
 portada(); anecdotas(); fotos(); documentos(); fuentes(); titulos(); recorrido(); lugares(); apellidosSec(); plan();
 $("#mas").textContent = `Ver las ${maxGen()} generaciones`; $("#mas").hidden = maxGen() <= PLEGADO;
 document.addEventListener("click", e => {
-  const t = e.target.closest("[data-p],[data-doc],[data-foto],[data-foco],[data-vista],[data-filtro],[data-ape],[data-v],[data-s],[data-cierra],#ojo,#irme,#mas,[data-sigue],#masgente,#gplay"), d = t && t.dataset;
+  const t = e.target.closest("[data-p],[data-doc],[data-foto],[data-foco],[data-vista],[data-ape],[data-v],[data-s],[data-cierra],#ojo,#irme,#mas,[data-sigue],#masgente,#gplay"), d = t && t.dataset;
   if (!e.target.closest(".busca") && !sug.hidden) { inp.value = ""; sugiere(); }
   if (!t) { if (!e.target.closest("#ficha")) cierraFicha(); return; }
   if (d.p) return t.closest("#ficha") || t.closest("#visor") ? irA2(d.p, t) : abreFicha(d.p, t);
   if ("cierra" in d) return cierraFicha();
-  if (d.doc) return abreDoc(d.doc);
+  if (d.doc) return abreDoc(d.doc, (t.closest("#documentos [data-rama]") || { dataset: {} }).dataset.rama);
   if (d.foto) return abreFoto(+d.foto);
   if (d.v) return mandoVisor(d.v);
   if (d.s) return elige(d.s);
   cierraFicha();
   if (d.foco) { foco = foco === d.foco ? null : d.foco; document.querySelectorAll("[data-foco]").forEach(b => b.tagName === "BUTTON" && b.setAttribute("aria-pressed", b.dataset.foco === foco)); const s = $("#lienzo svg"); foco ? s.dataset.foco = foco : delete s.dataset.foco; }
   if (d.vista) { vista = d.vista; $("#mas").hidden = vista !== "clasico"; document.querySelectorAll("[data-vista]").forEach(b => b.setAttribute("aria-pressed", b.dataset.vista === vista)); dibuja(true); }
-  if ("filtro" in d) { filtroDoc = d.filtro || null; documentos(); $(`[data-filtro="${d.filtro}"]`).focus(); }
   if (d.ape) { document.querySelectorAll("[data-ape]").forEach(b => b.setAttribute("aria-pressed", b === t)); $("#dequien").innerHTML = rico(F._ap[d.ape].t) + "."; }
   if (t.id === "ojo") ojo(!document.body.classList.contains("oculto"));
   if (d.sigue) return despliega(true, A[d.sigue].id);
