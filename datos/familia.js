@@ -1,0 +1,3874 @@
+// Fabricado por publicar/una-familia.mjs a partir del árbol grande. No editar.
+window.FAMILIA = {
+ "yo": "gonzalo-mora",
+ "web": {
+  "centro": "Seis hermanos",
+  "hijos": "Hijos de los seis hermanos"
+ },
+ "personas": [
+  {
+   "id": "santiago",
+   "nombre": "Santiago José",
+   "ap1": "Mora",
+   "ap2": "Coello de Portugal",
+   "sexo": "h",
+   "padre": "gonzalo-mora",
+   "madre": "carmen-coello",
+   "vida": "vive",
+   "nac": {
+    "fecha": "2003-10-30",
+    "lugar": "madrid"
+   },
+   "eseDia": {
+    "texto": "Ese mismo día se estrenó en Broadway el musical «Wicked».",
+    "fuente": "wikipedia"
+   },
+   "parentesco": "Hijo de Gonzalo"
+  },
+  {
+   "id": "rocio",
+   "nombre": "María del Rocío",
+   "ap1": "Mora",
+   "ap2": "Coello de Portugal",
+   "sexo": "m",
+   "padre": "gonzalo-mora",
+   "madre": "carmen-coello",
+   "vida": "sin confirmar",
+   "nac": {
+    "fecha": "2001-07-06",
+    "lugar": "madrid"
+   },
+   "parentesco": "Hija de Gonzalo"
+  },
+  {
+   "id": "gonzalo-mora",
+   "nombre": "Gonzalo Guillermo",
+   "ap1": "Mora",
+   "ap2": "Velarde",
+   "sexo": "h",
+   "padre": "santiago-mora",
+   "madre": "concepcion-velarde",
+   "pareja": "carmen-coello",
+   "vida": "sin confirmar",
+   "nac": {
+    "fecha": "1968-06-08",
+    "lugar": "madrid"
+   },
+   "eseDia": {
+    "texto": "Ese mismo día detuvieron en el aeropuerto de Londres a James Earl Ray por el asesinato de Martin Luther King.",
+    "fuente": "wikipedia"
+   }
+  },
+  {
+   "id": "carmen-coello",
+   "nombre": "María del Carmen",
+   "ap1": "Coello de Portugal",
+   "ap2": "Silva",
+   "sexo": "m",
+   "pareja": "gonzalo-mora",
+   "vida": "sin confirmar",
+   "nac": {
+    "fecha": "--01-20",
+    "lugar": "madrid"
+   },
+   "estados": {
+    "pareja": [
+     "confirmado por documento",
+     "villadarias"
+    ]
+   },
+   "parentesco": "Mujer de Gonzalo"
+  },
+  {
+   "id": "santiago-mora",
+   "nombre": "Santiago",
+   "ap1": "Mora",
+   "ap2": "González",
+   "sexo": "h",
+   "padre": "miguel-mora",
+   "madre": "dalmacia-gonzalez",
+   "pareja": "concepcion-velarde",
+   "vida": "fallecido",
+   "lugares": [
+    "tenerife",
+    "madrid"
+   ],
+   "boda": {
+    "fecha": "1953",
+    "aprox": true,
+    "estado": "probable",
+    "fuente": "castilla"
+   },
+   "oficio": {
+    "texto": "Militar. Capitán de Artillería, diplomado de Estado Mayor",
+    "estado": "confirmado por documento",
+    "fuente": "castilla"
+   },
+   "historia": "El BOE del 7 de agosto de 1938 publica su ascenso a teniente provisional de Infantería, con antigüedad de 27 de julio, tras un curso en la Academia de Toledo. El BOE no dice de dónde era: que se trata de él lo confirma la familia. Su padre, {{miguel-mora|Miguel}}, era de La Gomera, y su madre, {{dalmacia-gonzalez|Dalmacia}}, de Tenerife. En mayo de 1926 hizo la primera comunión en el colegio de San Ildefonso, en Santa Cruz. En octubre de 1953 el ejército le dio permiso, en Burgos, para casarse con {{concepcion-velarde|Concepción}}. Falta el día de la boda.",
+   "estados": {
+    "ascenso de 1938": [
+     "confirmado por documento",
+     "boe"
+    ],
+    "primera comunión": [
+     "confirmado por documento",
+     "gaceta1926"
+    ],
+    "pareja": [
+     "confirmado por documento",
+     "castilla"
+    ]
+   }
+  },
+  {
+   "id": "concepcion-velarde",
+   "nombre": "María de la Concepción",
+   "ap1": "Velarde",
+   "ap2": "Ruiz de Cenzano",
+   "sexo": "m",
+   "padre": "angel-velarde",
+   "madre": "josefa-ruiz",
+   "pareja": "santiago-mora",
+   "vida": "vive",
+   "lugares": [
+    "cantabria",
+    "sansebastian",
+    "larioja",
+    "madrid"
+   ],
+   "historia": "Escribió el relato de la huida de su padre, {{angel-velarde|Ángel}}, en 1936. Lo recuerda colgado de la ventana."
+  },
+  {
+   "id": "miguel-mora",
+   "nombre": "Miguel",
+   "ap1": "Mora",
+   "ap2": "Trujillo",
+   "sexo": "h",
+   "padre": "mauricio-mora",
+   "madre": "catalina-trujillo",
+   "pareja": "dalmacia-gonzalez",
+   "vida": "fallecido",
+   "lugares": [
+    "gomera"
+   ],
+   "nac": {
+    "fecha": "1879",
+    "lugar": "playasantiago",
+    "estado": "probable",
+    "fuente": "aficionados"
+   },
+   "def": {
+    "fecha": "1958",
+    "lugar": "tenerife",
+    "estado": "probable",
+    "fuente": "aficionados"
+   },
+   "boda": {
+    "fecha": "1913",
+    "lugar": "guiaisora",
+    "estado": "confirmado por documento",
+    "fuente": "laprensa"
+   },
+   "oficio": {
+    "texto": "Agricultor",
+    "estado": "probable",
+    "fuente": "aficionados"
+   },
+   "historia": "En la familia se recuerda que murió poco después de 1954. El periódico contó su boda el 15 de agosto de 1913, así que los árboles que dan el día 16 o el año 1933 se equivocan. En 1931 era socio apoderado de la casa José Mora y Hermano. Un árbol dice que nació en 1876, pero sus padres se casaron en 1878.",
+   "estados": {
+    "que murió poco después de 1954": [
+     "confirmado por la familia",
+     "familia"
+    ],
+    "padres": [
+     "confirmado por documento",
+     "laprensa"
+    ],
+    "pareja": [
+     "confirmado por documento",
+     "laprensa"
+    ],
+    "casa José Mora y Hermano": [
+     "confirmado por documento",
+     "laprensa"
+    ]
+   }
+  },
+  {
+   "id": "dalmacia-gonzalez",
+   "nombre": "Dalmacia Victoria",
+   "ap1": "González",
+   "ap2": "Hernández",
+   "sexo": "m",
+   "padre": "agustin-gonzalez",
+   "madre": "maria-catalina-hernandez",
+   "pareja": "miguel-mora",
+   "vida": "fallecido",
+   "lugares": [
+    "tenerife",
+    "guiaisora"
+   ],
+   "notaVida": "Murió antes de 1954; falta la fecha exacta.",
+   "historia": "Dos árboles dicen que nació en 1863. No lo usamos: se habría casado con 50 años. Su muerte sale en 1939 o en 1950. El periódico que contó su boda, en 1913, la llama «bella y simpática señorita».",
+   "estados": {
+    "pareja": [
+     "confirmado por documento",
+     "laprensa"
+    ],
+    "lugares": [
+     "confirmado por la familia",
+     "familia"
+    ],
+    "su padre, Agustín": [
+     "confirmado por la familia",
+     "apellidos"
+    ],
+    "padres": [
+     "probable",
+     "aficionados"
+    ],
+    "Guía de Isora": [
+     "probable",
+     "aficionados"
+    ],
+    "año aproximado de su muerte": [
+     "confirmado por la familia",
+     "familia"
+    ]
+   }
+  },
+  {
+   "id": "angel-velarde",
+   "nombre": "Ángel",
+   "ap1": "Velarde",
+   "ap2": "García",
+   "sexo": "h",
+   "padre": "angel-velarde-alonso",
+   "madre": "juliana-garcia",
+   "pareja": "josefa-ruiz",
+   "vida": "fallecido",
+   "lugares": [
+    "sansebastian",
+    "madrid"
+   ],
+   "nac": {
+    "fecha": "1896-08-18",
+    "lugar": "palencia",
+    "estado": "confirmado por documento",
+    "fuente": "escalafon"
+   },
+   "notaVida": "No tenemos la fecha de su muerte. En julio de 1973 todavía vivía, con 76 años.",
+   "oficio": {
+    "texto": "Funcionario de Contabilidad del Estado. Gobernador de Asturias, Vizcaya, León, Palencia y Guipúzcoa. Candidato por Madrid"
+   },
+   "historia": "Se quedó sin padre a los cuatro años y estudió el bachillerato en Palencia. Tuvo al menos dos hermanos: Isidoro, abogado y funcionario de Hacienda, y Elisa, que murió en 1893 con dos años y medio. Era gobernador de Vizcaya en la revolución de octubre de 1934 y gobernador general de Asturias en 1935. En un discurso dijo que había nacido de padres republicanos. En marzo de 1936 el general Mola, amigo suyo, le avisó de que iban a matarlo. Cuando fueron a por él se colgó por fuera de la ventana. Huyó por los Pirineos y llegó a Francia con ceguera de las nieves.",
+   "estados": {
+    "candidatura por Madrid": [
+     "confirmado por documento",
+     "candidatura"
+    ],
+    "huida de 1936": [
+     "confirmado por la familia",
+     "relato"
+    ],
+    "nacimiento en Palencia": [
+     "confirmado por documento",
+     "palentino"
+    ],
+    "padres": [
+     "confirmado por documento",
+     "bopalencia"
+    ],
+    "hermanos": [
+     "confirmado por documento",
+     "palentino"
+    ],
+    "gobierno de Asturias": [
+     "confirmado por documento",
+     "gaceta"
+    ],
+    "gobierno de Vizcaya y padres republicanos": [
+     "confirmado por documento",
+     "discurso"
+    ],
+    "que vivía en 1973": [
+     "confirmado por documento",
+     "nuevarioja"
+    ]
+   }
+  },
+  {
+   "id": "josefa-ruiz",
+   "nombre": "Josefa",
+   "ap1": "Ruiz de Cenzano",
+   "ap2": "Sillero",
+   "sexo": "m",
+   "padre": "quirino-ruiz",
+   "madre": "benita-sillero",
+   "pareja": "angel-velarde",
+   "vida": "fallecido",
+   "notaVida": "No tenemos sus fechas. En julio de 1973 todavía vivía.",
+   "historia": "Los periódicos de Logroño la llaman María Josefa y Pepita. En mayo de 1953 fue la madrina en la boda de su hijo {{angel-velarde-ruiz-de-cenzano|Miguel Ángel}}, en Madrid.",
+   "estados": {
+    "padres": [
+     "confirmado por documento",
+     "logrono"
+    ],
+    "que vivía en 1973": [
+     "confirmado por documento",
+     "nuevarioja"
+    ],
+    "madrina en 1953": [
+     "confirmado por documento",
+     "nuevarioja"
+    ]
+   }
+  },
+  {
+   "id": "mauricio-mora",
+   "nombre": "Mauricio",
+   "ap1": "Mora",
+   "ap2": "Roldán",
+   "apellidos": "Mora y Roldán",
+   "sexo": "h",
+   "padre": "jose-maria-mora",
+   "madre": "concepcion-roldan",
+   "pareja": "catalina-trujillo",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por la familia",
+    "apellidos"
+   ],
+   "nac": {
+    "fecha": "1851-01",
+    "lugar": "vallehermoso",
+    "estado": "probable",
+    "fuente": "aficionados"
+   },
+   "def": {
+    "fecha": "1931-03-11",
+    "lugar": "playasantiago",
+    "estado": "confirmado por documento",
+    "fuente": "laprensa"
+   },
+   "boda": {
+    "fecha": "1878-02-08",
+    "lugar": "hermigua",
+    "estado": "probable",
+    "fuente": "aficionados"
+   },
+   "historia": "Lo contó su nieto {{victor-mora-gonzalez|Víctor}}. En la familia también se le recuerda con otros apellidos, Mora Trujillo. Tres árboles lo llaman Mora Roldán, como Víctor. Dos dicen que nació el 11 de enero, y uno, el 30. En la lista de la familia ponía que murió en 1911, pero su esquela dice 1931. Allí salen ocho hijos: Miguel, Francisco, Emilio, José, Mauricio, Domingo, Camila y Concepción.",
+   "estados": {
+    "pareja": [
+     "confirmado por documento",
+     "laprensa"
+    ],
+    "hijos": [
+     "confirmado por documento",
+     "laprensa"
+    ],
+    "padres": [
+     "probable",
+     "aficionados"
+    ],
+    "año en que nació": [
+     "confirmado por la familia",
+     "apellidos"
+    ]
+   }
+  },
+  {
+   "id": "catalina-trujillo",
+   "nombre": "Catalina",
+   "ap1": "Trujillo",
+   "ap2": "Grasso",
+   "sexo": "m",
+   "padre": "miguel-trujillo",
+   "madre": "emilia-grasso",
+   "pareja": "mauricio-mora",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por la familia",
+    "apellidos"
+   ],
+   "nac": {
+    "fecha": "1858-04-22",
+    "estado": "probable",
+    "fuente": "aficionados"
+   },
+   "def": {
+    "fecha": "1939"
+   },
+   "lugares": [
+    "hermigua",
+    "vallehermoso"
+   ],
+   "historia": "Unos árboles dicen que nació en Hermigua, y otros, en Vallehermoso. Su muerte sale en marzo o en junio de 1939. En marzo de 1931 se quedó viuda.",
+   "estados": {
+    "pareja": [
+     "confirmado por documento",
+     "laprensa"
+    ],
+    "padres": [
+     "probable",
+     "aficionados"
+    ],
+    "lugares": [
+     "probable",
+     "aficionados"
+    ],
+    "año en que nació": [
+     "confirmado por la familia",
+     "apellidos"
+    ]
+   }
+  },
+  {
+   "id": "agustin-gonzalez",
+   "nombre": "Agustín",
+   "ap1": "González",
+   "sexo": "h",
+   "pareja": "maria-catalina-hernandez",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por la familia",
+    "apellidos"
+   ],
+   "def": {
+    "fecha": "1918-01",
+    "lugar": "tenerife",
+    "estado": "probable",
+    "fuente": "prensa1918"
+   },
+   "historia": "Lo contó su nieto {{victor-mora-gonzalez|Víctor}}. Sabía que su mujer se apellidaba Hernández. El nombre de ella sale de dos árboles. En enero de 1918 murió en Santa Cruz un anciano llamado Agustín González Hernández, de Guía de Isora. Encajan el nombre y el pueblo, pero hubo otros que se llamaban igual.",
+   "estados": {
+    "Guía de Isora": [
+     "probable",
+     "prensa1918"
+    ],
+    "pareja": [
+     "probable",
+     "aficionados"
+    ]
+   }
+  },
+  {
+   "id": "angel-velarde-alonso",
+   "nombre": "Ángel",
+   "ap1": "Velarde",
+   "ap2": "Alonso",
+   "sexo": "h",
+   "padre": "mateo-velarde",
+   "madre": "inocencia-alonso",
+   "pareja": "juliana-garcia",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por la familia",
+    "testamento"
+   ],
+   "lugares": [
+    "vada"
+   ],
+   "nac": {
+    "fecha": "1853",
+    "aprox": true,
+    "estado": "probable",
+    "fuente": "palentino"
+   },
+   "def": {
+    "fecha": "1900-11-25",
+    "lugar": "palencia",
+    "estado": "confirmado por documento",
+    "fuente": "palentino"
+   },
+   "oficio": {
+    "texto": "Comerciante de curtidos en Palencia",
+    "estado": "confirmado por documento",
+    "fuente": "palentino"
+   },
+   "historia": "Tenía el almacén en la calle Mayor Principal y era del comité republicano de Palencia. Murió con 47 años, y de ahí sale el año en que nació. Su funeral fue en la iglesia de Nuestra Señora de la Calle. Lo presidió un tío suyo, Gonzalo Redondo. Un hermano suyo, José, probablemente, vivía en Cuba en 1888.",
+   "estados": {
+    "padres": [
+     "probable",
+     "potes"
+    ],
+    "madre": [
+     "confirmado por documento",
+     "palentino"
+    ],
+    "lugares": [
+     "probable",
+     "potes"
+    ]
+   }
+  },
+  {
+   "id": "juliana-garcia",
+   "nombre": "Juliana",
+   "ap1": "García",
+   "ap2": "Martín",
+   "sexo": "m",
+   "padre": "juan-garcia",
+   "madre": "marta-martin",
+   "pareja": "angel-velarde-alonso",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por la familia",
+    "testamento"
+   ],
+   "lugares": [
+    "palencia"
+   ],
+   "def": {
+    "fecha": "1925",
+    "lugar": "madrid",
+    "estado": "confirmado por documento",
+    "fuente": "rioja1925"
+   },
+   "historia": "Enviudó en 1900, con hijos pequeños, y siguió un tiempo con el almacén. En 1914 ya vivía en Madrid, y su casa de la calle Mayor Antigua de Palencia salió a subasta por una deuda. Un periódico contó su muerte el 18 de julio de 1925. Tuvo tres hermanos: Fernanda, Jerónima y Dionisio, que vivía en Torrelavega.",
+   "estados": {
+    "padres": [
+     "confirmado por documento",
+     "bopalencia"
+    ],
+    "lugares": [
+     "confirmado por documento",
+     "bopalencia"
+    ],
+    "casa subastada": [
+     "confirmado por documento",
+     "bopalencia"
+    ]
+   }
+  },
+  {
+   "id": "mateo-velarde",
+   "nombre": "Mateo",
+   "ap1": "Velarde",
+   "ap2": "Gómez",
+   "sexo": "h",
+   "pareja": "inocencia-alonso",
+   "vida": "fallecido",
+   "enlace": "probable",
+   "base": [
+    "probable",
+    "potes"
+   ],
+   "lugares": [
+    "vada"
+   ],
+   "notaVida": "No tenemos sus fechas. Ya había muerto en julio de 1888.",
+   "oficio": {
+    "texto": "Maestro de Vada durante casi 40 años",
+    "estado": "confirmado por documento",
+    "fuente": "maestros"
+   },
+   "historia": "Su mujer se llamaba Inocencia y su hijo José se apellidaba Velarde Alonso, como {{angel-velarde-alonso|Ángel}}. Por eso creemos que era el padre de los dos. Falta un papel que lo diga. Empezó de maestro hacia 1845. En 1882 era el número 11 de la provincia, con 36 años y 3 meses de servicio. Dejó de cobrar a finales de mayo de 1884. Al morir dejó deudas, y el juzgado de Potes llamó a José, que vivía en Cuba.",
+   "estados": {
+    "lugares": [
+     "confirmado por documento",
+     "potes"
+    ]
+   }
+  },
+  {
+   "id": "inocencia-alonso",
+   "nombre": "Inocencia",
+   "ap1": "Alonso",
+   "sexo": "m",
+   "pareja": "mateo-velarde",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "palentino"
+   ],
+   "lugares": [
+    "vada"
+   ],
+   "def": {
+    "fecha": "1894-06-25",
+    "lugar": "vada"
+   },
+   "historia": "Murió en Vada un lunes. Lo contó el periódico de Palencia, porque allí vivía su hijo {{angel-velarde-alonso|Ángel}}.",
+   "estados": {
+    "pareja": [
+     "probable",
+     "potes"
+    ],
+    "lugares": [
+     "confirmado por documento",
+     "palentino"
+    ]
+   }
+  },
+  {
+   "id": "juan-garcia",
+   "nombre": "Juan",
+   "ap1": "García",
+   "sexo": "h",
+   "pareja": "marta-martin",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "bopalencia"
+   ],
+   "notaVida": "No tenemos sus fechas. Ya había muerto en 1903.",
+   "historia": "Sale en los papeles de la herencia de su hija Fernanda, hermana de {{juliana-garcia|Juliana}}. No dicen de dónde era."
+  },
+  {
+   "id": "marta-martin",
+   "nombre": "Marta",
+   "ap1": "Martín",
+   "ap2": "Díez",
+   "sexo": "m",
+   "pareja": "juan-garcia",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "palentino"
+   ],
+   "def": {
+    "fecha": "1897-09-26",
+    "lugar": "palencia"
+   },
+   "historia": "El periódico dio la noticia porque era la suegra de {{angel-velarde-alonso|Ángel Velarde}}, el de los curtidos.",
+   "estados": {
+    "pareja": [
+     "confirmado por documento",
+     "bopalencia"
+    ]
+   }
+  },
+  {
+   "id": "quirino-ruiz",
+   "nombre": "Quirino",
+   "ap1": "Ruiz de Cenzano",
+   "ap2": "Herreros",
+   "apellidos": "Ruiz de Cenzano y Herreros",
+   "sexo": "h",
+   "padre": "eugenio-ruiz",
+   "madre": "josefa-herreros",
+   "pareja": "benita-sillero",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por la familia",
+    "sepultura"
+   ],
+   "nac": {
+    "fecha": "1862",
+    "aprox": true,
+    "lugar": "larioja",
+    "estado": "confirmado por documento",
+    "fuente": "logrono"
+   },
+   "def": {
+    "fecha": "1939-03-29",
+    "lugar": "larioja",
+    "estado": "confirmado por documento",
+    "fuente": "logrono"
+   },
+   "lugares": [
+    "larioja"
+   ],
+   "oficio": {
+    "texto": "Escultor y profesor",
+    "estado": "confirmado por documento",
+    "fuente": "bejar"
+   },
+   "historia": "En 1888 llevó una estatua a la Exposición Universal de Barcelona. Dio clase en Béjar desde 1889. Ese año pidió una plaza de profesor en Manila, pero no se la dieron. Vivió en Calahorra hacia 1895 y enseñó en la Escuela de Artes e Industrias de Logroño desde 1903. Se jubiló en 1933. En 1904 heredó de {{eugenio-ruiz|Eugenio}} una casa en la calle Marqués de San Nicolás. Nació y murió en Logroño. Tenía 76 años, y de ahí sale el año en que nació. Su esquela nombra a sus hijos, {{jesus-ruiz|Jesús}} y {{josefa-ruiz|María Josefa}}, y a su hermano {{elias-ruiz|Elías}}.",
+   "estados": {
+    "pareja": [
+     "confirmado por documento",
+     "logrono"
+    ],
+    "plaza en Manila": [
+     "confirmado por documento",
+     "manila"
+    ],
+    "estatua de 1888": [
+     "confirmado por documento",
+     "exposicion"
+    ],
+    "Calahorra y la casa heredada": [
+     "confirmado por documento",
+     "calahorra"
+    ]
+   }
+  },
+  {
+   "id": "benita-sillero",
+   "nombre": "Benita",
+   "ap1": "Sillero",
+   "ap2": "Martínez",
+   "sexo": "m",
+   "pareja": "quirino-ruiz",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por la familia",
+    "sepultura"
+   ],
+   "lugares": [
+    "alcanadre",
+    "larioja"
+   ],
+   "nac": {
+    "fecha": "1862",
+    "aprox": true,
+    "lugar": "alcanadre",
+    "estado": "confirmado por documento",
+    "fuente": "logrono"
+   },
+   "def": {
+    "fecha": "1922-05",
+    "lugar": "larioja",
+    "estado": "confirmado por documento",
+    "fuente": "logrono"
+   },
+   "historia": "Era de Alcanadre, un pueblo de La Rioja junto al Ebro. Murió en Logroño con 59 años, y de ahí sale el año en que nació. La enterraron el 20 de mayo de 1922.",
+   "estados": {
+    "pareja": [
+     "confirmado por documento",
+     "logrono"
+    ],
+    "lugares": [
+     "confirmado por documento",
+     "logrono"
+    ]
+   }
+  },
+  {
+   "id": "eugenio-ruiz",
+   "nombre": "Eugenio",
+   "ap1": "Ruiz de Cenzano",
+   "ap2": "Segura",
+   "sexo": "h",
+   "padre": "valentin-ruiz",
+   "madre": "manuela-segura",
+   "pareja": "josefa-herreros",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por la familia",
+    "sepultura"
+   ],
+   "lugares": [
+    "larioja"
+   ],
+   "nac": {
+    "fecha": "1826",
+    "estado": "probable",
+    "fuente": "repertorio"
+   },
+   "def": {
+    "fecha": "1904-08",
+    "lugar": "larioja",
+    "estado": "confirmado por documento",
+    "fuente": "logrono"
+   },
+   "historia": "Murió a finales de agosto de 1904, con 78 años. Esa edad encaja con el año en que nació según la genealogía. Tenía una casa en la calle Marqués de San Nicolás de Logroño. Su hijo {{quirino-ruiz|Quirino}} la heredó en 1904.",
+   "estados": {
+    "edad al morir": [
+     "confirmado por documento",
+     "logrono"
+    ],
+    "padres y segundo apellido": [
+     "probable",
+     "repertorio"
+    ]
+   }
+  },
+  {
+   "id": "josefa-herreros",
+   "nombre": "Josefa",
+   "ap1": "Herreros",
+   "ap2": "Alcelay",
+   "apellidos": "Herreros y Alcelay",
+   "sexo": "m",
+   "pareja": "eugenio-ruiz",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por la familia",
+    "sepultura"
+   ],
+   "notaVida": "No tenemos sus fechas. Su bisnieta ya vivía en 1936, así que nació hace más de 110 años."
+  },
+  {
+   "id": "valentin-ruiz",
+   "nombre": "Valentín",
+   "ap1": "Ruiz de Cenzano",
+   "ap2": "Jubera",
+   "sexo": "h",
+   "padre": "gregorio-ruiz",
+   "madre": "juana-jubera",
+   "pareja": "manuela-segura",
+   "vida": "fallecido",
+   "enlace": "probable",
+   "base": [
+    "probable",
+    "repertorio"
+   ],
+   "nac": {
+    "fecha": "1787",
+    "lugar": "larioja"
+   },
+   "historia": "Nació en Logroño. En la genealogía de donde sale está escrito «Balentín»."
+  },
+  {
+   "id": "manuela-segura",
+   "nombre": "Manuela",
+   "ap1": "Segura",
+   "ap2": "Uraín",
+   "sexo": "m",
+   "pareja": "valentin-ruiz",
+   "vida": "fallecido",
+   "enlace": "probable",
+   "base": [
+    "probable",
+    "repertorio"
+   ],
+   "notaVida": "No tenemos sus fechas. Su hijo Eugenio nació hacia 1826."
+  },
+  {
+   "id": "gregorio-ruiz",
+   "nombre": "Gregorio",
+   "ap1": "Ruiz de Cenzano",
+   "sexo": "h",
+   "padre": "diego-ruiz",
+   "madre": "josefa-montalbo",
+   "pareja": "juana-jubera",
+   "vida": "fallecido",
+   "enlace": "probable",
+   "base": [
+    "probable",
+    "repertorio"
+   ],
+   "notaVida": "No tenemos sus fechas. Su hijo Valentín nació en 1787.",
+   "historia": "Hay una duda. La genealogía lo llama «Ruiz de Cenzano Segura», pero le da por madre a {{josefa-montalbo|Josefa Montalbo}}. Uno de los dos datos está mal."
+  },
+  {
+   "id": "juana-jubera",
+   "nombre": "Juana",
+   "ap1": "Jubera",
+   "ap2": "Espino",
+   "sexo": "m",
+   "pareja": "gregorio-ruiz",
+   "vida": "fallecido",
+   "enlace": "probable",
+   "base": [
+    "probable",
+    "repertorio"
+   ],
+   "notaVida": "No tenemos sus fechas. Su hijo Valentín nació en 1787."
+  },
+  {
+   "id": "diego-ruiz",
+   "nombre": "Diego",
+   "ap1": "Ruiz de Cenzano",
+   "sexo": "h",
+   "pareja": "josefa-montalbo",
+   "vida": "fallecido",
+   "enlace": "probable",
+   "base": [
+    "probable",
+    "repertorio"
+   ],
+   "notaVida": "No tenemos sus fechas. Su nieto Valentín nació en 1787."
+  },
+  {
+   "id": "josefa-montalbo",
+   "nombre": "Josefa",
+   "ap1": "Montalbo",
+   "sexo": "m",
+   "pareja": "diego-ruiz",
+   "vida": "fallecido",
+   "enlace": "probable",
+   "base": [
+    "probable",
+    "repertorio"
+   ],
+   "notaVida": "No tenemos sus fechas. Su nieto Valentín nació en 1787.",
+   "historia": "Es el eslabón más dudoso: el segundo apellido de {{gregorio-ruiz|Gregorio}} no cuadra con el suyo."
+  },
+  {
+   "id": "santiago-mora-velarde",
+   "nombre": "Santiago",
+   "sexo": "h",
+   "ap1": "Mora",
+   "ap2": "Velarde",
+   "padre": "santiago-mora",
+   "madre": "concepcion-velarde",
+   "vida": "sin confirmar"
+  },
+  {
+   "id": "miguel-mora-velarde",
+   "nombre": "Miguel",
+   "sexo": "h",
+   "ap1": "Mora",
+   "ap2": "Velarde",
+   "padre": "santiago-mora",
+   "madre": "concepcion-velarde",
+   "vida": "sin confirmar"
+  },
+  {
+   "id": "maria-jose-mora-velarde",
+   "nombre": "María José",
+   "sexo": "m",
+   "ap1": "Mora",
+   "ap2": "Velarde",
+   "padre": "santiago-mora",
+   "madre": "concepcion-velarde",
+   "vida": "sin confirmar"
+  },
+  {
+   "id": "paz-mora-velarde",
+   "nombre": "Paz",
+   "sexo": "m",
+   "ap1": "Mora",
+   "ap2": "Velarde",
+   "padre": "santiago-mora",
+   "madre": "concepcion-velarde",
+   "vida": "sin confirmar"
+  },
+  {
+   "id": "alfonso-mora-velarde",
+   "nombre": "Alfonso",
+   "sexo": "h",
+   "ap1": "Mora",
+   "ap2": "Velarde",
+   "padre": "santiago-mora",
+   "madre": "concepcion-velarde",
+   "vida": "sin confirmar"
+  },
+  {
+   "id": "victor-mora-gonzalez",
+   "nombre": "Víctor",
+   "sexo": "h",
+   "ap1": "Mora",
+   "ap2": "González",
+   "padre": "miguel-mora",
+   "madre": "dalmacia-gonzalez",
+   "vida": "fallecido",
+   "lugares": [
+    "tenerife"
+   ],
+   "oficio": {
+    "texto": "Inspector de Hacienda en Tenerife"
+   },
+   "nac": {
+    "fecha": "1924-12",
+    "lugar": "tenerife",
+    "estado": "confirmado por documento",
+    "fuente": "registro1924"
+   },
+   "historia": "El registro civil de Santa Cruz lo apuntó junto a {{dalmacia-victoria-mora-gonzalez|Dalmacia Victoria}}. Probablemente eran mellizos.",
+   "estados": {
+    "mellizos": [
+     "probable",
+     "registro1924"
+    ]
+   }
+  },
+  {
+   "id": "dalmacia-victoria-mora-gonzalez",
+   "nombre": "Dalmacia Victoria",
+   "sexo": "m",
+   "ap1": "Mora",
+   "ap2": "González",
+   "padre": "miguel-mora",
+   "madre": "dalmacia-gonzalez",
+   "vida": "sin confirmar",
+   "base": [
+    "confirmado por documento",
+    "registro1924"
+   ],
+   "lugares": [
+    "tenerife"
+   ],
+   "nac": {
+    "fecha": "1924-12",
+    "lugar": "tenerife"
+   },
+   "historia": "Lleva el nombre de su madre, {{dalmacia-gonzalez|Dalmacia Victoria}}. El registro civil la apuntó junto a {{victor-mora-gonzalez|Víctor}}, así que probablemente eran mellizos. El periódico no dice quiénes eran los padres: lo sabemos por los nombres y los apellidos.",
+   "estados": {
+    "padres": [
+     "probable",
+     "registro1924"
+    ],
+    "mellizos": [
+     "probable",
+     "registro1924"
+    ]
+   }
+  },
+  {
+   "id": "angel-velarde-ruiz-de-cenzano",
+   "nombre": "Miguel Ángel",
+   "sexo": "h",
+   "ap1": "Velarde",
+   "ap2": "Ruiz de Cenzano",
+   "padre": "angel-velarde",
+   "madre": "josefa-ruiz",
+   "vida": "fallecido",
+   "lugares": [
+    "madrid"
+   ],
+   "boda": {
+    "fecha": "1953-05-05",
+    "lugar": "madrid",
+    "estado": "confirmado por documento",
+    "fuente": "nuevarioja"
+   },
+   "oficio": {
+    "texto": "Diplomático. Embajador en Taiwán y en Kenia",
+    "estado": "confirmado por documento",
+    "fuente": "burgos1972"
+   },
+   "historia": "En la familia es el tío Ángel; en los periódicos sale como Miguel Ángel. Entró en la carrera diplomática en 1946 y en 1948 lo mandaron a Jerusalén. En junio de 1971 lo nombraron embajador en la República de China, que es Taiwán, y en enero de 1972, en Kenia. Se casó el 5 de mayo de 1953 en San Francisco el Grande, en Madrid.",
+   "estados": {
+    "que Ángel y Miguel Ángel son el mismo": [
+     "confirmado por la familia",
+     "familia"
+    ],
+    "padres": [
+     "confirmado por documento",
+     "nuevarioja"
+    ],
+    "carrera diplomática y Jerusalén": [
+     "confirmado por documento",
+     "nuevarioja"
+    ],
+    "embajador en China": [
+     "confirmado por documento",
+     "burgos1972"
+    ]
+   }
+  },
+  {
+   "id": "mercedes-velarde-ruiz-de-cenzano",
+   "nombre": "Mercedes",
+   "sexo": "m",
+   "ap1": "Velarde",
+   "ap2": "Ruiz de Cenzano",
+   "padre": "angel-velarde",
+   "madre": "josefa-ruiz",
+   "vida": "fallecido"
+  },
+  {
+   "id": "maria-del-carmen-velarde-ruiz-de-cenzano",
+   "nombre": "María del Carmen",
+   "sexo": "m",
+   "ap1": "Velarde",
+   "ap2": "Ruiz de Cenzano",
+   "padre": "angel-velarde",
+   "madre": "josefa-ruiz",
+   "vida": "fallecido",
+   "lugares": [
+    "madrid"
+   ],
+   "boda": {
+    "fecha": "1949",
+    "lugar": "madrid",
+    "estado": "confirmado por documento",
+    "fuente": "nuevarioja"
+   },
+   "historia": "Se casó en 1949 en la iglesia del Buen Suceso, en Madrid. Su padre, {{angel-velarde|Ángel}}, fue el padrino. Los novios se fueron de viaje a París y Oslo.",
+   "estados": {
+    "padres": [
+     "confirmado por documento",
+     "nuevarioja"
+    ]
+   }
+  },
+  {
+   "id": "elias-ruiz",
+   "nombre": "Elías",
+   "ap1": "Ruiz de Cenzano",
+   "ap2": "Herreros",
+   "sexo": "h",
+   "padre": "eugenio-ruiz",
+   "madre": "josefa-herreros",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "logrono"
+   ],
+   "notaVida": "No tenemos sus fechas. Su hermano Quirino nació hacia 1862.",
+   "historia": "Sale en las dos esquelas de su hermano {{quirino-ruiz|Quirino}}, de 1939 y 1940. En abril de 1940 todavía vivía."
+  },
+  {
+   "id": "jesus-ruiz",
+   "nombre": "Jesús",
+   "ap1": "Ruiz de Cenzano",
+   "ap2": "Sillero",
+   "sexo": "h",
+   "padre": "quirino-ruiz",
+   "madre": "benita-sillero",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "expediente"
+   ],
+   "lugares": [
+    "lodosa",
+    "larioja"
+   ],
+   "nac": {
+    "fecha": "1893",
+    "aprox": true,
+    "lugar": "lodosa"
+   },
+   "def": {
+    "fecha": "1952-12-13",
+    "lugar": "larioja",
+    "estado": "confirmado por documento",
+    "fuente": "logrono"
+   },
+   "oficio": {
+    "texto": "Tesorero de Hacienda en Logroño",
+    "estado": "confirmado por documento",
+    "fuente": "logrono"
+   },
+   "historia": "Hizo el bachillerato en el instituto de Logroño entre 1903 y 1909, con dos premios de dibujo. Su padre, {{quirino-ruiz|Quirino}}, era escultor y profesor. Se casó con Florencia Losa, a la que llamaban Flora, y tuvieron cuatro hijos. Su esquela dice que tenía 60 años, así que quizá nació en 1892.",
+   "estados": {
+    "padres": [
+     "confirmado por documento",
+     "logrono"
+    ],
+    "mujer e hijos": [
+     "confirmado por documento",
+     "logrono"
+    ]
+   }
+  },
+  {
+   "id": "sebastian-roldan-manzano",
+   "nombre": "Sebastián",
+   "sexo": "h",
+   "ap1": "Roldán",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "roldan"
+   ],
+   "ap2": "Manzano",
+   "apellidos": "Roldán del Manzano",
+   "pareja": "francisca-peraza",
+   "padre": "sebastian-roldan-arvelo-hijo",
+   "madre": "josefa-manzano",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "gomera"
+   ],
+   "oficio": {
+    "texto": "Escribano público y mayor del Cabildo de La Gomera"
+   }
+  },
+  {
+   "id": "francisca-peraza",
+   "nombre": "Francisca Teresa",
+   "sexo": "m",
+   "ap1": "Peraza de Ayala",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "roldan"
+   ],
+   "pareja": "sebastian-roldan-manzano",
+   "padre": "juan-febles",
+   "madre": "leonor-peraza",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "El texto deja su apellido en una P. Lo completamos con el segundo apellido de su hijo {{jose-maria-roldan|José María}}."
+  },
+  {
+   "id": "sebastian-roldan-arvelo-hijo",
+   "nombre": "Sebastián",
+   "sexo": "h",
+   "ap1": "Roldán",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "roldan"
+   ],
+   "ap2": "Arvelo",
+   "apellidos": "Roldán de Arvelo",
+   "pareja": "josefa-manzano",
+   "padre": "sebastian-roldan-arvelo",
+   "madre": "maria-manuel",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "boda": {
+    "fecha": "1719",
+    "lugar": "hermigua"
+   },
+   "historia": "Se llamaba igual que su padre."
+  },
+  {
+   "id": "josefa-manzano",
+   "nombre": "Josefa",
+   "sexo": "m",
+   "ap1": "Manzano del Castillo",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "roldan"
+   ],
+   "pareja": "sebastian-roldan-arvelo-hijo",
+   "padre": "lorenzo-manzano",
+   "madre": "catalina-rios",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "juan-febles",
+   "nombre": "Juan",
+   "sexo": "h",
+   "ap1": "Febles",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "roldan"
+   ],
+   "ap2": "Espinosa",
+   "apellidos": "Febles y Espinosa",
+   "pareja": "leonor-peraza",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Su familia venía de la isla de El Hierro."
+  },
+  {
+   "id": "leonor-peraza",
+   "nombre": "Leonor",
+   "sexo": "m",
+   "ap1": "Peraza",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "roldan"
+   ],
+   "pareja": "juan-febles",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Su familia venía de la isla de El Hierro."
+  },
+  {
+   "id": "sebastian-roldan-arvelo",
+   "nombre": "Sebastián",
+   "sexo": "h",
+   "ap1": "Roldán",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "roldan"
+   ],
+   "ap2": "Arvelo",
+   "apellidos": "Roldán de Arvelo",
+   "pareja": "maria-manuel",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "boda": {
+    "fecha": "1674-12-02",
+    "lugar": "hermigua"
+   },
+   "historia": "Es el Roldán más antiguo que conocemos en La Gomera."
+  },
+  {
+   "id": "maria-manuel",
+   "nombre": "María",
+   "sexo": "m",
+   "ap1": "Manuel",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "roldan"
+   ],
+   "pareja": "sebastian-roldan-arvelo",
+   "padre": "antonio-fernandez-mendez",
+   "madre": "francisca-manuel",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Manuel era su apellido, el mismo de su madre."
+  },
+  {
+   "id": "lorenzo-manzano",
+   "nombre": "Lorenzo",
+   "sexo": "h",
+   "ap1": "Manzano",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "roldan"
+   ],
+   "pareja": "catalina-rios",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "catalina-rios",
+   "nombre": "Catalina",
+   "sexo": "m",
+   "ap1": "Ríos",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "roldan"
+   ],
+   "pareja": "lorenzo-manzano",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "apellidos": "de los Ríos"
+  },
+  {
+   "id": "antonio-fernandez-mendez",
+   "nombre": "Antonio",
+   "sexo": "h",
+   "ap1": "Fernández",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "roldan"
+   ],
+   "ap2": "Méndez",
+   "apellidos": "Fernández Méndez",
+   "pareja": "francisca-manuel",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "oficio": {
+    "texto": "Capitán"
+   }
+  },
+  {
+   "id": "francisca-manuel",
+   "nombre": "Francisca",
+   "sexo": "m",
+   "ap1": "Manuel",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "roldan"
+   ],
+   "pareja": "antonio-fernandez-mendez",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "jose-maria-mora",
+   "nombre": "José María",
+   "sexo": "h",
+   "ap1": "Mora",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "aficionados"
+   ],
+   "ap2": "Mora",
+   "apellidos": "Mora y Mora",
+   "pareja": "concepcion-roldan",
+   "padre": "francisco-mora",
+   "madre": "candelaria-mora",
+   "enlace": "probable",
+   "nac": {
+    "fecha": "1815-03-19",
+    "lugar": "vallehermoso"
+   },
+   "def": {
+    "fecha": "1896-09-23"
+   },
+   "historia": "Murió seis semanas después que su mujer. A sus padres los da un solo árbol."
+  },
+  {
+   "id": "concepcion-roldan",
+   "nombre": "María Concepción",
+   "sexo": "m",
+   "ap1": "Roldán",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "aficionados"
+   ],
+   "ap2": "González",
+   "apellidos": "Roldán y González",
+   "pareja": "jose-maria-mora",
+   "padre": "sebastian-roldan",
+   "madre": "catalina-gonzalez",
+   "enlace": "probable",
+   "nac": {
+    "fecha": "1816",
+    "lugar": "vallehermoso"
+   },
+   "def": {
+    "fecha": "1896-08-11"
+   }
+  },
+  {
+   "id": "francisco-mora",
+   "nombre": "Francisco",
+   "sexo": "h",
+   "ap1": "Mora",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "aficionados"
+   ],
+   "ap2": "Fernández",
+   "apellidos": "Mora y Fernández",
+   "pareja": "candelaria-mora",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Lo da un solo árbol."
+  },
+  {
+   "id": "candelaria-mora",
+   "nombre": "María Candelaria",
+   "sexo": "m",
+   "ap1": "Mora",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "aficionados"
+   ],
+   "ap2": "Salazar",
+   "apellidos": "Mora y Salazar",
+   "pareja": "francisco-mora",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "La da un solo árbol."
+  },
+  {
+   "id": "sebastian-roldan",
+   "nombre": "Sebastián",
+   "sexo": "h",
+   "ap1": "Roldán",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "aficionados"
+   ],
+   "ap2": "Castilla",
+   "apellidos": "Roldán y Castilla",
+   "pareja": "catalina-gonzalez",
+   "padre": "jose-maria-roldan",
+   "madre": "manuela-castilla",
+   "enlace": "probable",
+   "nac": {
+    "fecha": "1785",
+    "lugar": "vallehermoso"
+   },
+   "def": {
+    "fecha": "1861"
+   },
+   "boda": {
+    "fecha": "1804-06-07"
+   }
+  },
+  {
+   "id": "catalina-gonzalez",
+   "nombre": "Catalina",
+   "sexo": "m",
+   "ap1": "González",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "aficionados"
+   ],
+   "pareja": "sebastian-roldan",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Un árbol la llama González Fernández Manrique de Lara."
+  },
+  {
+   "id": "jose-maria-roldan",
+   "nombre": "José María",
+   "sexo": "h",
+   "ap1": "Roldán",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "aficionados"
+   ],
+   "ap2": "Peraza de Ayala",
+   "apellidos": "Roldán y Peraza de Ayala",
+   "pareja": "manuela-castilla",
+   "padre": "sebastian-roldan-manzano",
+   "madre": "francisca-peraza",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "gomera"
+   ],
+   "oficio": {
+    "texto": "Regidor y alcalde mayor de La Gomera, elegido en 1803",
+    "estado": "probable",
+    "fuente": "roldan"
+   },
+   "historia": "Los árboles y el texto sobre los Roldán coinciden en sus dos apellidos, en la isla y en la época. Falta un papel que diga que es el mismo.",
+   "estados": {
+    "padres": [
+     "probable",
+     "roldan"
+    ],
+    "lugares": [
+     "probable",
+     "roldan"
+    ]
+   }
+  },
+  {
+   "id": "manuela-castilla",
+   "nombre": "María Manuela",
+   "sexo": "m",
+   "ap1": "Castilla",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "aficionados"
+   ],
+   "ap2": "Armas",
+   "apellidos": "Castilla y Armas",
+   "pareja": "jose-maria-roldan",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "miguel-trujillo",
+   "nombre": "Miguel",
+   "sexo": "h",
+   "ap1": "Trujillo",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "aficionados"
+   ],
+   "ap2": "Mora",
+   "apellidos": "Trujillo y Mora",
+   "pareja": "emilia-grasso",
+   "padre": "lorenzo-trujillo",
+   "madre": "maria-mora",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "boda": {
+    "fecha": "1852-01-03",
+    "lugar": "hermigua"
+   },
+   "oficio": {
+    "texto": "Propietario"
+   }
+  },
+  {
+   "id": "emilia-grasso",
+   "nombre": "Emilia",
+   "sexo": "m",
+   "ap1": "Grasso",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "aficionados"
+   ],
+   "ap2": "Borsone",
+   "apellidos": "Grasso y Borsone",
+   "pareja": "miguel-trujillo",
+   "padre": "francisco-grasso",
+   "madre": "ana-borsone",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "hermigua"
+   ],
+   "historia": "Un árbol escribe Bruzón en vez de Borsone."
+  },
+  {
+   "id": "lorenzo-trujillo",
+   "nombre": "Lorenzo",
+   "sexo": "h",
+   "ap1": "Trujillo",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "aficionados"
+   ],
+   "ap2": "Fernández",
+   "apellidos": "Trujillo y Fernández",
+   "pareja": "maria-mora",
+   "padre": "jose-maria-trujillo",
+   "madre": "luz-fernandez",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "boda": {
+    "fecha": "1823-03-03",
+    "lugar": "hermigua"
+   },
+   "oficio": {
+    "texto": "Capitán de milicias de Canarias"
+   }
+  },
+  {
+   "id": "maria-mora",
+   "nombre": "María",
+   "sexo": "m",
+   "ap1": "Mora",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "aficionados"
+   ],
+   "ap2": "Mora",
+   "apellidos": "Mora y Mora",
+   "pareja": "lorenzo-trujillo",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Un árbol la llama Mora y Salazar."
+  },
+  {
+   "id": "jose-maria-trujillo",
+   "nombre": "José María",
+   "sexo": "h",
+   "ap1": "Trujillo",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "aficionados"
+   ],
+   "ap2": "Manrique de Lara",
+   "apellidos": "Trujillo y Manrique de Lara",
+   "pareja": "luz-fernandez",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas."
+  },
+  {
+   "id": "luz-fernandez",
+   "nombre": "María de la Luz",
+   "sexo": "m",
+   "ap1": "Fernández García",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "aficionados"
+   ],
+   "pareja": "jose-maria-trujillo",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Un árbol añade los apellidos Llarena y Carrasco."
+  },
+  {
+   "id": "francisco-grasso",
+   "nombre": "Francisco",
+   "sexo": "h",
+   "ap1": "Grasso",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "aficionados"
+   ],
+   "pareja": "ana-borsone",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "hermigua"
+   ],
+   "historia": "Un periódico de 1837 nombra a un Francisco Grasso con tierras en Hermigua. El nombre, el pueblo y la época encajan. Falta el papel que diga que era el padre de {{emilia-grasso|Emilia}}.",
+   "estados": {
+    "Hermigua en 1837": [
+     "probable",
+     "atlante"
+    ]
+   }
+  },
+  {
+   "id": "ana-borsone",
+   "nombre": "Ana",
+   "sexo": "m",
+   "ap1": "Borsone",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "aficionados"
+   ],
+   "pareja": "francisco-grasso",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Otro árbol la llama Ana Bruzón."
+  },
+  {
+   "id": "maria-catalina-hernandez",
+   "nombre": "María Catalina",
+   "sexo": "m",
+   "ap1": "Hernández",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "aficionados"
+   ],
+   "pareja": "agustin-gonzalez",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas."
+  }
+ ],
+ "documentos": [
+  {
+   "id": "candidatura",
+   "anio": 1936,
+   "fecha": "Hacia febrero de 1936 (la hoja no lleva fecha)",
+   "titulo": "Candidatura por Madrid",
+   "fuente": [
+    "candidatura"
+   ],
+   "ramas": [
+    "r3"
+   ],
+   "personas": [
+    "angel-velarde"
+   ],
+   "que": "Lista del Frente Nacional Contrarrevolucionario por Madrid capital. {{angel-velarde|Ángel Velarde García}} va el cuarto, en la misma lista que Gil Robles y Calvo Sotelo.",
+   "procede": "Foto de la familia",
+   "paginas": [
+    {
+     "img": "documentos/candidatura-madrid.jpg",
+     "marca": [
+      6,
+      37.2,
+      47,
+      4.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boe-1938",
+   "anio": 1938,
+   "fecha": "7 de agosto de 1938",
+   "titulo": "Ascenso a teniente",
+   "fuente": [
+    "boe"
+   ],
+   "ramas": [
+    "r1"
+   ],
+   "personas": [
+    "santiago-mora"
+   ],
+   "que": "{{santiago-mora|Santiago Mora González}} aparece entre los alféreces que ascienden a teniente provisional de Infantería, con antigüedad de 27 de julio, tras un curso en la Academia de Toledo.",
+   "procede": "Boletín Oficial del Estado, número 38, página 606",
+   "paginas": [
+    {
+     "img": "documentos/boe-1938-p606.jpg",
+     "marca": [
+      39.4,
+      44,
+      22.6,
+      1.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relato",
+   "anio": 1936,
+   "fecha": "Cuenta hechos de marzo de 1936",
+   "titulo": "El relato de Concepción",
+   "ramas": [
+    "r3"
+   ],
+   "personas": [
+    "angel-velarde",
+    "concepcion-velarde"
+   ],
+   "fuente": [
+    "relato"
+   ],
+   "que": "Cómo {{angel-velarde|Ángel Velarde}} escapó de Madrid y cruzó los Pirineos. Está copiado tal cual, con sus palabras. El texto que tenemos se corta a media frase.",
+   "procede": "Escrito por {{concepcion-velarde|Concepción}}",
+   "paginas": [
+    {
+     "texto": "Como habia sido el Gobernador Civil de Asturias, Leon Palencia y Guipuzcoa, fueron asesinarle. Su amigo el general Emilio Mola (General Mola = Principe de Vergara), le avisó de que iban a asesinarle en unos días. fueron a darle el paseillo. Tu abuela, le recuerda colgado de la ventana. Y entonces tomo la decisión de huir de españa en marzo del 36... un mes despues de las elecciones y cuatro antes de que empezase la guerra. Porque iban a pegarle dos tiros... en vez de esconderse en un armario, se colgo de la ventana dando a la calle. Con riesgo de caer y morir. Y huyendo por los pirineos se quedó ciego (la ceguera de la nieve), teniendo que tirarse esquiando sin ver. Como tenia chofer y coche del Ministerio, un sobrino suyo que conducia muy bien le llevo, mientras que le seguian unos escoltas que en realidad tambien le perseguian para matarle. Llegados a Leon el dijo que como iba más rapido que ellos, les esperaba en el hotel. Y se vieron allí. Lo hizo así para que se confiasen. Saliendo d"
+    }
+   ]
+  },
+  {
+   "id": "expediente",
+   "anio": 1903,
+   "fecha": "De septiembre de 1903 a 1910",
+   "titulo": "El expediente de Jesús",
+   "ramas": [
+    "r4"
+   ],
+   "personas": [
+    "jesus-ruiz"
+   ],
+   "fuente": [
+    "expediente"
+   ],
+   "que": "Las notas de {{jesus-ruiz|Jesús Ruiz de Cenzano}} en Logroño, desde el ingreso hasta los estudios de maestro. Dice que nació en Lodosa, Navarra. Sacó sobresaliente y premio dos años seguidos en dibujo.",
+   "procede": "Escuela Normal de Logroño, expediente 1432. Universidad de La Rioja, archivo digital",
+   "paginas": [
+    {
+     "img": "documentos/expediente-1903-1.jpg",
+     "marca": [
+      17.1,
+      63.6,
+      62,
+      3.3
+     ]
+    },
+    {
+     "img": "documentos/expediente-1903-2.jpg",
+     "marca": [
+      12.8,
+      7.1,
+      66.3,
+      3.9
+     ]
+    },
+    {
+     "img": "documentos/expediente-1903-3.jpg"
+    }
+   ]
+  },
+  {
+   "id": "exposicion",
+   "anio": 1888,
+   "fecha": "1888",
+   "titulo": "Una estatua en Barcelona",
+   "ramas": [
+    "r4"
+   ],
+   "personas": [
+    "quirino-ruiz"
+   ],
+   "fuente": [
+    "exposicion"
+   ],
+   "que": "{{quirino-ruiz|Quirino Ruiz de Cenzano}} llevó a la Exposición Universal de Barcelona una estatua de yeso titulada «El Estudiantillo».",
+   "procede": "Catálogo oficial de la sección española, página 204. Universidad Autónoma de Barcelona",
+   "paginas": [
+    {
+     "img": "documentos/exposicion-1888-p204.jpg",
+     "marca": [
+      55.7,
+      71.9,
+      41.7,
+      8.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bejar",
+   "anio": 1889,
+   "fecha": "Cuenta hechos de 1889 a 1933",
+   "titulo": "Profesor en Béjar y Logroño",
+   "ramas": [
+    "r4"
+   ],
+   "personas": [
+    "quirino-ruiz"
+   ],
+   "fuente": [
+    "bejar"
+   ],
+   "que": "Dice dónde dio clase {{quirino-ruiz|Quirino Ruiz de Cenzano y Herreros}} y que se jubiló en 1933.",
+   "procede": "«El arte en Béjar. 1900-1950», de Pablo Puente Aparicio, página 554",
+   "paginas": [
+    {
+     "img": "documentos/bejar-p554.jpg",
+     "marca": [
+      38.6,
+      51.6,
+      49.9,
+      11.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "apellidos",
+   "anio": 2020,
+   "fecha": "Sin fecha",
+   "titulo": "Apellidos de mis hijos",
+   "ramas": [
+    "r1",
+    "r2",
+    "r3",
+    "r4"
+   ],
+   "personas": [
+    "gonzalo-mora",
+    "santiago",
+    "rocio",
+    "mauricio-mora",
+    "catalina-trujillo",
+    "agustin-gonzalez",
+    "angel-velarde-alonso",
+    "juliana-garcia",
+    "quirino-ruiz",
+    "benita-sillero",
+    "eugenio-ruiz",
+    "josefa-herreros"
+   ],
+   "fuente": [
+    "apellidos",
+    "testamento",
+    "sepultura"
+   ],
+   "que": "Lista de apellidos hecha por {{gonzalo-mora|Gonzalo}}. Recoge el testamento de {{angel-velarde|Ángel}}, lo que contó el tío {{victor-mora-gonzalez|Víctor}} y la sepultura de Logroño. Él mismo avisa de que puede tener errores.",
+   "procede": "Documento de Word de la familia",
+   "paginas": [
+    {
+     "img": "documentos/apellidos-1.jpg",
+     "marca": [
+      [
+       10.1,
+       68.9,
+       51.7,
+       1.6
+      ],
+      [
+       10.1,
+       74,
+       36,
+       3.1
+      ],
+      [
+       10.1,
+       95.1,
+       75.6,
+       3.2
+      ]
+     ]
+    },
+    {
+     "img": "documentos/apellidos-2.jpg"
+    }
+   ]
+  },
+  {
+   "id": "velarde-1935",
+   "anio": 1935,
+   "fecha": "Noviembre y diciembre de 1935",
+   "titulo": "Ángel, en la lista de funcionarios",
+   "ramas": [
+    "r3"
+   ],
+   "personas": [
+    "angel-velarde"
+   ],
+   "fuente": [
+    "escalafon"
+   ],
+   "que": "Da el día en que nació {{angel-velarde|Ángel Velarde García}}: el 18 de agosto de 1896. La segunda hoja cuenta que dejó el gobierno de Asturias.",
+   "procede": "Noticias de 1935 recogidas por la Real Academia Matritense de Heráldica y Genealogía, páginas 176 y 196",
+   "paginas": [
+    {
+     "img": "documentos/velarde-1935-a.jpg",
+     "marca": [
+      11.1,
+      54.8,
+      72.9,
+      1.6
+     ]
+    },
+    {
+     "img": "documentos/velarde-1935-b.jpg",
+     "marca": [
+      11.2,
+      41.3,
+      77.5,
+      3.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gaceta",
+   "anio": 1935,
+   "fecha": "24 de diciembre de 1935",
+   "titulo": "Ángel deja Asturias",
+   "ramas": [
+    "r3"
+   ],
+   "personas": [
+    "angel-velarde"
+   ],
+   "fuente": [
+    "gaceta"
+   ],
+   "que": "El presidente de la República acepta la dimisión de {{angel-velarde|Ángel Velarde García}} como gobernador general de Oviedo.",
+   "procede": "Gaceta de Madrid, número 358, página 2538",
+   "paginas": [
+    {
+     "img": "documentos/gaceta-1935-p2538.jpg",
+     "marca": [
+      36.8,
+      76.7,
+      26.1,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discurso",
+   "anio": 1936,
+   "fecha": "Febrero de 1936",
+   "titulo": "El discurso de Ángel",
+   "ramas": [
+    "r3"
+   ],
+   "personas": [
+    "angel-velarde"
+   ],
+   "fuente": [
+    "discurso"
+   ],
+   "que": "Discurso de {{angel-velarde|Ángel Velarde}} como candidato por Madrid. Habla de Vizcaya y de Asturias, y dice que nació de padres republicanos.",
+   "procede": "Hoja impresa. Biblioteca Digital de Castilla y León",
+   "paginas": [
+    {
+     "img": "documentos/discurso-velarde-1.jpg",
+     "marca": [
+      10,
+      7.7,
+      78.6,
+      15.7
+     ]
+    },
+    {
+     "img": "documentos/discurso-velarde-2.jpg",
+     "marca": [
+      63.7,
+      49.4,
+      23.6,
+      4.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boda-1913",
+   "anio": 1913,
+   "fecha": "Agosto y septiembre de 1913",
+   "titulo": "La boda de Miguel y Dalmacia",
+   "ramas": [
+    "r1",
+    "r2"
+   ],
+   "personas": [
+    "miguel-mora",
+    "dalmacia-gonzalez"
+   ],
+   "fuente": [
+    "laprensa"
+   ],
+   "que": "El periódico cuenta que {{miguel-mora|Miguel Mora Trujillo}} se ha casado en Guía de Tenerife con {{dalmacia-gonzalez|Dalmacia González Hernández}}. Dos semanas después los recién casados visitan Vallehermoso. Van con ellos Camila, Conchita y Domingo, hermanos de Miguel, y Agustín, su hermano político.",
+   "procede": "La Prensa, de Santa Cruz de Tenerife, 15 de agosto y 8 de septiembre de 1913, página 1. Biblioteca Virtual de Prensa Histórica. Páginas guardadas por {{santiago|Santiago}}",
+   "paginas": [
+    {
+     "img": "documentos/prensa-1913-boda.jpg",
+     "marca": [
+      6,
+      38,
+      66,
+      21.5
+     ],
+     "pie": "Recorte de La Prensa, 15 de agosto de 1913"
+    },
+    {
+     "img": "documentos/prensa-1913-08-15-p1.jpg",
+     "marca": [
+      79,
+      30.3,
+      14.6,
+      3.2
+     ],
+     "pie": "La Prensa, 15 de agosto de 1913. La página entera"
+    },
+    {
+     "img": "documentos/prensa-1913-09-08-p1.jpg",
+     "marca": [
+      21,
+      62,
+      14.6,
+      12.4
+     ],
+     "pie": "La Prensa, 8 de septiembre de 1913. La visita a Vallehermoso"
+    }
+   ]
+  },
+  {
+   "id": "esquela-1931",
+   "anio": 1931,
+   "fecha": "14 y 19 de marzo de 1931",
+   "titulo": "La esquela de Mauricio Mora",
+   "ramas": [
+    "r1"
+   ],
+   "personas": [
+    "mauricio-mora",
+    "catalina-trujillo",
+    "miguel-mora"
+   ],
+   "fuente": [
+    "laprensa"
+   ],
+   "que": "Dice que {{mauricio-mora|Mauricio Mora Roldán}} murió en Santiago, en La Gomera, el 11 de marzo de 1931. Nombra a su viuda, {{catalina-trujillo|Catalina Trujillo Grasso}}, y a ocho hijos. El primero es {{miguel-mora|Miguel}}. Cinco días antes, el periódico contaba que Miguel era socio apoderado de la casa José Mora y Hermano.",
+   "procede": "La Prensa, de Santa Cruz de Tenerife, 14 de marzo, página 3, y 19 de marzo, página 2. Biblioteca Virtual de Prensa Histórica. Páginas guardadas por {{santiago|Santiago}}",
+   "paginas": [
+    {
+     "img": "documentos/prensa-1931-esquela.jpg",
+     "marca": [
+      [
+       23.5,
+       32.5,
+       63,
+       5.2
+      ],
+      [
+       8.5,
+       39.3,
+       83,
+       19.5
+      ]
+     ],
+     "pie": "Recorte de La Prensa, 19 de marzo de 1931"
+    },
+    {
+     "img": "documentos/prensa-1931-03-19-p2.jpg",
+     "marca": [
+      2,
+      18,
+      31.6,
+      12.2
+     ],
+     "pie": "La Prensa, 19 de marzo de 1931. La página entera"
+    },
+    {
+     "img": "documentos/prensa-1931-03-14-p3.jpg",
+     "marca": [
+      66.8,
+      17.3,
+      15.8,
+      4.3
+     ],
+     "pie": "La Prensa, 14 de marzo de 1931. La noticia de su muerte"
+    }
+   ]
+  },
+  {
+   "id": "maestros-1882",
+   "anio": 1882,
+   "fecha": "1882 y 1888",
+   "titulo": "El maestro de Vada, en la lista",
+   "ramas": [
+    "r3"
+   ],
+   "personas": [
+    "mateo-velarde"
+   ],
+   "fuente": [
+    "maestros"
+   ],
+   "que": "La lista de maestros de la provincia pone a {{mateo-velarde|Mateo Velarde Gómez}} en Vada, con 36 años y 3 meses de servicio.",
+   "procede": "Boletín Oficial de Santander, 9 de mayo de 1882 y 13 de junio de 1888, página 2. Biblioteca Virtual de Prensa Histórica. Página de 1888 guardada por {{santiago|Santiago}}",
+   "paginas": [
+    {
+     "img": "documentos/maestros-1882.jpg",
+     "marca": [
+      11.5,
+      86.6,
+      86,
+      4.2
+     ],
+     "pie": "Recorte del Boletín de Santander, 9 de mayo de 1882. Mateo es el número 11"
+    },
+    {
+     "img": "documentos/boletin-santander-1888-06-13-p2.jpg",
+     "marca": [
+      [
+       6.2,
+       30.5,
+       30.5,
+       1.2
+      ],
+      [
+       69,
+       55.6,
+       29.5,
+       3.9
+      ]
+     ],
+     "pie": "Boletín de Santander, 13 de junio de 1888. Las últimas pagas de Mateo"
+    },
+    {
+     "texto": "Boletín de Santander, 13 de junio de 1888, página 2. Resumen, con nuestras palabras:\n\nEs la paga extra de los maestros del curso de 1883 a 1884. A casi todos les toca el año entero: 125 pesetas. A Mateo Velarde Gómez, solo diez meses y veinticinco días: 112,85 pesetas.\n\nSi el curso empezaba el 1 de julio, dejó la escuela hacia el 25 de mayo de 1884. El papel no dice si se jubiló o si murió."
+    }
+   ]
+  },
+  {
+   "id": "roldan-gomera",
+   "anio": 2026,
+   "fecha": "Visto en diciembre de 2026",
+   "titulo": "Los Roldán de La Gomera",
+   "ramas": [
+    "r1"
+   ],
+   "personas": [
+    "jose-maria-roldan",
+    "sebastian-roldan-manzano",
+    "francisca-peraza",
+    "sebastian-roldan-arvelo-hijo",
+    "josefa-manzano",
+    "juan-febles",
+    "leonor-peraza",
+    "sebastian-roldan-arvelo",
+    "maria-manuel",
+    "lorenzo-manzano",
+    "catalina-rios",
+    "antonio-fernandez-mendez",
+    "francisca-manuel"
+   ],
+   "fuente": [
+    "roldan"
+   ],
+   "que": "Un texto sobre el apellido que va de una boda de 1674 en Hermigua a {{jose-maria-roldan|José María Roldán}}, alcalde mayor en 1803.",
+   "procede": "Página del Heraldrys Institute. La dirección está en la carpeta de notas",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nSebastián Roldán de Arvelo se casó en Hermigua el 2 de diciembre de 1674 con María Manuel. Ella era hija del capitán Antonio Fernández Méndez y de Francisca Manuel.\n\nSu hijo, también Sebastián, se casó en Hermigua en 1719 con Josefa Manzano del Castillo, hija de Lorenzo Manzano y de Catalina de los Ríos.\n\nEl hijo de estos, Sebastián Roldán del Manzano, fue escribano mayor del Cabildo. Se casó con Francisca Teresa, hija de Juan Febles y Espinosa y de Leonor Peraza, de familia de El Hierro.\n\nDe ellos nació José María Roldán y Peraza de Ayala, regidor y alcalde mayor de la isla, elegido en diciembre de 1803.\n\nQué falta: la página no enseña partidas ni dice de dónde saca los datos. Por eso van todos como probables."
+    }
+   ]
+  },
+  {
+   "id": "gomera-arboles",
+   "anio": 2026,
+   "fecha": "Visto en diciembre de 2026",
+   "titulo": "Los árboles de La Gomera",
+   "ramas": [
+    "r1",
+    "r2"
+   ],
+   "personas": [
+    "miguel-mora",
+    "dalmacia-gonzalez",
+    "agustin-gonzalez",
+    "maria-catalina-hernandez",
+    "mauricio-mora",
+    "catalina-trujillo",
+    "jose-maria-mora",
+    "concepcion-roldan",
+    "francisco-mora",
+    "candelaria-mora",
+    "sebastian-roldan",
+    "catalina-gonzalez",
+    "jose-maria-roldan",
+    "manuela-castilla",
+    "miguel-trujillo",
+    "emilia-grasso",
+    "lorenzo-trujillo",
+    "maria-mora",
+    "jose-maria-trujillo",
+    "luz-fernandez",
+    "francisco-grasso",
+    "ana-borsone"
+   ],
+   "fuente": [
+    "aficionados"
+   ],
+   "que": "Lo que dicen varios árboles de aficionados sobre los Mora, los Trujillo y los González, y en qué no se ponen de acuerdo. No enseñan partidas.",
+   "procede": "Buscador de Geneanet. Las direcciones están en la carpeta de notas",
+   "paginas": [
+    {
+     "texto": "En qué coinciden:\n\nMauricio Mora Roldán y Catalina Trujillo Grasso se casaron el 8 de febrero de 1878 y tuvieron nueve hijos. Él era hijo de José María Mora y Mora y de Concepción Roldán González. Ella, de Miguel Trujillo Mora y de Emilia Grasso.\n\nMiguel Mora Trujillo se casó con Dalmacia Victoria González Hernández. Tuvieron seis hijos.\n\nEn qué no coinciden:\n\nNacimiento de Miguel: 22 de abril de 1879 o de 1876.\nBoda de Miguel y Dalmacia: 16 de agosto de 1913 o 16 de diciembre de 1933.\nMuerte de Dalmacia: 1939 o 1950.\nNacimiento de Mauricio: 11 o 30 de enero de 1851.\nMuerte de Catalina: 1 de marzo o 1 de junio de 1939.\n\nUna fecha rara: Miguel, su madre y su mujer salen nacidos un 22 de abril. Parece un error que se ha ido copiando."
+    }
+   ]
+  },
+  {
+   "id": "vada-1888",
+   "anio": 1888,
+   "fecha": "2 de agosto de 1888",
+   "titulo": "La herencia del maestro de Vada",
+   "ramas": [
+    "r3"
+   ],
+   "personas": [
+    "mateo-velarde",
+    "inocencia-alonso",
+    "angel-velarde-alonso"
+   ],
+   "fuente": [
+    "potes"
+   ],
+   "que": "El juzgado de Potes llama a José Velarde Alonso, hijo de Mateo y de Inocencia, para repartir la herencia de {{mateo-velarde|Mateo Velarde Gómez}}. No nombra a {{angel-velarde-alonso|Ángel}}.",
+   "procede": "Boletín Oficial de Santander, página 4. Biblioteca Virtual de Prensa Histórica. Página guardada por {{santiago|Santiago}}",
+   "paginas": [
+    {
+     "img": "documentos/boletin-santander-1888-p4.jpg",
+     "marca": [
+      [
+       31.7,
+       71.8,
+       22.2,
+       21.6
+      ],
+      [
+       54.7,
+       65.9,
+       21.8,
+       21.3
+      ]
+     ],
+     "pie": "Boletín de Santander, 2 de agosto de 1888. La herencia de Mateo"
+    },
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nEl juez de Potes, Fernández Lomana, busca a José Velarde Alonso, natural de Vada, hijo de Mateo y de Inocencia. Vive en Cuba y nadie sabe dónde.\n\nVarios vecinos a los que se debía dinero han pedido que se reparta la herencia de Mateo Velarde Gómez, maestro de primera enseñanza y vecino que fue de Vada.\n\nJosé y todos los que crean tener derecho a la herencia tienen cuarenta días para presentarse.\n\nEstá firmado en Potes el 11 de julio de 1888."
+    }
+   ]
+  },
+  {
+   "id": "velarde-palencia",
+   "anio": 1900,
+   "fecha": "De 1893 a 1934",
+   "titulo": "Los Velarde en El Diario Palentino",
+   "ramas": [
+    "r3"
+   ],
+   "personas": [
+    "inocencia-alonso",
+    "marta-martin",
+    "angel-velarde-alonso",
+    "juliana-garcia",
+    "angel-velarde"
+   ],
+   "fuente": [
+    "palentino"
+   ],
+   "que": "Cinco noticias de la familia. Dan las muertes de la niña Elisa, de {{inocencia-alonso|Inocencia Alonso}}, de {{marta-martin|Marta Martín}} y de {{angel-velarde-alonso|Ángel Velarde Alonso}}.",
+   "procede": "El Diario Palentino. Biblioteca Virtual de Prensa Histórica. Páginas guardadas por {{santiago|Santiago}}",
+   "paginas": [
+    {
+     "img": "documentos/palentino-1893-p1.jpg",
+     "marca": [
+      4,
+      42.2,
+      20.8,
+      21.6
+     ],
+     "pie": "23 de noviembre de 1893. La esquela de la niña Elisa"
+    },
+    {
+     "img": "documentos/palentino-1894-p3.jpg",
+     "marca": [
+      25.8,
+      22.2,
+      21.3,
+      6.1
+     ],
+     "pie": "27 de junio de 1894. La muerte de Inocencia"
+    },
+    {
+     "img": "documentos/palentino-1897-p3.jpg",
+     "marca": [
+      24.9,
+      44.2,
+      21.2,
+      5.2
+     ],
+     "pie": "27 de septiembre de 1897. La muerte de Marta"
+    },
+    {
+     "img": "documentos/palentino-1900-p2.jpg",
+     "marca": [
+      [
+       50,
+       82.2,
+       22.4,
+       15.2
+      ],
+      [
+       74,
+       3.6,
+       21.8,
+       22.8
+      ]
+     ],
+     "pie": "26 de noviembre de 1900. La muerte de Ángel y su entierro"
+    },
+    {
+     "img": "documentos/palentino-1900-p3.jpg",
+     "marca": [
+      47.1,
+      25.6,
+      22,
+      9.2
+     ],
+     "pie": "26 de noviembre de 1900. Ángel en el registro civil"
+    },
+    {
+     "img": "documentos/palentino-1934-p3.jpg",
+     "marca": [
+      84.2,
+      36,
+      14.2,
+      61
+     ],
+     "pie": "17 de marzo de 1934. El gobernador visita la Casa Palentina"
+    },
+    {
+     "texto": "23 de noviembre de 1893. Ángel Velarde y Juliana García anuncian la muerte de su hija Elisa Velarde García, de dos años y medio. Al día siguiente el periódico la llama Eloísa. Nos fiamos de la esquela, que es de los padres.\n\n27 de junio de 1894. «El lunes último falleció en el pueblo de Vada, provincia de Santander, doña Inocencia Alonso, madre de nuestro convecino y amigo D. Angel Velarde».\n\n27 de septiembre de 1897. «Ayer falleció en esta población D.ª Marta Martín Díez, madre política del conocido industrial D. Angel Velarde»."
+    },
+    {
+     "texto": "26 de noviembre de 1900. Cuenta que Ángel Velarde Alonso murió la víspera, a las siete de la mañana, después de una larga enfermedad. Llevaba mucho tiempo en Palencia y la consideraba su cuna. Era republicano y estaba en el comité del partido, pero nunca quiso presentarse a un cargo público.\n\nEl funeral fue en la iglesia de Nuestra Señora de la Calle. Presidieron el duelo Gonzalo Redondo, tío suyo, y sus sobrinos Arturo, Domiciano y Abundio García, Emilio Acítores y Eleuterio Paredes.\n\nEl registro civil dice: casado, de 47 años, Plaza Mayor, 11.\n\n17 de marzo de 1934. Su hijo, ya gobernador de Vizcaya, visita la Casa Palentina de Bilbao: «Nació en Palencia, siendo sus padres de Santander». Cuenta que de niño vivió cerca de la iglesia de San Miguel y que allí comía flor de acacia."
+    }
+   ]
+  },
+  {
+   "id": "boletin-palencia",
+   "anio": 1903,
+   "fecha": "1903, 1914 y 1917",
+   "titulo": "Los García Martín en el boletín",
+   "ramas": [
+    "r3"
+   ],
+   "personas": [
+    "juan-garcia",
+    "marta-martin",
+    "juliana-garcia",
+    "angel-velarde"
+   ],
+   "fuente": [
+    "bopalencia"
+   ],
+   "que": "Tres anuncios oficiales. Dan los padres y hermanos de {{juliana-garcia|Juliana García Martín}} y el nacimiento de su hijo {{angel-velarde|Ángel}}.",
+   "procede": "Boletín Oficial de Palencia. Biblioteca Virtual de Prensa Histórica. Páginas guardadas por {{santiago|Santiago}}",
+   "paginas": [
+    {
+     "img": "documentos/boletin-palencia-1903-p4.jpg",
+     "marca": [
+      3.4,
+      25.4,
+      23.7,
+      59.5
+     ],
+     "pie": "24 de septiembre de 1903. Los padres y hermanos de Juliana"
+    },
+    {
+     "img": "documentos/boletin-palencia-1914-p3.jpg",
+     "marca": [
+      [
+       51.5,
+       85.6,
+       22.5,
+       11.1
+      ],
+      [
+       75,
+       3.6,
+       22.8,
+       67.3
+      ]
+     ],
+     "pie": "2 de diciembre de 1914. La subasta de la casa"
+    },
+    {
+     "img": "documentos/boletin-palencia-1917-p4.jpg",
+     "marca": [
+      30.4,
+      74.2,
+      22.4,
+      3.6
+     ],
+     "pie": "12 de enero de 1917. El nacimiento de Ángel"
+    },
+    {
+     "texto": "Resumen, con nuestras palabras:\n\n24 de septiembre de 1903. Fernanda García Martín murió en Palencia el 25 de noviembre de 1902, con 47 años y sin testamento. Era hija de Juan y de Marta, ya difuntos. Piden la herencia su viudo, Juan Ventura Puertas, y sus hermanos: Dionisio, de Torrelavega; Jerónima, de Valladolid, y Juliana, de Palencia.\n\n2 de diciembre de 1914. Se subasta la casa de Juliana, vecina de Madrid, en la calle Mayor Antigua, 150. La tasan en 7.750 pesetas.\n\n12 de enero de 1917. Lista de mozos: «Angel Velarde García, hijo de Angel y Juliana, nació el 18 de Agosto de 1896»."
+    }
+   ]
+  },
+  {
+   "id": "rioja-1925",
+   "anio": 1925,
+   "fecha": "18 de julio de 1925",
+   "titulo": "La muerte de Juliana",
+   "ramas": [
+    "r3",
+    "r4"
+   ],
+   "personas": [
+    "juliana-garcia",
+    "angel-velarde-alonso",
+    "angel-velarde",
+    "josefa-ruiz",
+    "quirino-ruiz"
+   ],
+   "fuente": [
+    "rioja1925"
+   ],
+   "que": "Da la muerte de {{juliana-garcia|Juliana García Martín}} y une a las dos familias: nombra a {{josefa-ruiz|Josefa Ruiz de Cenzano}}, su nuera, y a {{quirino-ruiz|Quirino}}.",
+   "procede": "La Rioja, página 2. Biblioteca Virtual de Prensa Histórica. Página guardada por {{santiago|Santiago}}",
+   "paginas": [
+    {
+     "img": "documentos/rioja-1925-p2.jpg",
+     "marca": [
+      3.7,
+      52.8,
+      15,
+      8
+     ],
+     "pie": "18 de julio de 1925. La muerte de Juliana"
+    },
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nEn Madrid, donde vivía, ha muerto a edad avanzada Juliana García Martín, viuda de Ángel Velarde. Era madre de Isidoro y Ángel, funcionarios de Hacienda que habían vivido en Logroño.\n\nEl periódico da el pésame a los dos y a Josefa Ruiz de Cenzano, hija de Quirino y nuera de la difunta."
+    }
+   ]
+  },
+  {
+   "id": "eugenio-1904",
+   "anio": 1904,
+   "fecha": "30 de agosto de 1904",
+   "titulo": "La muerte de Eugenio",
+   "ramas": [
+    "r4"
+   ],
+   "personas": [
+    "eugenio-ruiz"
+   ],
+   "fuente": [
+    "logrono"
+   ],
+   "que": "El registro civil de Logroño apunta la muerte de {{eugenio-ruiz|Eugenio Ruiz de Cenzano}}, de Logroño, con 78 años.",
+   "procede": "La Rioja, página 2. Biblioteca Virtual de Prensa Histórica",
+   "paginas": [
+    {
+     "img": "documentos/rioja-1904-registro.jpg",
+     "marca": [
+      1,
+      53.5,
+      97,
+      18
+     ],
+     "pie": "La Rioja, 30 de agosto de 1904"
+    }
+   ]
+  },
+  {
+   "id": "agustin-1918",
+   "anio": 1918,
+   "fecha": "24 de enero de 1918",
+   "titulo": "Un Agustín de Guía de Isora",
+   "ramas": [
+    "r2"
+   ],
+   "personas": [
+    "agustin-gonzalez"
+   ],
+   "fuente": [
+    "prensa1918"
+   ],
+   "que": "Ha muerto en Santa Cruz el anciano Agustín González Hernández, natural de Guía de Isora. Puede ser {{agustin-gonzalez|Agustín}}, el padre de {{dalmacia-gonzalez|Dalmacia}}, pero no está probado.",
+   "procede": "La Prensa, de Santa Cruz de Tenerife, página 1. Biblioteca Virtual de Prensa Histórica",
+   "paginas": [
+    {
+     "img": "documentos/prensa-1918-agustin.jpg",
+     "marca": [
+      1,
+      39,
+      98,
+      37
+     ],
+     "pie": "La Prensa, 24 de enero de 1918"
+    }
+   ]
+  },
+  {
+   "id": "benita-1922",
+   "anio": 1922,
+   "fecha": "21 de mayo de 1922",
+   "titulo": "La muerte de Benita",
+   "ramas": [
+    "r4"
+   ],
+   "personas": [
+    "benita-sillero",
+    "quirino-ruiz",
+    "jesus-ruiz"
+   ],
+   "fuente": [
+    "logrono"
+   ],
+   "que": "El periódico cuenta el entierro de {{benita-sillero|Benita Sillero}}, mujer de {{quirino-ruiz|Quirino}} y madre de {{jesus-ruiz|Jesús}}. El registro civil añade que era de Alcanadre y tenía 59 años.",
+   "procede": "La Rioja, página 3. Biblioteca Virtual de Prensa Histórica",
+   "paginas": [
+    {
+     "img": "documentos/rioja-1922-entierro.jpg",
+     "pie": "El entierro, el día anterior"
+    },
+    {
+     "img": "documentos/rioja-1922-registro.jpg",
+     "marca": [
+      1,
+      53,
+      98,
+      15
+     ],
+     "pie": "El registro civil de los días 19 y 20"
+    }
+   ]
+  },
+  {
+   "id": "registro-1924",
+   "anio": 1924,
+   "fecha": "24 de diciembre de 1924",
+   "titulo": "El nacimiento de Víctor",
+   "ramas": [
+    "r1"
+   ],
+   "personas": [
+    "victor-mora-gonzalez",
+    "dalmacia-victoria-mora-gonzalez"
+   ],
+   "fuente": [
+    "registro1924"
+   ],
+   "que": "El registro civil de Santa Cruz apunta seguidos los nacimientos de {{dalmacia-victoria-mora-gonzalez|Dalmacia Victoria}} y {{victor-mora-gonzalez|Víctor Mora González}}. Probablemente eran mellizos.",
+   "procede": "El Progreso, de Santa Cruz de Tenerife, página 2. Biblioteca Virtual de Prensa Histórica",
+   "paginas": [
+    {
+     "img": "documentos/progreso-1924-registro.jpg",
+     "marca": [
+      3,
+      51,
+      96,
+      18
+     ],
+     "pie": "El Progreso, 24 de diciembre de 1924"
+    }
+   ]
+  },
+  {
+   "id": "comunion-1926",
+   "anio": 1926,
+   "fecha": "11 de mayo de 1926",
+   "titulo": "La primera comunión de Santiago",
+   "ramas": [
+    "r1"
+   ],
+   "personas": [
+    "santiago-mora"
+   ],
+   "fuente": [
+    "gaceta1926"
+   ],
+   "que": "{{santiago-mora|Santiago Mora González}} hizo la primera comunión en el colegio de San Ildefonso, de Santa Cruz, el domingo anterior.",
+   "procede": "La Gaceta de Tenerife, página 2. Biblioteca Virtual de Prensa Histórica",
+   "paginas": [
+    {
+     "img": "documentos/gaceta-1926-comunion-2.jpg",
+     "marca": [
+      1,
+      88.5,
+      53,
+      5.5
+     ],
+     "pie": "La lista de los niños"
+    },
+    {
+     "img": "documentos/gaceta-1926-comunion-1.jpg",
+     "pie": "El principio de la noticia"
+    }
+   ]
+  },
+  {
+   "id": "quirino-1939",
+   "anio": 1939,
+   "fecha": "31 de marzo de 1939 y 2 de abril de 1940",
+   "titulo": "La muerte de Quirino",
+   "ramas": [
+    "r3",
+    "r4"
+   ],
+   "personas": [
+    "quirino-ruiz",
+    "elias-ruiz",
+    "jesus-ruiz",
+    "josefa-ruiz",
+    "angel-velarde"
+   ],
+   "fuente": [
+    "logrono"
+   ],
+   "que": "{{quirino-ruiz|Quirino}} murió el 29 de marzo de 1939. La esquela del primer aniversario nombra a sus hijos, {{jesus-ruiz|Jesús}} y {{josefa-ruiz|María Josefa}}, a su yerno {{angel-velarde|Ángel Velarde}} y a su hermano {{elias-ruiz|Elías}}.",
+   "procede": "Nueva Rioja, de Logroño, páginas 8 y 2. Biblioteca Virtual de Prensa Histórica",
+   "paginas": [
+    {
+     "img": "documentos/rioja-1940-quirino.jpg",
+     "marca": [
+      31,
+      47,
+      42,
+      4.8
+     ],
+     "pie": "Nueva Rioja, 2 de abril de 1940"
+    },
+    {
+     "img": "documentos/rioja-1939-registro.jpg",
+     "marca": [
+      1,
+      37,
+      98,
+      25
+     ],
+     "pie": "El registro civil, 31 de marzo de 1939: 76 años, de Logroño"
+    }
+   ]
+  },
+  {
+   "id": "hermanos-velarde",
+   "anio": 1953,
+   "fecha": "De 1946 a 1973",
+   "titulo": "Los hijos de Ángel el gobernador",
+   "ramas": [
+    "r3",
+    "r4"
+   ],
+   "personas": [
+    "angel-velarde-ruiz-de-cenzano",
+    "maria-del-carmen-velarde-ruiz-de-cenzano",
+    "angel-velarde",
+    "josefa-ruiz",
+    "jesus-ruiz"
+   ],
+   "fuente": [
+    "nuevarioja",
+    "burgos1972"
+   ],
+   "que": "Los periódicos siguen a {{angel-velarde-ruiz-de-cenzano|Miguel Ángel}}, que fue diplomático, y cuentan la boda de {{maria-del-carmen-velarde-ruiz-de-cenzano|María del Carmen}}. {{angel-velarde|Ángel}} y {{josefa-ruiz|Josefa}} salen vivos en 1973.",
+   "procede": "Nueva Rioja, de Logroño: 27 de julio de 1946, página 2; 3 de mayo de 1949, página 2; 12 de mayo de 1953, página 2, y 8 de julio de 1973, hoja 19. Diario de Burgos, 12 de junio de 1971 y 8 de enero de 1972, página 10. Biblioteca Virtual de Prensa Histórica. Páginas de Burgos guardadas por {{santiago|Santiago}}",
+   "paginas": [
+    {
+     "img": "documentos/rioja-1946-diplomatico.jpg",
+     "pie": "27 de julio de 1946. Miguel Ángel gana la oposición"
+    },
+    {
+     "img": "documentos/rioja-1949-boda.jpg",
+     "pie": "3 de mayo de 1949. La boda de María del Carmen"
+    },
+    {
+     "img": "documentos/rioja-1953-boda.jpg",
+     "marca": [
+      1,
+      20.5,
+      98,
+      17
+     ],
+     "pie": "12 de mayo de 1953. La boda de Miguel Ángel"
+    },
+    {
+     "img": "documentos/burgos-1971-china.jpg",
+     "pie": "12 de junio de 1971. Embajador en la República de China"
+    },
+    {
+     "img": "documentos/burgos-1971-06-12-p10.jpg",
+     "marca": [
+      65.4,
+      45.15,
+      14.9,
+      3.75
+     ],
+     "pie": "12 de junio de 1971. La página entera"
+    },
+    {
+     "img": "documentos/burgos-1972-kenia.jpg",
+     "marca": [
+      1,
+      12,
+      98,
+      35
+     ],
+     "pie": "8 de enero de 1972. Embajador en Kenia"
+    },
+    {
+     "img": "documentos/burgos-1972-01-08-p10.jpg",
+     "marca": [
+      35.8,
+      34.9,
+      34.9,
+      2.25
+     ],
+     "pie": "8 de enero de 1972. La página entera"
+    },
+    {
+     "texto": "Resumen, con nuestras palabras:\n\n8 de julio de 1973. Ha muerto en Logroño, el día anterior y con 83 años, Florencia Losa Martínez, viuda de Jesús Ruiz de Cenzano.\n\nEntre los familiares que dan la noticia están sus hermanos políticos, Josefa Ruiz de Cenzano y Ángel Velarde. Por eso sabemos que los dos vivían.",
+     "pie": "La esquela de Florencia Losa"
+    }
+   ]
+  },
+  {
+   "id": "jesus-1952",
+   "anio": 1952,
+   "fecha": "14 de diciembre de 1952",
+   "titulo": "La esquela de Jesús",
+   "ramas": [
+    "r3",
+    "r4"
+   ],
+   "personas": [
+    "jesus-ruiz",
+    "josefa-ruiz",
+    "angel-velarde"
+   ],
+   "fuente": [
+    "logrono"
+   ],
+   "que": "{{jesus-ruiz|Jesús Ruiz de Cenzano}}, tesorero de Hacienda, murió el 13 de diciembre de 1952, con 60 años. La esquela nombra a su mujer, a sus hijos y a su hermana {{josefa-ruiz|María Josefa}}.",
+   "procede": "Nueva Rioja, de Logroño, página 6. Biblioteca Virtual de Prensa Histórica",
+   "paginas": [
+    {
+     "img": "documentos/rioja-1952-jesus.jpg",
+     "marca": [
+      23.5,
+      38,
+      59.5,
+      5
+     ],
+     "pie": "Nueva Rioja, 14 de diciembre de 1952"
+    }
+   ]
+  },
+  {
+   "id": "licencia-1953",
+   "anio": 1953,
+   "fecha": "6 de octubre de 1953",
+   "titulo": "Permiso para casarse",
+   "ramas": [
+    "r1",
+    "r3"
+   ],
+   "personas": [
+    "santiago-mora",
+    "concepcion-velarde"
+   ],
+   "fuente": [
+    "castilla"
+   ],
+   "que": "El ejército da permiso a {{santiago-mora|Santiago Mora González}}, capitán de Artillería, para casarse con {{concepcion-velarde|María de la Concepción Velarde}}.",
+   "procede": "La Voz de Castilla, de Burgos, página 2. Biblioteca Virtual de Prensa Histórica",
+   "paginas": [
+    {
+     "img": "documentos/castilla-1953-licencia.jpg",
+     "marca": [
+      1,
+      11,
+      98,
+      88
+     ],
+     "pie": "La Voz de Castilla, 6 de octubre de 1953"
+    }
+   ]
+  },
+  {
+   "id": "gomera-1786",
+   "anio": 1786,
+   "fecha": "31 de agosto de 1786",
+   "titulo": "Los Mora de las milicias de La Gomera",
+   "ramas": [
+    "r1"
+   ],
+   "personas": [
+    "mauricio-mora"
+   ],
+   "fuente": [
+    "gomera"
+   ],
+   "que": "Mauricio de Mora, subteniente, tenía 47 años, estaba casado y vivía en Vallehermoso. Allí nació en 1851 nuestro {{mauricio-mora|Mauricio Mora}}. El nombre y el pueblo coinciden, pero faltan las generaciones de en medio: no está probado que sea antepasado nuestro. Por eso no está en el árbol.",
+   "procede": "Ministerio de Cultura, Archivo General de Simancas, SGU, LEG, 2686, 9, hojas 17 y 25, en el Portal de Archivos Españoles (PARES)",
+   "paginas": [
+    {
+     "img": "documentos/gomera-1786-mauricio.jpg",
+     "marca": [
+      [
+       16,
+       5,
+       76,
+       8
+      ],
+      [
+       57,
+       65.5,
+       35,
+       21
+      ]
+     ],
+     "pie": "Mauricio de Mora: «su país, la isla de La Gomera». Abajo: conducta buena, casado, residencia en Vallehermoso"
+    },
+    {
+     "img": "documentos/gomera-1786-gaspar.jpg",
+     "marca": [
+      [
+       16.5,
+       6.5,
+       77,
+       6
+      ],
+      [
+       56,
+       68.5,
+       35,
+       20
+      ]
+     ],
+     "pie": "Gaspar de Mora, cadete, de 30 años. Era hidalgo, soltero y vivía en Hermigua"
+    }
+   ]
+  },
+  {
+   "id": "manila-1889",
+   "anio": 1889,
+   "fecha": "16 de abril de 1889",
+   "titulo": "Quirino quiso irse a Manila",
+   "ramas": [
+    "r4"
+   ],
+   "personas": [
+    "quirino-ruiz"
+   ],
+   "fuente": [
+    "manila"
+   ],
+   "que": "{{quirino-ruiz|Quirino Ruiz de Cenzano y Herreros}} pide al ministro una plaza de profesor en la Escuela de Artes y Oficios de Manila. Dice que nació en Logroño, que es escultor y que enseña modelado y vaciado en Béjar. Lleva su firma. En 1893 lo archivaron porque la plaza ya estaba dada.",
+   "procede": "Ministerio de Cultura, Archivo Histórico Nacional, ULTRAMAR,475,Exp.44, en el Portal de Archivos Españoles (PARES)",
+   "paginas": [
+    {
+     "img": "documentos/manila-1889.jpg",
+     "marca": [
+      [
+       13.5,
+       33,
+       75,
+       10
+      ],
+      [
+       46.5,
+       83.5,
+       46.5,
+       5
+      ]
+     ],
+     "pie": "Arriba, de dónde es y a qué se dedica. Abajo, su firma"
+    }
+   ]
+  },
+  {
+   "id": "grasso-1837",
+   "anio": 1837,
+   "fecha": "6 de mayo de 1837",
+   "titulo": "Francisco Grasso, en Hermigua",
+   "ramas": [
+    "r1"
+   ],
+   "personas": [
+    "francisco-grasso"
+   ],
+   "fuente": [
+    "atlante"
+   ],
+   "que": "La Diputación de Canarias pide al alcalde de Hermigua que deje a Francisco Grasso cultivar unas tierras suyas. Coincide con {{francisco-grasso|nuestro Francisco}} en el nombre, el pueblo y la época. No dice quién era su familia, así que sigue como probable.",
+   "procede": "El Atlante, de Santa Cruz de Tenerife, página 1. Biblioteca Virtual de Prensa Histórica",
+   "paginas": [
+    {
+     "img": "documentos/atlante-1837.jpg",
+     "marca": [
+      62.8,
+      68.4,
+      28,
+      9
+     ],
+     "pie": "El Atlante, 6 de mayo de 1837"
+    }
+   ]
+  }
+ ],
+ "consultado": {
+  "Papeles de la familia": [
+   {
+    "titulo": "Lo que ha contado Santiago",
+    "dio": "Los nombres de la familia cercana, los pueblos y la mayoría de los tíos.",
+    "claves": [
+     "familia"
+    ],
+    "quien": "santiago"
+   },
+   {
+    "titulo": "El relato de Concepción",
+    "dio": "La huida de {{angel-velarde|Ángel}} en 1936.",
+    "claves": [
+     "relato"
+    ],
+    "doc": [
+     "relato"
+    ]
+   },
+   {
+    "titulo": "Apellidos de mis hijos",
+    "dio": "Los Mora y Trujillo, los padres de {{angel-velarde|Ángel}} según su testamento y los Ruiz de Cenzano según la sepultura.",
+    "claves": [
+     "apellidos",
+     "testamento",
+     "sepultura"
+    ],
+    "doc": [
+     "apellidos"
+    ]
+   },
+   {
+    "titulo": "Candidatura por Madrid",
+    "dio": "Que {{angel-velarde|Ángel}} se presentó a las elecciones de 1936.",
+    "claves": [
+     "candidatura"
+    ],
+    "doc": [
+     "candidatura"
+    ]
+   }
+  ],
+  "Estudios y libros": [
+   {
+    "titulo": "Los Marqueses de Villadarias",
+    "autor": "Javier Gómez de Olea, 2025",
+    "dio": "Cuándo nacieron {{gonzalo-mora|Gonzalo}} y sus dos hijos.",
+    "claves": [
+     "villadarias"
+    ]
+   },
+   {
+    "titulo": "El arte en Béjar. 1900-1950",
+    "autor": "Pablo Puente Aparicio",
+    "dio": "La carrera de profesor de {{quirino-ruiz|Quirino}}.",
+    "claves": [
+     "bejar"
+    ],
+    "doc": [
+     "bejar"
+    ]
+   }
+  ],
+  "Prensa y boletines": [
+   {
+    "titulo": "El Diario Palentino, de 1893 a 1934",
+    "autor": "Biblioteca Virtual de Prensa Histórica",
+    "dio": "Dónde nació {{angel-velarde|Ángel}}, cuándo murió su padre y quiénes eran sus abuelas.",
+    "claves": [
+     "palentino"
+    ],
+    "doc": [
+     "velarde-palencia"
+    ]
+   },
+   {
+    "titulo": "La Prensa, de Santa Cruz de Tenerife, 1913 y 1931",
+    "dio": "La boda de {{miguel-mora|Miguel Mora}} y {{dalmacia-gonzalez|Dalmacia González}}, y la esquela de {{mauricio-mora|Mauricio Mora}}, con sus ocho hijos.",
+    "claves": [
+     "laprensa"
+    ],
+    "doc": [
+     "boda-1913",
+     "esquela-1931"
+    ]
+   },
+   {
+    "titulo": "Boletín Oficial de Santander, 1882 y 1888",
+    "dio": "Los años de maestro de {{mateo-velarde|Mateo Velarde}} y cuándo dejó la escuela.",
+    "claves": [
+     "maestros"
+    ],
+    "doc": [
+     "maestros-1882"
+    ]
+   },
+   {
+    "titulo": "Boletín Oficial de Santander, 2 de agosto de 1888",
+    "dio": "Que {{mateo-velarde|Mateo Velarde}} era maestro de Vada y estaba casado con Inocencia.",
+    "claves": [
+     "potes"
+    ],
+    "doc": [
+     "vada-1888"
+    ]
+   },
+   {
+    "titulo": "Boletín Oficial de Palencia, 1903, 1914 y 1917",
+    "dio": "Los padres y hermanos de {{juliana-garcia|Juliana García}}.",
+    "claves": [
+     "bopalencia"
+    ],
+    "doc": [
+     "boletin-palencia"
+    ]
+   },
+   {
+    "titulo": "La Rioja, 18 de julio de 1925",
+    "dio": "La muerte de {{juliana-garcia|Juliana García}} en Madrid.",
+    "claves": [
+     "rioja1925"
+    ],
+    "doc": [
+     "rioja-1925"
+    ]
+   },
+   {
+    "titulo": "El Progreso y La Gaceta de Tenerife, 1924 y 1926",
+    "dio": "Cuándo nacieron {{victor-mora-gonzalez|Víctor}} y {{dalmacia-victoria-mora-gonzalez|Dalmacia Victoria}}, y la primera comunión de {{santiago-mora|Santiago Mora}}.",
+    "claves": [
+     "registro1924",
+     "gaceta1926"
+    ],
+    "doc": [
+     "registro-1924",
+     "comunion-1926"
+    ]
+   },
+   {
+    "titulo": "La Prensa, de Santa Cruz de Tenerife, 24 de enero de 1918",
+    "dio": "La muerte de un Agustín González Hernández que puede ser {{agustin-gonzalez|Agustín}}.",
+    "claves": [
+     "prensa1918"
+    ],
+    "doc": [
+     "agustin-1918"
+    ]
+   },
+   {
+    "titulo": "La Voz de Castilla, de Burgos, 6 de octubre de 1953",
+    "dio": "El permiso para la boda de {{santiago-mora|Santiago Mora}} y {{concepcion-velarde|Concepción Velarde}}.",
+    "claves": [
+     "castilla"
+    ],
+    "doc": [
+     "licencia-1953"
+    ]
+   },
+   {
+    "titulo": "La Rioja y Nueva Rioja, de 1904 a 1952",
+    "dio": "Cuándo murieron {{eugenio-ruiz|Eugenio}}, {{benita-sillero|Benita}}, {{quirino-ruiz|Quirino}} y {{jesus-ruiz|Jesús}}, y que Benita era de Alcanadre.",
+    "claves": [
+     "logrono"
+    ],
+    "doc": [
+     "eugenio-1904",
+     "benita-1922",
+     "quirino-1939",
+     "jesus-1952"
+    ]
+   },
+   {
+    "titulo": "Nueva Rioja y Diario de Burgos, de 1946 a 1973",
+    "dio": "Las bodas y la carrera de los hijos de {{angel-velarde|Ángel Velarde}}, y que él y {{josefa-ruiz|Josefa}} vivían en 1973.",
+    "claves": [
+     "nuevarioja",
+     "burgos1972"
+    ],
+    "doc": [
+     "hermanos-velarde"
+    ]
+   },
+   {
+    "titulo": "Boletín Oficial del Estado, 7 de agosto de 1938",
+    "dio": "El ascenso de {{santiago-mora|Santiago Mora}}.",
+    "claves": [
+     "boe"
+    ],
+    "doc": [
+     "boe-1938"
+    ]
+   },
+   {
+    "titulo": "Gaceta de Madrid, 24 de diciembre de 1935",
+    "dio": "La dimisión de {{angel-velarde|Ángel}} en Asturias.",
+    "claves": [
+     "gaceta"
+    ],
+    "doc": [
+     "gaceta"
+    ]
+   },
+   {
+    "titulo": "Movimiento nobiliario, de 1935 a 1939",
+    "autor": "Real Academia Matritense de Heráldica y Genealogía",
+    "dio": "El nacimiento de {{angel-velarde|Ángel}}.",
+    "claves": [
+     "escalafon"
+    ],
+    "doc": [
+     "velarde-1935"
+    ]
+   }
+  ],
+  "Archivos y catálogos": [
+   {
+    "titulo": "Expediente 1432 de la Escuela Normal de Logroño",
+    "autor": "Universidad de La Rioja",
+    "dio": "Dónde nació y qué estudió {{jesus-ruiz|Jesús Ruiz de Cenzano}}.",
+    "claves": [
+     "expediente"
+    ],
+    "doc": [
+     "expediente"
+    ]
+   },
+   {
+    "titulo": "Catálogo de la Exposición Universal de Barcelona, 1888",
+    "autor": "Universidad Autónoma de Barcelona",
+    "dio": "La estatua de {{quirino-ruiz|Quirino}}.",
+    "claves": [
+     "exposicion"
+    ],
+    "doc": [
+     "exposicion"
+    ]
+   },
+   {
+    "titulo": "Discurso de Ángel Velarde",
+    "autor": "Biblioteca Digital de Castilla y León",
+    "dio": "Que gobernó Vizcaya en 1934 y que sus padres eran republicanos.",
+    "claves": [
+     "discurso"
+    ],
+    "doc": [
+     "discurso"
+    ]
+   }
+  ],
+  "Páginas de internet": [
+   {
+    "titulo": "Wikipedia",
+    "dio": "Qué pasó en el mundo el día en que nacieron {{gonzalo-mora|Gonzalo}} y {{santiago|Santiago}}.",
+    "claves": [
+     "wikipedia"
+    ]
+   },
+   {
+    "titulo": "Ministerio de Ultramar, escuelas de Filipinas",
+    "autor": "Archivo Histórico Nacional, Portal de Archivos Españoles",
+    "dio": "La carta en la que {{quirino-ruiz|Quirino}} pide una plaza en Manila, con su firma.",
+    "claves": [
+     "manila"
+    ],
+    "doc": [
+     "manila-1889"
+    ]
+   },
+   {
+    "titulo": "El Atlante, 1837",
+    "autor": "Biblioteca Virtual de Prensa Histórica",
+    "dio": "Un Francisco Grasso con tierras en Hermigua. Puede ser {{francisco-grasso|el nuestro}}.",
+    "claves": [
+     "atlante"
+    ],
+    "doc": [
+     "grasso-1837"
+    ]
+   },
+   {
+    "titulo": "Hojas de servicio de las Milicias de La Gomera, 1786",
+    "autor": "Archivo General de Simancas, Portal de Archivos Españoles",
+    "dio": "Un Mauricio de Mora que vivía en Vallehermoso. Se llama igual que {{mauricio-mora|el nuestro}} y es del mismo pueblo, pero el parentesco no está probado.",
+    "claves": [
+     "gomera"
+    ],
+    "doc": [
+     "gomera-1786"
+    ]
+   },
+   {
+    "titulo": "Heraldrys Institute, apellido Roldán",
+    "dio": "Doce Roldán y parientes de La Gomera, desde 1674. No enseña partidas, así que van como probables.",
+    "claves": [
+     "roldan"
+    ],
+    "doc": [
+     "roldan-gomera"
+    ]
+   },
+   {
+    "titulo": "Árboles de aficionados, en Geneanet y Geni",
+    "dio": "Los Mora, los Roldán, los Trujillo y los Grasso de La Gomera. Varios coinciden, pero pueden haberse copiado. Van todos como probables.",
+    "claves": [
+     "aficionados"
+    ],
+    "doc": [
+     "gomera-arboles"
+    ]
+   },
+   {
+    "titulo": "Cementerio de Calahorra",
+    "dio": "Que {{quirino-ruiz|Quirino}} era escultor, dónde vivió y qué casa heredó.",
+    "claves": [
+     "calahorra"
+    ]
+   },
+   {
+    "titulo": "Repertorio familiar",
+    "dio": "Los Ruiz de Cenzano hasta {{diego-ruiz|Diego}} y {{josefa-montalbo|Josefa Montalbo}}. No dice de dónde lo saca, así que van como probables.",
+    "claves": [
+     "repertorio"
+    ]
+   }
+  ]
+ },
+ "fuentes": {
+  "familia": "lo que ha contado Santiago",
+  "apellidos": "documento «Apellidos de mis hijos», de {{gonzalo-mora|Gonzalo}}, con lo que contó {{victor-mora-gonzalez|Víctor Mora}}",
+  "testamento": "testamento de {{angel-velarde|Ángel Velarde}}, según el documento «Apellidos de mis hijos», de {{gonzalo-mora|Gonzalo}}",
+  "sepultura": "documento «Apellidos de mis hijos», de {{gonzalo-mora|Gonzalo}}, que se apoya en las fotos de la sepultura de Logroño",
+  "bejar": "«El arte en Béjar. 1900-1950», de Pablo Puente Aparicio, página 554",
+  "expediente": "expediente 1432 de la Escuela Normal de Logroño, Universidad de La Rioja",
+  "exposicion": "catálogo de la Exposición Universal de Barcelona de 1888, página 204",
+  "calahorra": "estudio del panteón de José Ugarte, en la página del cementerio de Calahorra",
+  "repertorio": "página «Repertorio familiar», una genealogía particular sin papeles detrás",
+  "relato": "Relato escrito por {{concepcion-velarde|Concepción}}",
+  "boe": "Boletín Oficial del Estado, 7 de agosto de 1938, página 606",
+  "candidatura": "hoja de la candidatura por Madrid",
+  "wikipedia": "Wikipedia",
+  "villadarias": "«Los Marqueses de Villadarias», de Javier Gómez de Olea, Real Academia Matritense de Heráldica y Genealogía, 2025, páginas 5 a 33 y 67 a 74",
+  "escalafon": "lista del Cuerpo Auxiliar de Contabilidad del Estado, 1935, recogida por la Real Academia Matritense de Heráldica y Genealogía",
+  "gaceta": "Gaceta de Madrid, 24 de diciembre de 1935",
+  "discurso": "discurso impreso de {{angel-velarde|Ángel Velarde}}, Biblioteca Digital de Castilla y León",
+  "aficionados": "árboles de aficionados en Geneanet y Geni, sin partidas a la vista",
+  "laprensa": "La Prensa, de Santa Cruz de Tenerife, 15 de agosto de 1913 y 14 y 19 de marzo de 1931",
+  "maestros": "listas de maestros del Boletín Oficial de Santander, 9 de mayo de 1882 y 13 de junio de 1888, página 2",
+  "roldan": "texto del Heraldrys Institute sobre el apellido Roldán, sin partidas a la vista",
+  "palentino": "El Diario Palentino, noticias de 1893, 1894, 1897, 1900 y 1934",
+  "potes": "edicto del juzgado de Potes, Boletín Oficial de Santander, 2 de agosto de 1888, página 4",
+  "bopalencia": "Boletín Oficial de Palencia, 24 de septiembre de 1903, 2 de diciembre de 1914 y 12 de enero de 1917",
+  "rioja1925": "La Rioja, 18 de julio de 1925, página 2",
+  "registro1924": "registro civil de Santa Cruz de Tenerife, en El Progreso, 24 de diciembre de 1924, página 2",
+  "gaceta1926": "La Gaceta de Tenerife, 11 de mayo de 1926, página 2",
+  "prensa1918": "La Prensa, de Santa Cruz de Tenerife, 24 de enero de 1918, página 1",
+  "castilla": "La Voz de Castilla, de Burgos, 6 de octubre de 1953, página 2",
+  "logrono": "La Rioja y Nueva Rioja, de Logroño: noticias, esquelas y registro civil de 1904, 1922, 1939, 1940 y 1952",
+  "nuevarioja": "Nueva Rioja, de Logroño, noticias de 1946, 1948, 1949, 1953 y 1973",
+  "burgos1972": "Diario de Burgos, 12 de junio de 1971 y 8 de enero de 1972, página 10",
+  "gomera": "hojas de servicio de las Milicias de La Gomera, 1786, en el Archivo General de Simancas",
+  "manila": "solicitud de Quirino al Ministerio de Ultramar, 1889, Archivo Histórico Nacional",
+  "atlante": "El Atlante, de Santa Cruz de Tenerife, 6 de mayo de 1837"
+ },
+ "nobleza": {
+  "r1": [],
+  "r2": [],
+  "r3": [],
+  "r4": []
+ },
+ "anecdotas": {
+  "Historias de película": [
+   {
+    "titulo": "Colgado de la ventana",
+    "doc": [
+     "relato"
+    ],
+    "rama": "r3",
+    "texto": "En 1936 fueron a matar a {{angel-velarde|Ángel Velarde}}. En vez de esconderse en un armario, se colgó por fuera de la ventana que daba a la calle. Su hija {{concepcion-velarde|Concepción}} todavía lo recuerda así."
+   },
+   {
+    "titulo": "Nos vemos en el hotel",
+    "doc": [
+     "relato"
+    ],
+    "rama": "r3",
+    "texto": "Un sobrino de {{angel-velarde|Ángel}} que conducía muy bien se lo llevó en coche, seguido por unos escoltas que también querían matarlo. En León les dijo que, como él iba más rápido, los esperaba en el hotel. Y allí se vieron: era para que se confiaran."
+   },
+   {
+    "titulo": "Esquiar a ciegas",
+    "doc": [
+     "relato"
+    ],
+    "rama": "r3",
+    "texto": "{{angel-velarde|Ángel}} cruzó los Pirineos y la nieve lo dejó ciego. Tuvo que bajar esquiando sin ver, y así llegó a Francia."
+   }
+  ],
+  "Suerte, negocios y oficios": [
+   {
+    "titulo": "Cinco veces gobernador",
+    "rama": "r3",
+    "doc": [
+     "discurso",
+     "gaceta",
+     "candidatura"
+    ],
+    "texto": "{{angel-velarde|Ángel Velarde}} gobernó Asturias, Vizcaya, León, Palencia y Guipúzcoa. En Vizcaya le tocó la revolución de octubre de 1934. Después se presentó por Madrid, cuarto en la lista de Gil Robles y Calvo Sotelo."
+   },
+   {
+    "titulo": "Teniente en verano",
+    "rama": "r1",
+    "doc": [
+     "boe-1938"
+    ],
+    "texto": "{{santiago-mora|Santiago Mora}} pasó por la Academia de Toledo y salió teniente provisional de Infantería. El BOE lo publicó el 7 de agosto de 1938."
+   }
+  ]
+ },
+ "momentos": [
+  {
+   "anio": 1888,
+   "texto": "{{quirino-ruiz|Quirino Ruiz de Cenzano}} lleva una estatua a la Exposición Universal de Barcelona."
+  },
+  {
+   "anio": 1934,
+   "mes": 10,
+   "texto": "{{angel-velarde|Ángel Velarde}} es gobernador de Vizcaya cuando estalla la revolución de octubre."
+  },
+  {
+   "anio": 1935,
+   "mes": 12,
+   "texto": "{{angel-velarde|Ángel Velarde}} deja el gobierno general de Asturias."
+  },
+  {
+   "anio": 1936,
+   "mes": 3,
+   "texto": "{{angel-velarde|Ángel Velarde}} huye a Francia por los Pirineos."
+  },
+  {
+   "anio": 1938,
+   "mes": 8,
+   "texto": "{{santiago-mora|Santiago Mora}} asciende a teniente provisional de Infantería."
+  }
+ ],
+ "fotos": [],
+ "lugares": [
+  {
+   "id": "madrid",
+   "nombre": "Madrid",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "ramas": [
+    "r1",
+    "r2",
+    "r3",
+    "r4"
+   ],
+   "texto": "Donde se juntan las cuatro ramas. Aquí nació {{gonzalo-mora|Gonzalo}}. {{angel-velarde|Ángel Velarde}} fue candidato por la capital."
+  },
+  {
+   "id": "sansebastian",
+   "nombre": "San Sebastián",
+   "lat": 43.3183,
+   "lon": -1.9812,
+   "ramas": [
+    "r3"
+   ],
+   "texto": "{{angel-velarde|Ángel Velarde}} fue gobernador civil de Guipúzcoa."
+  },
+  {
+   "id": "larioja",
+   "nombre": "La Rioja",
+   "lat": 42.4627,
+   "lon": -2.445,
+   "ramas": [
+    "r3",
+    "r4"
+   ],
+   "texto": "Tierra de la rama de {{concepcion-velarde|Concepción}}. La familia tiene una sepultura en Logroño, y allí nació, enseñó escultura y murió {{quirino-ruiz|Quirino Ruiz de Cenzano}}."
+  },
+  {
+   "id": "alcanadre",
+   "nombre": "Alcanadre",
+   "lat": 42.405,
+   "lon": -2.12,
+   "ramas": [
+    "r4"
+   ],
+   "fuera": true,
+   "texto": "Pueblo de La Rioja, junto al Ebro. Aquí nació, hacia 1862, {{benita-sillero|Benita Sillero}}. Está tan cerca de Logroño que no sale en el dibujo."
+  },
+  {
+   "id": "lodosa",
+   "nombre": "Lodosa",
+   "lat": 42.4244,
+   "lon": -2.0775,
+   "ramas": [
+    "r4"
+   ],
+   "fuera": true,
+   "texto": "Pueblo de Navarra donde nació, hacia 1893, {{jesus-ruiz|Jesús Ruiz de Cenzano}}, hermano de {{josefa-ruiz|Josefa}}. Está tan cerca de La Rioja que no sale en el dibujo."
+  },
+  {
+   "id": "cantabria",
+   "nombre": "Cantabria",
+   "lat": 43.4623,
+   "lon": -3.8099,
+   "rotulo": [
+    -16,
+    -8
+   ],
+   "ramas": [
+    "r3"
+   ],
+   "texto": "También de la rama de {{concepcion-velarde|Concepción}}. Los Velarde venían de Vada, en Liébana. La distancia es hasta Santander."
+  },
+  {
+   "id": "vada",
+   "nombre": "Vada",
+   "lat": 43.1,
+   "lon": -4.66,
+   "rotulo": [
+    -16,
+    6
+   ],
+   "ramas": [
+    "r3"
+   ],
+   "texto": "Pueblo de Vega de Liébana, cerca de Potes, en Cantabria. Aquí fue maestro {{mateo-velarde|Mateo Velarde}}. En la familia todavía suenan Vada, Potes y Liébana."
+  },
+  {
+   "id": "palencia",
+   "nombre": "Palencia",
+   "lat": 42.0095,
+   "lon": -4.5286,
+   "rotulo": [
+    -12,
+    -10
+   ],
+   "ramas": [
+    "r3"
+   ],
+   "texto": "Aquí tuvo su almacén de curtidos {{angel-velarde-alonso|Ángel Velarde Alonso}} y aquí nació en 1896 su hijo {{angel-velarde|Ángel}}, que después fue gobernador."
+  },
+  {
+   "id": "tenerife",
+   "nombre": "Tenerife",
+   "lat": 28.4636,
+   "lon": -16.2518,
+   "ramas": [
+    "r1",
+    "r2"
+   ],
+   "texto": "La isla de {{santiago-mora|Santiago}} y de su madre, {{dalmacia-gonzalez|Dalmacia González}}. La distancia es hasta Santa Cruz."
+  },
+  {
+   "id": "guiaisora",
+   "nombre": "Guía de Isora",
+   "lat": 28.2112,
+   "lon": -16.7797,
+   "ramas": [
+    "r1",
+    "r2"
+   ],
+   "fuera": true,
+   "texto": "Pueblo de Tenerife donde se casaron en 1913 {{miguel-mora|Miguel Mora}} y {{dalmacia-gonzalez|Dalmacia González}}. No sale en el dibujo."
+  },
+  {
+   "id": "gomera",
+   "nombre": "La Gomera",
+   "lat": 28.0916,
+   "lon": -17.1133,
+   "rotulo": [
+    16,
+    34
+   ],
+   "ramas": [
+    "r1"
+   ],
+   "texto": "La isla de {{miguel-mora|Miguel Mora}}. La distancia es hasta San Sebastián de La Gomera."
+  },
+  {
+   "id": "playasantiago",
+   "nombre": "Playa Santiago",
+   "lat": 28.027,
+   "lon": -17.195,
+   "ramas": [
+    "r1"
+   ],
+   "fuera": true,
+   "texto": "Aquí nació en 1879, probablemente, {{miguel-mora|Miguel Mora}}. Y aquí murió en 1931 su padre, {{mauricio-mora|Mauricio}}. Está en el sur de La Gomera y no sale en el dibujo."
+  },
+  {
+   "id": "vallehermoso",
+   "nombre": "Vallehermoso",
+   "lat": 28.1806,
+   "lon": -17.265,
+   "ramas": [
+    "r1"
+   ],
+   "fuera": true,
+   "texto": "Pueblo de La Gomera, tierra de los Mora y los Roldán. Aquí nació en 1851, probablemente, {{mauricio-mora|Mauricio Mora}}. No sale en el dibujo."
+  },
+  {
+   "id": "hermigua",
+   "nombre": "Hermigua",
+   "lat": 28.1667,
+   "lon": -17.1936,
+   "ramas": [
+    "r1"
+   ],
+   "fuera": true,
+   "texto": "Pueblo de La Gomera, tierra de los Trujillo y los Grasso. Aquí se casaron en 1878, probablemente, {{mauricio-mora|Mauricio Mora}} y {{catalina-trujillo|Catalina Trujillo}}. No sale en el dibujo."
+  }
+ ],
+ "fotosLugares": [
+  {
+   "lugar": "madrid",
+   "archivo": "fotos/lugares/madrid.jpg",
+   "texto": "La Puerta de Alcalá, en Madrid",
+   "autor": "Carlos Teixidor Cadenas",
+   "licencia": "CC BY 4.0"
+  },
+  {
+   "lugar": "sansebastian",
+   "archivo": "fotos/lugares/sansebastian.jpg",
+   "texto": "El ayuntamiento de San Sebastián",
+   "autor": "Daniel Díez Sanquirce",
+   "licencia": "CC BY-SA 3.0"
+  },
+  {
+   "lugar": "larioja",
+   "archivo": "fotos/lugares/larioja.jpg",
+   "texto": "Haro y sus viñedos, en La Rioja",
+   "autor": "Eryna",
+   "licencia": "CC BY-SA 4.0"
+  },
+  {
+   "lugar": "cantabria",
+   "archivo": "fotos/lugares/cantabria.jpg",
+   "texto": "El palacio de la Magdalena, en Santander",
+   "autor": "Sbp92",
+   "licencia": "CC BY-SA 3.0 ES"
+  },
+  {
+   "lugar": "tenerife",
+   "archivo": "fotos/lugares/tenerife.jpg",
+   "texto": "El Teide, en Tenerife",
+   "autor": "Jens Steckert",
+   "licencia": "CC BY-SA 3.0"
+  }
+ ],
+ "plan": {
+  "santiago-mora": {
+   "donde": "En casa, Registro Civil de Santa Cruz de Tenerife y archivo militar de Segovia",
+   "paso": "Preguntar a {{concepcion-velarde|Concepción}} qué día y dónde se casaron. Pedir su partida de nacimiento: nombra a sus padres y a sus cuatro abuelos."
+  },
+  "miguel-mora": {
+   "donde": "Archivo Histórico Diocesano, en La Laguna",
+   "paso": "Pedir que busquen su bautismo, de 1876 a 1879. Es gratis y suele nombrar a los cuatro abuelos."
+  },
+  "mauricio-mora": {
+   "donde": "La Gomera: registro civil y parroquia de Hermigua",
+   "paso": "Pedir su partida de matrimonio de 1878: nombra a los padres de los dos."
+  },
+  "catalina-trujillo": {
+   "donde": "La Gomera: registro civil y parroquia de Hermigua",
+   "paso": "Pedir su partida de defunción de 1939: nombra a sus padres."
+  },
+  "agustin-gonzalez": {
+   "donde": "En la partida de nacimiento de {{dalmacia-gonzalez|Dalmacia}}",
+   "paso": "Buscar ahí su segundo apellido y comprobar el nombre de su mujer. Preguntar en casa si murió en Santa Cruz en 1918."
+  },
+  "dalmacia-victoria-mora-gonzalez": {
+   "donde": "En casa",
+   "paso": "Preguntar si es la tía Mary, si era melliza de {{victor-mora-gonzalez|Víctor}} y si ha fallecido."
+  },
+  "elias-ruiz": {
+   "donde": "Archivo diocesano de Logroño",
+   "paso": "Buscar su bautismo, que nombraría a sus padres y abuelos."
+  },
+  "dalmacia-gonzalez": {
+   "donde": "Registro civil de Guía de Isora",
+   "paso": "Pedir su partida de matrimonio de 1913, que diría su edad y sus padres. Preguntar en casa cuándo nació y murió."
+  },
+  "concepcion-velarde": {
+   "donde": "En casa",
+   "paso": "Hablar con ella: es quien más puede contar de Cantabria, La Rioja y San Sebastián."
+  },
+  "angel-velarde": {
+   "donde": "Registro civil de Palencia y Archivo General de la Administración, en Alcalá",
+   "paso": "Preguntar a {{concepcion-velarde|Concepción}} cuándo murió y dónde está enterrado. Pedir su partida de nacimiento, que nombra a los cuatro abuelos."
+  },
+  "josefa-ruiz": {
+   "donde": "Registro civil y parroquias de La Rioja",
+   "paso": "Mirar si nació en Lodosa, Navarra, como su hermano {{jesus-ruiz|Jesús}}, o en Calahorra o Logroño."
+  },
+  "angel-velarde-alonso": {
+   "donde": "Archivo diocesano de Santander: libros de bautismo de Vada, hacia 1853",
+   "paso": "Buscar su bautismo. Diría si {{mateo-velarde|Mateo}} era su padre."
+  },
+  "juliana-garcia": {
+   "donde": "Archivo diocesano de Palencia",
+   "paso": "Buscar su boda con {{angel-velarde-alonso|Ángel}}, que suele decir de qué pueblo era cada uno."
+  },
+  "mateo-velarde": {
+   "donde": "Archivo Histórico Provincial de Cantabria y archivo diocesano de Santander",
+   "paso": "Buscar su expediente de maestro, su bautismo y su boda."
+  },
+  "inocencia-alonso": {
+   "donde": "Archivo diocesano de Santander: libros de Vada",
+   "paso": "Buscar su entierro, del 25 de junio de 1894. Diría su segundo apellido y sus padres."
+  },
+  "juan-garcia": {
+   "donde": "Palencia: archivo diocesano",
+   "paso": "Buscar los bautismos de sus hijas Fernanda, hacia 1855, y {{juliana-garcia|Juliana}}."
+  },
+  "marta-martin": {
+   "donde": "Registro civil de Palencia",
+   "paso": "Pedir su partida de defunción, del 26 de septiembre de 1897. Diría dónde nació y quiénes eran sus padres."
+  },
+  "quirino-ruiz": {
+   "donde": "Logroño: registro civil y archivo de la Escuela de Artes",
+   "paso": "Pedir su partida de defunción de 1939 y su expediente de profesor."
+  },
+  "benita-sillero": {
+   "donde": "Registro civil de Logroño y parroquia de Alcanadre",
+   "paso": "Pedir su partida de defunción de mayo de 1922, que nombra a sus padres, y buscar su bautismo en Alcanadre. El expediente de su hijo {{jesus-ruiz|Jesús}} dice Sillero, no Cillero."
+  },
+  "eugenio-ruiz": {
+   "donde": "Archivo diocesano de Logroño",
+   "paso": "Buscar la partida de bautismo de {{quirino-ruiz|Quirino}}, que nombra a sus padres y abuelos."
+  },
+  "valentin-ruiz": {
+   "donde": "Archivo diocesano de Logroño",
+   "paso": "Buscar su partida de bautismo, de 1787, que nombra a sus padres y abuelos."
+  },
+  "manuela-segura": {
+   "donde": "Archivo diocesano de Logroño",
+   "paso": "Buscar su partida de boda con {{valentin-ruiz|Valentín}}."
+  },
+  "gregorio-ruiz": {
+   "donde": "Archivo diocesano de Logroño",
+   "paso": "Buscar su partida de boda con {{juana-jubera|Juana}}, que aclara quién era su madre."
+  },
+  "juana-jubera": {
+   "donde": "Archivo diocesano de Logroño",
+   "paso": "Buscar su partida de boda con {{gregorio-ruiz|Gregorio}}."
+  },
+  "diego-ruiz": {
+   "donde": "Archivo diocesano de Logroño",
+   "paso": "Buscar la partida de bautismo de {{gregorio-ruiz|Gregorio}}."
+  },
+  "josefa-montalbo": {
+   "donde": "Archivo diocesano de Logroño",
+   "paso": "Buscar la partida de bautismo de {{gregorio-ruiz|Gregorio}}, para ver si era su madre."
+  },
+  "josefa-herreros": {
+   "donde": "Archivo diocesano de Logroño",
+   "paso": "Buscar la partida de bautismo de {{quirino-ruiz|Quirino}}, que nombra a sus padres y abuelos."
+  },
+  "jose-maria-mora": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Vallehermoso",
+   "paso": "Buscar el bautismo de {{mauricio-mora|Mauricio}}, de enero de 1851: nombra a sus padres y abuelos."
+  },
+  "concepcion-roldan": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Vallehermoso",
+   "paso": "Buscar el bautismo de {{mauricio-mora|Mauricio}}, de enero de 1851: nombra a sus padres y abuelos."
+  },
+  "francisco-mora": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Vallehermoso",
+   "paso": "Buscar el bautismo de {{mauricio-mora|Mauricio}}, de enero de 1851: nombra a sus padres y abuelos."
+  },
+  "candelaria-mora": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Vallehermoso",
+   "paso": "Buscar el bautismo de {{mauricio-mora|Mauricio}}, de enero de 1851: nombra a sus padres y abuelos."
+  },
+  "sebastian-roldan": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Vallehermoso",
+   "paso": "Buscar el bautismo de {{mauricio-mora|Mauricio}}, de enero de 1851: nombra a sus padres y abuelos."
+  },
+  "catalina-gonzalez": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Vallehermoso",
+   "paso": "Buscar el bautismo de {{mauricio-mora|Mauricio}}, de enero de 1851: nombra a sus padres y abuelos."
+  },
+  "jose-maria-roldan": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Vallehermoso",
+   "paso": "Buscar el bautismo de {{mauricio-mora|Mauricio}}, de enero de 1851: nombra a sus padres y abuelos."
+  },
+  "manuela-castilla": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Vallehermoso",
+   "paso": "Buscar el bautismo de {{mauricio-mora|Mauricio}}, de enero de 1851: nombra a sus padres y abuelos."
+  },
+  "sebastian-roldan-manzano": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
+   "paso": "Buscar las bodas de 1674 y 1719, y el bautismo de {{jose-maria-roldan|José María Roldán}}."
+  },
+  "francisca-peraza": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
+   "paso": "Buscar las bodas de 1674 y 1719, y el bautismo de {{jose-maria-roldan|José María Roldán}}."
+  },
+  "sebastian-roldan-arvelo-hijo": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
+   "paso": "Buscar las bodas de 1674 y 1719, y el bautismo de {{jose-maria-roldan|José María Roldán}}."
+  },
+  "josefa-manzano": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
+   "paso": "Buscar las bodas de 1674 y 1719, y el bautismo de {{jose-maria-roldan|José María Roldán}}."
+  },
+  "juan-febles": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
+   "paso": "Buscar las bodas de 1674 y 1719, y el bautismo de {{jose-maria-roldan|José María Roldán}}."
+  },
+  "leonor-peraza": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
+   "paso": "Buscar las bodas de 1674 y 1719, y el bautismo de {{jose-maria-roldan|José María Roldán}}."
+  },
+  "sebastian-roldan-arvelo": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
+   "paso": "Buscar las bodas de 1674 y 1719, y el bautismo de {{jose-maria-roldan|José María Roldán}}."
+  },
+  "maria-manuel": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
+   "paso": "Buscar las bodas de 1674 y 1719, y el bautismo de {{jose-maria-roldan|José María Roldán}}."
+  },
+  "lorenzo-manzano": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
+   "paso": "Buscar las bodas de 1674 y 1719, y el bautismo de {{jose-maria-roldan|José María Roldán}}."
+  },
+  "catalina-rios": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
+   "paso": "Buscar las bodas de 1674 y 1719, y el bautismo de {{jose-maria-roldan|José María Roldán}}."
+  },
+  "antonio-fernandez-mendez": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
+   "paso": "Buscar las bodas de 1674 y 1719, y el bautismo de {{jose-maria-roldan|José María Roldán}}."
+  },
+  "francisca-manuel": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
+   "paso": "Buscar las bodas de 1674 y 1719, y el bautismo de {{jose-maria-roldan|José María Roldán}}."
+  },
+  "miguel-trujillo": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
+   "paso": "Buscar las bodas de 1852 y 1823, que nombran a los padres."
+  },
+  "emilia-grasso": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
+   "paso": "Buscar las bodas de 1852 y 1823, que nombran a los padres."
+  },
+  "lorenzo-trujillo": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
+   "paso": "Buscar las bodas de 1852 y 1823, que nombran a los padres."
+  },
+  "maria-mora": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
+   "paso": "Buscar las bodas de 1852 y 1823, que nombran a los padres."
+  },
+  "jose-maria-trujillo": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
+   "paso": "Buscar las bodas de 1852 y 1823, que nombran a los padres."
+  },
+  "luz-fernandez": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
+   "paso": "Buscar las bodas de 1852 y 1823, que nombran a los padres."
+  },
+  "francisco-grasso": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
+   "paso": "Buscar las bodas de 1852 y 1823, que nombran a los padres."
+  },
+  "ana-borsone": {
+   "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
+   "paso": "Buscar las bodas de 1852 y 1823, que nombran a los padres."
+  },
+  "maria-catalina-hernandez": {
+   "donde": "Registro civil de Guía de Isora",
+   "paso": "Buscarla en la partida de matrimonio de {{dalmacia-gonzalez|Dalmacia}}, de 1913."
+  }
+ },
+ "titulos": {
+  "anecdotas": "Una ventana, un hotel y los Pirineos",
+  "documentos": "Los papeles que lo cuentan",
+  "fuentes": "Todo lo que hemos leído",
+  "titulos": "Quién fue conde, marqués o duque",
+  "lugares": "Cuatro ramas que acaban en Madrid"
+ },
+ "origenApellido": "El origen de los apellidos está sin investigar. Aquí irá lo documentado, separado de la leyenda."
+};
