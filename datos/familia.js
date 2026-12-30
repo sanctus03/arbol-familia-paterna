@@ -4477,7 +4477,7 @@ window.FAMILIA = {
   },
   "mateo-velarde": {
    "donde": "Archivo Histórico Provincial de Cantabria y archivo diocesano de Santander",
-   "paso": "Buscar su expediente de maestro, su bautismo y su boda."
+   "paso": "Buscar su expediente de maestro, su bautismo y su boda. Si no sale en Vada, mirar en Lomeña: en 1752 había allí cuatro casas de Velarde, todas nobles."
   },
   "inocencia-alonso": {
    "donde": "Archivo diocesano de Santander: libros de Vada",
