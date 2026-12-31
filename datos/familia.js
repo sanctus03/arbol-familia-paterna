@@ -1221,15 +1221,14 @@ window.FAMILIA = {
    "ap1": "Roldán",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "roldan"
+    "confirmado por documento",
+    "estudio1928"
    ],
    "ap2": "Manzano",
    "apellidos": "Roldán del Manzano",
    "pareja": "francisca-peraza",
    "padre": "sebastian-roldan-arvelo-hijo",
    "madre": "josefa-manzano",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
    "lugares": [
     "gomera"
@@ -1245,15 +1244,14 @@ window.FAMILIA = {
    "ap1": "Peraza de Ayala",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "roldan"
+    "confirmado por documento",
+    "estudio1928"
    ],
    "pareja": "sebastian-roldan-manzano",
    "padre": "juan-febles",
    "madre": "leonor-peraza",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
-   "historia": "El texto deja su apellido en una P. Lo completamos con el segundo apellido de su hijo {{jose-maria-roldan|José María}}."
+   "historia": "Un estudio la llama solo Peraza. Lo completamos con el segundo apellido de su hijo {{jose-maria-roldan|José María}}."
   },
   {
    "id": "sebastian-roldan-arvelo-hijo",
@@ -1262,21 +1260,20 @@ window.FAMILIA = {
    "ap1": "Roldán",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "roldan"
+    "confirmado por documento",
+    "estudio1928"
    ],
    "ap2": "Arvelo",
    "apellidos": "Roldán de Arvelo",
    "pareja": "josefa-manzano",
    "padre": "sebastian-roldan-arvelo",
    "madre": "maria-manuel",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
    "boda": {
     "fecha": "1719",
     "lugar": "hermigua"
    },
-   "historia": "Se llamaba igual que su padre."
+   "historia": "Se llamaba igual que su padre. Cuando se quedó viudo se hizo fraile dominico. Murió en el convento de Hermigua."
   },
   {
    "id": "josefa-manzano",
@@ -1285,13 +1282,12 @@ window.FAMILIA = {
    "ap1": "Manzano del Castillo",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "roldan"
+    "confirmado por documento",
+    "estudio1928"
    ],
    "pareja": "sebastian-roldan-arvelo-hijo",
    "padre": "lorenzo-manzano",
    "madre": "catalina-rios",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas."
   },
   {
@@ -1301,14 +1297,16 @@ window.FAMILIA = {
    "ap1": "Febles",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "roldan"
+    "confirmado por documento",
+    "estudio1928"
    ],
    "ap2": "Espinosa",
    "apellidos": "Febles y Espinosa",
    "pareja": "leonor-peraza",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
+   "boda": {
+    "fecha": "1723"
+   },
    "historia": "Su familia venía de la isla de El Hierro."
   },
   {
@@ -1318,13 +1316,18 @@ window.FAMILIA = {
    "ap1": "Peraza",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "roldan"
+    "confirmado por documento",
+    "estudio1928"
    ],
    "pareja": "juan-febles",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
-   "historia": "Su familia venía de la isla de El Hierro."
+   "boda": {
+    "fecha": "1723"
+   },
+   "lugares": [
+    "gomera"
+   ],
+   "historia": "Los Peraza de Ayala eran una familia antigua de La Gomera."
   },
   {
    "id": "sebastian-roldan-arvelo",
@@ -1333,19 +1336,29 @@ window.FAMILIA = {
    "ap1": "Roldán",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "roldan"
+    "confirmado por documento",
+    "estudio1928"
    ],
    "ap2": "Arvelo",
    "apellidos": "Roldán de Arvelo",
    "pareja": "maria-manuel",
-   "enlace": "probable",
-   "notaVida": "No tenemos sus fechas.",
+   "nac": {
+    "fecha": "1648",
+    "aprox": true,
+    "estado": "confirmado por documento",
+    "fuente": "padron1680"
+   },
    "boda": {
     "fecha": "1674-12-02",
     "lugar": "hermigua"
    },
-   "historia": "Es el Roldán más antiguo que conocemos en La Gomera."
+   "historia": "Es el Roldán más antiguo que conocemos en La Gomera. En 1680 tenía 32 años y vivía en Hermigua con {{maria-manuel|María}}, tres niños pequeños y una criada. Los niños eran Juan, Francisco y Baltasar. {{sebastian-roldan-arvelo-hijo|Sebastián}} aún no había nacido.",
+   "estados": {
+    "el censo de 1680": [
+     "confirmado por documento",
+     "padron1680"
+    ]
+   }
   },
   {
    "id": "maria-manuel",
@@ -1354,15 +1367,22 @@ window.FAMILIA = {
    "ap1": "Manuel",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "roldan"
+    "confirmado por documento",
+    "estudio1928"
    ],
    "pareja": "sebastian-roldan-arvelo",
    "padre": "antonio-fernandez-mendez",
    "madre": "francisca-manuel",
-   "enlace": "probable",
-   "notaVida": "No tenemos sus fechas.",
-   "historia": "Manuel era su apellido, el mismo de su madre."
+   "nac": {
+    "fecha": "1645",
+    "aprox": true,
+    "estado": "confirmado por documento",
+    "fuente": "padron1680"
+   },
+   "lugares": [
+    "hermigua"
+   ],
+   "historia": "Manuel era su apellido, el mismo de su madre. En 1680 tenía 35 años."
   },
   {
    "id": "lorenzo-manzano",
@@ -1371,11 +1391,10 @@ window.FAMILIA = {
    "ap1": "Manzano",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "roldan"
+    "confirmado por documento",
+    "estudio1928"
    ],
    "pareja": "catalina-rios",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas."
   },
   {
@@ -1385,11 +1404,10 @@ window.FAMILIA = {
    "ap1": "Ríos",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "roldan"
+    "confirmado por documento",
+    "estudio1928"
    ],
    "pareja": "lorenzo-manzano",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
    "apellidos": "de los Ríos"
   },
@@ -1400,16 +1418,21 @@ window.FAMILIA = {
    "ap1": "Fernández",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "roldan"
+    "confirmado por documento",
+    "estudio1928"
    ],
    "ap2": "Méndez",
    "apellidos": "Fernández Méndez",
    "pareja": "francisca-manuel",
-   "enlace": "probable",
-   "notaVida": "No tenemos sus fechas.",
+   "notaVida": "Es probable que ya hubiera muerto en 1680.",
    "oficio": {
     "texto": "Capitán"
+   },
+   "estados": {
+    "que hubiera muerto en 1680": [
+     "probable",
+     "padron1680"
+    ]
    }
   },
   {
@@ -1419,12 +1442,26 @@ window.FAMILIA = {
    "ap1": "Manuel",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "roldan"
+    "confirmado por documento",
+    "estudio1928"
    ],
    "pareja": "antonio-fernandez-mendez",
-   "enlace": "probable",
-   "notaVida": "No tenemos sus fechas."
+   "nac": {
+    "fecha": "1628",
+    "aprox": true,
+    "estado": "probable",
+    "fuente": "padron1680"
+   },
+   "lugares": [
+    "hermigua"
+   ],
+   "historia": "En 1680 vivía en Hermigua una Francisca Manuel, viuda, de 52 años. Seguramente es ella.",
+   "estados": {
+    "la viuda de 1680": [
+     "probable",
+     "padron1680"
+    ]
+   }
   },
   {
    "id": "jose-maria-mora",
@@ -1516,25 +1553,33 @@ window.FAMILIA = {
    "ap1": "Roldán",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "aficionados"
+    "confirmado por documento",
+    "estudio1928"
    ],
    "ap2": "Castilla",
    "apellidos": "Roldán y Castilla",
    "pareja": "catalina-gonzalez",
    "padre": "jose-maria-roldan",
    "madre": "manuela-castilla",
+   "firme": "estudio1928",
    "enlace": "probable",
    "nac": {
     "fecha": "1785",
-    "lugar": "vallehermoso"
+    "lugar": "vallehermoso",
+    "estado": "probable",
+    "fuente": "aficionados"
    },
    "def": {
-    "fecha": "1861"
+    "fecha": "1861",
+    "estado": "probable",
+    "fuente": "aficionados"
    },
    "boda": {
-    "fecha": "1804-06-07"
-   }
+    "fecha": "1804-06-07",
+    "estado": "probable",
+    "fuente": "aficionados"
+   },
+   "historia": "Un estudio de 1928 confirma a sus padres y a su mujer. Luego se casó otra vez, con Francisca Mora y Mora. No nombra a su hija {{concepcion-roldan|Concepción}}, y por eso ese enlace sigue como probable."
   },
   {
    "id": "catalina-gonzalez",
@@ -1543,12 +1588,15 @@ window.FAMILIA = {
    "ap1": "González",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "aficionados"
+    "confirmado por documento",
+    "estudio1928"
    ],
+   "ap2": "Fernández",
+   "apellidos": "González y Fernández",
    "pareja": "sebastian-roldan",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
+   "firme": "estudio1928",
+   "enlace": "probable",
    "historia": "Un árbol la llama González Fernández Manrique de Lara."
   },
   {
@@ -1558,35 +1606,23 @@ window.FAMILIA = {
    "ap1": "Roldán",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "aficionados"
+    "confirmado por documento",
+    "estudio1928"
    ],
    "ap2": "Peraza de Ayala",
    "apellidos": "Roldán y Peraza de Ayala",
    "pareja": "manuela-castilla",
    "padre": "sebastian-roldan-manzano",
    "madre": "francisca-peraza",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
+   "firme": "estudio1928",
    "lugares": [
     "gomera"
    ],
    "oficio": {
-    "texto": "Regidor y alcalde mayor de La Gomera, elegido en 1803",
-    "estado": "probable",
-    "fuente": "roldan"
+    "texto": "Regidor y alcalde mayor de La Gomera, elegido en 1803"
    },
-   "historia": "Los árboles y el texto sobre los Roldán coinciden en sus dos apellidos, en la isla y en la época. Falta un papel que diga que es el mismo.",
-   "estados": {
-    "padres": [
-     "probable",
-     "roldan"
-    ],
-    "lugares": [
-     "probable",
-     "roldan"
-    ]
-   }
+   "historia": "Lo eligieron en diciembre de 1803, en unas elecciones muy reñidas. Su hermano Domingo había sido alcalde mayor en 1798."
   },
   {
    "id": "manuela-castilla",
@@ -1595,14 +1631,15 @@ window.FAMILIA = {
    "ap1": "Castilla",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "aficionados"
+    "confirmado por documento",
+    "estudio1928"
    ],
    "ap2": "Armas",
    "apellidos": "Castilla y Armas",
    "pareja": "jose-maria-roldan",
-   "enlace": "probable",
-   "notaVida": "No tenemos sus fechas."
+   "notaVida": "No tenemos sus fechas.",
+   "firme": "estudio1928",
+   "historia": "Era hija de un capitán."
   },
   {
    "id": "miguel-trujillo",
@@ -2560,6 +2597,140 @@ window.FAMILIA = {
    "historia": "Era vecina de Los Cos. Alguna vez la escriben de la Madriz."
   },
   {
+   "id": "juan-velarde-diez",
+   "nombre": "Juan",
+   "sexo": "h",
+   "ap1": "Velarde",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "vendejo1785"
+   ],
+   "ap2": "Díez",
+   "apellidos": "Velarde y Díez",
+   "padre": "antonio-velarde-lomena",
+   "madre": "manuela-diez",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "cantabria"
+   ],
+   "boda": {
+    "fecha": "1785-02-05",
+    "lugar": "cantabria"
+   },
+   "historia": "Era hermano de {{jose-velarde-diez|José}}. Se casó en Vendejo con Josefa Pérez, que era de allí. Los padres de ella eran Manuel Pérez y Juana Fuente, y ya habían muerto."
+  },
+  {
+   "id": "mariano-velarde-alonso",
+   "nombre": "Mariano",
+   "sexo": "h",
+   "ap1": "Velarde",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "loscos"
+   ],
+   "ap2": "Alonso",
+   "apellidos": "Velarde y Alonso",
+   "padre": "jose-velarde-diez",
+   "madre": "maria-alonso-madrid",
+   "notaVida": "Nació en 1795 o en 1797 y murió antes de diciembre de 1858.",
+   "lugares": [
+    "cantabria"
+   ],
+   "historia": "Era de Los Cos. Hay dos bautismos que pueden ser el suyo. Se casó con Catalina de Rábago y tuvieron un hijo, Felipe, que vivía en Lerones.",
+   "estados": {
+    "su mujer y su hijo": [
+     "confirmado por documento",
+     "lerones1861"
+    ],
+    "murió antes de 1858": [
+     "confirmado por documento",
+     "lerones1861"
+    ]
+   }
+  },
+  {
+   "id": "jose-mora-fernandez",
+   "nombre": "José",
+   "sexo": "h",
+   "ap1": "Mora",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "moracuba"
+   ],
+   "ap2": "Fernández de Salazar",
+   "apellidos": "Mora y Fernández de Salazar",
+   "padre": "jose-mora-salazar",
+   "madre": "catalina-fernandez-salazar",
+   "lugares": [
+    "vallehermoso"
+   ],
+   "def": {
+    "fecha": "1813-08-06"
+   },
+   "historia": "Se fue a Cuba y vivió primero en Camarones. Se casó con María de la Candelaria González de Arbelo, nacida en 1764. Hizo testamento en mayo de 1813 y murió en Santa Clara. Su hijo Joaquín nació en 1786.",
+   "estados": {
+    "padres": [
+     "probable",
+     "moracuba"
+    ]
+   }
+  },
+  {
+   "id": "gaspar-mora-fernandez",
+   "nombre": "Gaspar",
+   "sexo": "h",
+   "ap1": "Mora",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "moracuba"
+   ],
+   "ap2": "Fernández de Salazar",
+   "apellidos": "Mora y Fernández de Salazar",
+   "padre": "jose-mora-salazar",
+   "madre": "catalina-fernandez-salazar",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "vallehermoso"
+   ],
+   "historia": "Sale en un estudio sobre los Mora que se fueron a Cuba.",
+   "estados": {
+    "padres": [
+     "probable",
+     "moracuba"
+    ]
+   }
+  },
+  {
+   "id": "francisca-mora-fernandez",
+   "nombre": "Francisca",
+   "sexo": "m",
+   "ap1": "Mora",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "moracuba"
+   ],
+   "ap2": "Fernández de Salazar",
+   "apellidos": "Mora y Fernández de Salazar",
+   "padre": "jose-mora-salazar",
+   "madre": "catalina-fernandez-salazar",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "vallehermoso"
+   ],
+   "historia": "También la llamaban Francisca de Paula. Sale en un estudio sobre los Mora que se fueron a Cuba.",
+   "estados": {
+    "padres": [
+     "probable",
+     "moracuba"
+    ]
+   }
+  },
+  {
    "id": "lorenzo-fernandez-trujillo",
    "nombre": "Lorenzo",
    "sexo": "h",
@@ -2762,10 +2933,21 @@ window.FAMILIA = {
    "pareja": "catalina-fernandez-salazar",
    "notaVida": "No tenemos sus fechas.",
    "lugares": [
-    "hermigua"
+    "vallehermoso"
    ],
    "oficio": {
     "texto": "Capitán"
+   },
+   "historia": "Un estudio cubano dice que {{catalina-fernandez-salazar|Catalina}} y él eran de Vallehermoso y que allí vivían.",
+   "estados": {
+    "Vallehermoso": [
+     "probable",
+     "moracuba"
+    ],
+    "lugares": [
+     "probable",
+     "moracuba"
+    ]
    }
   },
   {
@@ -2783,8 +2965,14 @@ window.FAMILIA = {
    "pareja": "jose-mora-salazar",
    "notaVida": "No tenemos sus fechas.",
    "lugares": [
-    "hermigua"
-   ]
+    "vallehermoso"
+   ],
+   "estados": {
+    "lugares": [
+     "probable",
+     "moracuba"
+    ]
+   }
   },
   {
    "id": "domingo-mora-fernandez",
@@ -3347,7 +3535,7 @@ window.FAMILIA = {
    "procede": "Página del Heraldrys Institute. La dirección está en la carpeta de notas",
    "paginas": [
     {
-     "texto": "Resumen, con nuestras palabras:\n\nSebastián Roldán de Arvelo se casó en Hermigua el 2 de diciembre de 1674 con María Manuel. Ella era hija del capitán Antonio Fernández Méndez y de Francisca Manuel.\n\nSu hijo, también Sebastián, se casó en Hermigua en 1719 con Josefa Manzano del Castillo, hija de Lorenzo Manzano y de Catalina de los Ríos.\n\nEl hijo de estos, Sebastián Roldán del Manzano, fue escribano mayor del Cabildo. Se casó con Francisca Teresa, hija de Juan Febles y Espinosa y de Leonor Peraza, de familia de El Hierro.\n\nDe ellos nació José María Roldán y Peraza de Ayala, regidor y alcalde mayor de la isla, elegido en diciembre de 1803.\n\nQué falta: la página no enseña partidas ni dice de dónde saca los datos. Por eso van todos como probables."
+     "texto": "Resumen, con nuestras palabras:\n\nSebastián Roldán de Arvelo se casó en Hermigua el 2 de diciembre de 1674 con María Manuel. Ella era hija del capitán Antonio Fernández Méndez y de Francisca Manuel.\n\nSu hijo, también Sebastián, se casó en Hermigua en 1719 con Josefa Manzano del Castillo, hija de Lorenzo Manzano y de Catalina de los Ríos.\n\nEl hijo de estos, Sebastián Roldán del Manzano, fue escribano mayor del Cabildo. Se casó con Francisca Teresa, hija de Juan Febles y Espinosa y de Leonor Peraza, de familia de El Hierro.\n\nDe ellos nació José María Roldán y Peraza de Ayala, regidor y alcalde mayor de la isla, elegido en diciembre de 1803.\n\nQué falta: la página no enseña partidas ni dice de dónde saca los datos. Un estudio impreso en 1928 dice lo mismo y ya los confirma."
     }
    ]
   },
@@ -3382,17 +3570,127 @@ window.FAMILIA = {
     "r3"
    ],
    "personas": [
+    "juan-velarde-diez",
     "antonio-velarde-lomena",
     "manuela-diez"
    ],
    "fuente": [
     "vendejo1785"
    ],
-   "que": "Dice que {{antonio-velarde-lomena|Antonio Velarde}} y {{manuela-diez|Manuela}} eran vecinos y naturales de Lomeña.",
+   "que": "La boda de {{juan-velarde-diez|Juan Velarde}}. Dice que {{antonio-velarde-lomena|Antonio Velarde}} y {{manuela-diez|Manuela}} eran vecinos y naturales de Lomeña.",
    "procede": "Libro de matrimonios de San Miguel de Vendejo, 1724-1854. Diócesis de Santander, visto en FamilySearch",
    "paginas": [
     {
      "texto": "Resumen, con nuestras palabras:\n\nJuan Velarde y Josefa Pérez, los dos solteros, se casaron en Vendejo el 5 de febrero de 1785.\n\nÉl era hijo de Antonio Velarde y de Manuela Díaz, vecinos y naturales de Lomeña. De los padres de ella dice que ya habían muerto. De los de él, no.\n\nEn los otros papeles a Manuela la llaman Díez."
+    }
+   ]
+  },
+  {
+   "id": "estudio-1928",
+   "anio": 1928,
+   "fecha": "Octubre de 1928",
+   "titulo": "La familia Roldán, por el cronista de La Gomera",
+   "ramas": [
+    "r1"
+   ],
+   "personas": [
+    "jose-maria-roldan",
+    "manuela-castilla",
+    "sebastian-roldan",
+    "catalina-gonzalez",
+    "sebastian-roldan-manzano",
+    "francisca-peraza",
+    "sebastian-roldan-arvelo-hijo",
+    "josefa-manzano",
+    "juan-febles",
+    "leonor-peraza",
+    "sebastian-roldan-arvelo",
+    "maria-manuel",
+    "lorenzo-manzano",
+    "catalina-rios",
+    "antonio-fernandez-mendez",
+    "francisca-manuel"
+   ],
+   "fuente": [
+    "estudio1928"
+   ],
+   "que": "Un estudio impreso que sigue a los Roldán desde una boda de 1674 hasta {{sebastian-roldan|Sebastián Roldán de Castilla}}. Confirma a dieciséis personas del árbol.",
+   "procede": "«Antecedentes sobre las familias gomeras», de Luis Fernández Pérez, Revista de Historia, páginas 113 a 116. Biblioteca digital de la Universidad de Las Palmas",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nSebastián Roldán de Arvelo se casó en Hermigua el 2 de diciembre de 1674 con María Manuel, hija del capitán Antonio Fernández Méndez y de Francisca Manuel.\n\nSu hijo, también Sebastián, se casó en 1719 con Josefa Manzano. Cuando enviudó se hizo fraile dominico.\n\nEl hijo de estos, otro Sebastián, fue escribano mayor del Cabildo. Se casó con Francisca Teresa Peraza, hija de Juan de Febles y de Leonor Peraza.\n\nDe ellos nació José María Roldán, alcalde mayor, elegido en 1803. Se casó con María Manuela de Castilla y Armas.\n\nUno de sus hijos fue Sebastián, que se casó primero con Catalina González Fernández y luego con Francisca Mora y Mora."
+    }
+   ]
+  },
+  {
+   "id": "padron-1680",
+   "anio": 1680,
+   "fecha": "1680",
+   "titulo": "Los Roldán en el censo de La Gomera",
+   "ramas": [
+    "r1"
+   ],
+   "personas": [
+    "sebastian-roldan-arvelo",
+    "maria-manuel",
+    "francisca-manuel"
+   ],
+   "fuente": [
+    "padron1680"
+   ],
+   "que": "La lista de vecinos de Hermigua, casa por casa, con la edad de cada uno. Ahí están {{sebastian-roldan-arvelo|Sebastián Roldán}} y {{maria-manuel|María Manuel}}.",
+   "procede": "Padrones de La Gomera de 1680, copiados por José Antonio Cebrián Latasa. Archivo Histórico Diocesano de San Cristóbal de La Laguna",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nEn casa de los Roldán vivían Sebastián, de 32 años, y su mujer María Manuel, de 35.\n\nSus hijos eran Juan, de 3 años, Francisco, de 1, y Baltasar, de 3 meses. También vivía allí una criada, Beatriz, de 21.\n\nEn otra casa de Hermigua vivía Francisca Manuel, viuda, de 52 años. Seguramente era la madre de María.\n\nLas edades de estos censos son aproximadas."
+    }
+   ]
+  },
+  {
+   "id": "mora-cuba",
+   "anio": 1946,
+   "fecha": "Hacia 1946",
+   "titulo": "Los Mora que se fueron a Cuba",
+   "ramas": [
+    "r1"
+   ],
+   "personas": [
+    "jose-mora-fernandez",
+    "gaspar-mora-fernandez",
+    "francisca-mora-fernandez",
+    "jose-mora-salazar",
+    "catalina-fernandez-salazar"
+   ],
+   "fuente": [
+    "moracuba"
+   ],
+   "que": "Los papeles de un genealogista cubano sobre una familia Mora de Vallehermoso. Nombran a tres hijos del capitán {{jose-mora-salazar|José de Mora}} y de {{catalina-fernandez-salazar|Catalina}}.",
+   "procede": "Documentos de Francisco Xavier de Santa Cruz y Mallén, conde de Jaruco. Microfilme 008204996 de FamilySearch",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nLa familia se fue a Cuba en la segunda mitad del siglo XVIII. Vivieron en Camarones, en Santa Clara y en Santa Isabel de las Lajas.\n\nEl capitán José de Mora y Catalina Fernández, de Vallehermoso, tuvieron a José, a Gaspar y a Francisca.\n\nJosé hizo testamento en mayo de 1813 y murió en Santa Clara el 6 de agosto. Su mujer, María de la Candelaria González de Arbelo, vivió de 1764 a 1854. Su hijo Joaquín, de 1786 a 1852.\n\nCreemos que los padres son los del árbol: coinciden los nombres, los apellidos, el cargo, la isla y la época."
+    }
+   ]
+  },
+  {
+   "id": "lerones-1861",
+   "anio": 1861,
+   "fecha": "1858 y 1861",
+   "titulo": "Los nietos de Mariano Velarde",
+   "ramas": [
+    "r3"
+   ],
+   "personas": [
+    "mariano-velarde-alonso"
+   ],
+   "fuente": [
+    "lerones1861"
+   ],
+   "que": "Dos bautismos de Lerones que nombran a {{mariano-velarde-alonso|Mariano Velarde}}, de Los Cos, como abuelo.",
+   "procede": "Libro de bautismos de Lerones, 1751-1901. Diócesis de Santander, visto en FamilySearch",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nFelipe Velarde vivía en Lerones. En 1858 bautizó a una hija, Francisca, que tuvo con Lorenza Herrero. En agosto de 1861 bautizó a un hijo, Agustín, que tuvo con Gregoria Gómez.\n\nLos dos papeles dicen que Felipe era hijo de Mariano Velarde, de Los Cos, ya difunto, y de Catalina de Rábago, que era viuda y vivía en Lerones.\n\nEl pueblo de Catalina se lee mal: Jurieno o Turieno."
     }
    ]
   },
@@ -3488,6 +3786,7 @@ window.FAMILIA = {
    ],
    "personas": [
     "jose-velarde-diez",
+    "mariano-velarde-alonso",
     "maria-alonso-madrid",
     "antonio-velarde-lomena",
     "manuela-diez",
@@ -4529,6 +4828,17 @@ window.FAMILIA = {
     ]
    },
    {
+    "titulo": "Libro de bautismos de Lerones, 1751-1901",
+    "autor": "FamilySearch",
+    "dio": "La mujer y un hijo de {{mariano-velarde-alonso|Mariano Velarde}}, y que en 1858 ya había muerto.",
+    "claves": [
+     "lerones1861"
+    ],
+    "doc": [
+     "lerones-1861"
+    ]
+   },
+   {
     "titulo": "Libro de matrimonios de Vendejo, 1724-1854",
     "autor": "FamilySearch",
     "dio": "Que {{antonio-velarde-lomena|Antonio Velarde}} y {{manuela-diez|Manuela Díez}} eran naturales de Lomeña y seguían allí en 1785.",
@@ -4786,6 +5096,39 @@ window.FAMILIA = {
     ]
    },
    {
+    "titulo": "Antecedentes sobre las familias gomeras",
+    "autor": "Luis Fernández Pérez, Revista de Historia, 1928",
+    "dio": "Los Roldán de La Gomera, desde 1674. Confirma a dieciséis personas.",
+    "claves": [
+     "estudio1928"
+    ],
+    "doc": [
+     "estudio-1928"
+    ]
+   },
+   {
+    "titulo": "Padrones de La Gomera de 1680",
+    "autor": "Copia de José Antonio Cebrián Latasa",
+    "dio": "La casa de {{sebastian-roldan-arvelo|Sebastián Roldán}} y {{maria-manuel|María Manuel}} en Hermigua, con las edades de todos.",
+    "claves": [
+     "padron1680"
+    ],
+    "doc": [
+     "padron-1680"
+    ]
+   },
+   {
+    "titulo": "Papeles de Francisco Xavier de Santa Cruz y Mallén",
+    "autor": "FamilySearch",
+    "dio": "Tres hermanos Mora, de Vallehermoso, en un estudio sobre los que se fueron a Cuba.",
+    "claves": [
+     "moracuba"
+    ],
+    "doc": [
+     "mora-cuba"
+    ]
+   },
+   {
     "titulo": "Contra Lorenzo Fernández Trujillo Bencomo del Castillo, 1773-1774",
     "autor": "Inquisición de Canarias, El Museo Canario",
     "dio": "El proceso por herejía contra {{lorenzo-fernandez-trujillo|Lorenzo}}, alcalde de La Gomera.",
@@ -4820,7 +5163,7 @@ window.FAMILIA = {
    },
    {
     "titulo": "Heraldrys Institute, apellido Roldán",
-    "dio": "Doce Roldán y parientes de La Gomera, desde 1674. No enseña partidas, así que van como probables.",
+    "dio": "Doce Roldán y parientes de La Gomera, desde 1674. No enseña partidas. Luego los confirmó el estudio de 1928.",
     "claves": [
      "roldan"
     ],
@@ -4900,6 +5243,10 @@ window.FAMILIA = {
   "gomera": "hojas de servicio de las Milicias de La Gomera, 1786, en el Archivo General de Simancas",
   "manila": "solicitud de Quirino al Ministerio de Ultramar, 1889, Archivo Histórico Nacional",
   "atlante": "El Atlante, de Santa Cruz de Tenerife, 6 de mayo de 1837",
+  "estudio1928": "«Antecedentes sobre las familias gomeras», de Luis Fernández Pérez, cronista de La Gomera, Revista de Historia, octubre de 1928",
+  "padron1680": "padrones de La Gomera de 1680, copiados por José Antonio Cebrián Latasa, Archivo Diocesano de La Laguna",
+  "moracuba": "papeles sobre los Mora de Francisco Xavier de Santa Cruz y Mallén, hacia 1946",
+  "lerones1861": "libro de bautismos de Lerones, 1858 y 1861, Diócesis de Santander",
   "inquisicion1773": "ficha del proceso INQ-077.006 de la Inquisición de Canarias, 1773-1774, El Museo Canario",
   "vendejo1785": "libro de matrimonios de Vendejo, boda del 5 de febrero de 1785, Diócesis de Santander"
  },
