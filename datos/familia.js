@@ -265,7 +265,7 @@ window.FAMILIA = {
    "oficio": {
     "texto": "Funcionario de Contabilidad del Estado. Gobernador de Asturias, Vizcaya, León, Palencia y Guipúzcoa. Candidato por Madrid"
    },
-   "historia": "Se quedó sin padre a los cuatro años y estudió el bachillerato en Palencia. Tuvo al menos dos hermanos: Isidoro, abogado y funcionario de Hacienda, y Elisa, que murió en 1893 con dos años y medio. Era gobernador de Vizcaya en la revolución de octubre de 1934 y gobernador general de Asturias en 1935. En un discurso dijo que había nacido de padres republicanos. En marzo de 1936 el general Mola, amigo suyo, le avisó de que iban a matarlo. Cuando fueron a por él se colgó por fuera de la ventana. Huyó por los Pirineos y llegó a Francia con ceguera de las nieves.",
+   "historia": "Se quedó sin padre a los cuatro años y estudió el bachillerato en Palencia. Tuvo al menos dos hermanos: {{isidoro-velarde|Isidoro}}, abogado y funcionario de Hacienda, y Elisa, que murió en 1893 con dos años y medio. Era gobernador de Vizcaya en la revolución de octubre de 1934 y gobernador general de Asturias en 1935. En un discurso dijo que había nacido de padres republicanos. En marzo de 1936 el general Mola, amigo suyo, le avisó de que iban a matarlo. Cuando fueron a por él se colgó por fuera de la ventana. Huyó por los Pirineos y llegó a Francia con ceguera de las nieves.",
    "estados": {
     "candidatura por Madrid": [
      "confirmado por documento",
@@ -525,6 +525,31 @@ window.FAMILIA = {
    }
   },
   {
+   "id": "isidoro-velarde",
+   "nombre": "Isidoro Mariano",
+   "ap1": "Velarde",
+   "ap2": "García",
+   "sexo": "h",
+   "padre": "angel-velarde-alonso",
+   "madre": "juliana-garcia",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "nacimiento1885"
+   ],
+   "lugares": [
+    "palencia"
+   ],
+   "nac": {
+    "fecha": "1885-01-24",
+    "lugar": "palencia"
+   },
+   "oficio": {
+    "texto": "Abogado y funcionario de Hacienda"
+   },
+   "historia": "Era hermano de {{angel-velarde|Ángel}}, el gobernador. Nació en la calle Mayor Principal de Palencia, número 96. Estudió Derecho en Valladolid. No sabemos cuándo murió, pero nació hace más de 140 años."
+  },
+  {
    "id": "juliana-garcia",
    "nombre": "Juliana",
    "ap1": "García",
@@ -575,6 +600,8 @@ window.FAMILIA = {
    "ap1": "Velarde",
    "ap2": "Gómez",
    "sexo": "h",
+   "padre": "joaquin-velarde",
+   "madre": "maria-gomez-piasca",
    "pareja": "inocencia-alonso",
    "vida": "fallecido",
    "base": [
@@ -595,8 +622,12 @@ window.FAMILIA = {
     "estado": "confirmado por documento",
     "fuente": "maestros"
    },
-   "historia": "Era de Piasca. La partida de un nieto, de 1885, dice que era el padre de {{angel-velarde-alonso|Ángel}} y el marido de {{inocencia-alonso|Inocencia}}. En los libros de Los Cos, al lado de Piasca, está el bautismo de un Mateo, hijo de un Velarde y de una Gómez, nacido el 17 de septiembre de 1819. Encajan los dos apellidos y el sitio. Falta su boda para estar seguros del todo. Empezó de maestro hacia 1845. En 1882 era el número 11 de la provincia, con 36 años y 3 meses de servicio. Dejó de cobrar a finales de mayo de 1884. Al morir dejó deudas, y el juzgado de Potes llamó a José, que vivía en Cuba.",
+   "historia": "Era de Piasca. La partida de un nieto, de 1885, dice que era el padre de {{angel-velarde-alonso|Ángel}} y el marido de {{inocencia-alonso|Inocencia}}. En los libros de Los Cos, al lado de Piasca, está el bautismo de un Mateo, hijo de {{joaquin-velarde|Joaquín Velarde}} y de {{maria-gomez-piasca|María Gómez}}, nacido el 17 de septiembre de 1819. Encajan los dos apellidos y el sitio. Falta su boda para estar seguros del todo. Empezó de maestro hacia 1845. En 1882 era el número 11 de la provincia, con 36 años y 3 meses de servicio. Dejó de cobrar a finales de mayo de 1884. Al morir dejó deudas, y el juzgado de Potes llamó a José, que vivía en Cuba.",
    "estados": {
+    "padres": [
+     "probable",
+     "loscos"
+    ],
     "lugares": [
      "confirmado por documento",
      "potes"
@@ -2302,6 +2333,176 @@ window.FAMILIA = {
    "lugares": [
     "adeje"
    ]
+  },
+  {
+   "id": "joaquin-velarde",
+   "nombre": "Joaquín",
+   "sexo": "h",
+   "ap1": "Velarde",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "loscos"
+   ],
+   "ap2": "Alonso",
+   "apellidos": "Velarde y Alonso",
+   "pareja": "maria-gomez-piasca",
+   "padre": "jose-velarde-diez",
+   "madre": "maria-alonso-madrid",
+   "notaVida": "No tenemos sus fechas.",
+   "enlace": "probable",
+   "historia": "Era de Los Cos, al lado de Piasca. En agosto de 1806 ya bautizaba a un hijo con {{maria-gomez-piasca|María}}. Creemos que es el padre de {{mateo-velarde|Mateo}}, el maestro de Vada. El cura escribe el apellido con B: Belarde."
+  },
+  {
+   "id": "maria-gomez-piasca",
+   "nombre": "María",
+   "sexo": "m",
+   "ap1": "Gómez",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "loscos"
+   ],
+   "ap2": "González de la Penilla",
+   "apellidos": "Gómez y González de la Penilla",
+   "pareja": "joaquin-velarde",
+   "padre": "sebastian-gomez",
+   "madre": "antonia-gonzalez-penilla",
+   "notaVida": "No tenemos sus fechas.",
+   "enlace": "probable",
+   "historia": "Era de Piasca. Tuvo al menos cinco hijos con {{joaquin-velarde|Joaquín}} entre 1806 y 1819."
+  },
+  {
+   "id": "jose-velarde-diez",
+   "nombre": "José",
+   "sexo": "h",
+   "ap1": "Velarde",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "loscos"
+   ],
+   "ap2": "Díez",
+   "apellidos": "Velarde y Díez",
+   "pareja": "maria-alonso-madrid",
+   "padre": "antonio-velarde-lomena",
+   "madre": "manuela-diez",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Vivía en Los Cos con {{maria-alonso-madrid|María}} y allí bautizaron a sus hijos desde 1789 al menos. Varios bautismos dicen que era de Lomeña. El de {{mateo-velarde|Mateo}} parece decir que era de Barreda."
+  },
+  {
+   "id": "maria-alonso-madrid",
+   "nombre": "María",
+   "sexo": "m",
+   "ap1": "Alonso",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "loscos"
+   ],
+   "ap2": "de la Madrid",
+   "apellidos": "Alonso y de la Madrid",
+   "pareja": "jose-velarde-diez",
+   "padre": "antonio-alonso-cos",
+   "madre": "maria-madrid",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Era de Los Cos."
+  },
+  {
+   "id": "sebastian-gomez",
+   "nombre": "Sebastián",
+   "sexo": "h",
+   "ap1": "Gómez",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "loscos"
+   ],
+   "pareja": "antonia-gonzalez-penilla",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Era de Piasca. Seguramente es él, o un hijo suyo del mismo nombre, el padrino de una nieta en 1811.",
+   "estados": {
+    "el padrino": [
+     "probable",
+     "loscos"
+    ]
+   }
+  },
+  {
+   "id": "antonia-gonzalez-penilla",
+   "nombre": "María Antonia",
+   "sexo": "m",
+   "ap1": "González de la Penilla",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "loscos"
+   ],
+   "pareja": "sebastian-gomez",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Era de Piasca. En un bautismo la llaman solo Antonia de la Penilla."
+  },
+  {
+   "id": "antonio-velarde-lomena",
+   "nombre": "Antonio",
+   "sexo": "h",
+   "ap1": "Velarde",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "loscos"
+   ],
+   "pareja": "manuela-diez",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Era vecino de Lomeña. Un bautismo de 1801 parece decir que {{manuela-diez|Manuela}} y él ya habían muerto. En 1752 había en Lomeña cuatro casas de Velarde, todas nobles. No sabemos si venía de alguna de ellas.",
+   "estados": {
+    "si ya habían muerto en 1801": [
+     "probable",
+     "loscos"
+    ]
+   }
+  },
+  {
+   "id": "manuela-diez",
+   "nombre": "Manuela",
+   "sexo": "m",
+   "ap1": "Díez",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "loscos"
+   ],
+   "pareja": "antonio-velarde-lomena",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Vivía en Lomeña con {{antonio-velarde-lomena|Antonio}}. Tuvieron también una hija, Manuela, que se casó en Los Cos con Marcos de Mediavilla."
+  },
+  {
+   "id": "antonio-alonso-cos",
+   "nombre": "Antonio",
+   "sexo": "h",
+   "ap1": "Alonso",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "loscos"
+   ],
+   "pareja": "maria-madrid",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Era vecino de Los Cos."
+  },
+  {
+   "id": "maria-madrid",
+   "nombre": "María",
+   "sexo": "m",
+   "ap1": "de la Madrid",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "loscos"
+   ],
+   "pareja": "antonio-alonso-cos",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Era vecina de Los Cos. Alguna vez la escriben de la Madriz."
   }
  ],
  "documentos": [
@@ -2883,6 +3084,33 @@ window.FAMILIA = {
    ]
   },
   {
+   "id": "bautismos-los-cos",
+   "anio": 1789,
+   "fecha": "1789 a 1803",
+   "titulo": "Los hijos de José Velarde en Los Cos",
+   "ramas": [
+    "r3"
+   ],
+   "personas": [
+    "jose-velarde-diez",
+    "maria-alonso-madrid",
+    "antonio-velarde-lomena",
+    "manuela-diez",
+    "antonio-alonso-cos",
+    "maria-madrid"
+   ],
+   "fuente": [
+    "loscos"
+   ],
+   "que": "Cinco bautismos que nombran a los padres de {{jose-velarde-diez|José}}, de Lomeña, y a los de {{maria-alonso-madrid|María Alonso}}, de Los Cos.",
+   "procede": "Libro de bautismos de San Julián de Los Cos, 1777-1816. Diócesis de Santander, visto en FamilySearch",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nHijos de José Velarde y de María Alonso: Vicenta, 1789. Rosa Mónica, 1792. Mariano Francisco, 1795. Manuel José, 1801. María Manuela, 1803.\n\nAbuelos paternos: Antonio Velarde y Manuela Díez. Varias partidas dicen que eran vecinos de Lomeña.\n\nAbuelos maternos: Antonio Alonso y María de la Madrid, vecinos de Los Cos.\n\nNo ha salido el bautismo de Joaquín, que también era hijo de José y de María. Eso lo dicen los bautismos de los hijos de Joaquín."
+    }
+   ]
+  },
+  {
    "id": "bautismo-1819",
    "anio": 1819,
    "fecha": "21 de septiembre de 1819",
@@ -2891,12 +3119,18 @@ window.FAMILIA = {
     "r3"
    ],
    "personas": [
-    "mateo-velarde"
+    "mateo-velarde",
+    "joaquin-velarde",
+    "maria-gomez-piasca",
+    "jose-velarde-diez",
+    "maria-alonso-madrid",
+    "sebastian-gomez",
+    "antonia-gonzalez-penilla"
    ],
    "fuente": [
     "loscos"
    ],
-   "que": "El cura de Los Cos bautiza a Mateo Francisco, hijo de Joaquín Velarde y de María Gómez. Creemos que es {{mateo-velarde|Mateo}}, el maestro de Vada.",
+   "que": "El cura de Los Cos bautiza a Mateo Francisco, hijo de {{joaquin-velarde|Joaquín Velarde}} y de {{maria-gomez-piasca|María Gómez}}. Creemos que es {{mateo-velarde|Mateo}}, el maestro de Vada.",
    "procede": "Libro de bautismos de San Julián de Los Cos, 1815-1852. Diócesis de Santander, visto en FamilySearch",
    "paginas": [
     {
@@ -2913,6 +3147,7 @@ window.FAMILIA = {
     "r3"
    ],
    "personas": [
+    "isidoro-velarde",
     "angel-velarde-alonso",
     "juliana-garcia",
     "mateo-velarde",
@@ -2923,11 +3158,11 @@ window.FAMILIA = {
    "fuente": [
     "nacimiento1885"
    ],
-   "que": "Un hijo de {{angel-velarde-alonso|Ángel}} y de {{juliana-garcia|Juliana}} nace en Palencia. La partida dice quiénes eran sus cuatro abuelos y de dónde venían.",
+   "que": "{{isidoro-velarde|Isidoro}}, hijo de {{angel-velarde-alonso|Ángel}} y de {{juliana-garcia|Juliana}}, nace en Palencia. La partida dice quiénes eran sus cuatro abuelos y de dónde venían.",
    "procede": "Copia oficial guardada en su expediente de la Universidad de Valladolid, visto en FamilySearch",
    "paginas": [
     {
-     "texto": "Resumen, con nuestras palabras:\n\nEl niño nació el 24 de enero de 1885 en la calle Mayor Principal de Palencia, número 96.\n\nPadre: Ángel Velarde, natural de Vada, de 31 años, comerciante.\n\nMadre: Juliana García, natural de Villamuriel, de 31 años.\n\nAbuelos paternos: Mateo Velarde, natural de Piasca, e Inocencia Alonso, natural de Vada.\n\nAbuelos maternos: Juan García y Marta Martín, los dos de Villamuriel."
+     "texto": "Resumen, con nuestras palabras:\n\nIsidoro Mariano nació el 24 de enero de 1885 en la calle Mayor Principal de Palencia, número 96.\n\nPadre: Ángel Velarde, natural de Vada, de 31 años, comerciante.\n\nMadre: Juliana García, natural de Villamuriel, de 31 años.\n\nAbuelos paternos: Mateo Velarde, natural de Piasca, e Inocencia Alonso, natural de Vada.\n\nAbuelos maternos: Juan García y Marta Martín, los dos de Villamuriel."
     }
    ]
   },
@@ -3838,12 +4073,13 @@ window.FAMILIA = {
    {
     "titulo": "Libros de bautismo de Los Cos, 1777-1852",
     "autor": "FamilySearch",
-    "dio": "El bautismo de un Mateo Velarde Gómez, en 1819.",
+    "dio": "El bautismo de un Mateo Velarde Gómez, en 1819, y sus antepasados hasta {{antonio-velarde-lomena|Antonio Velarde}}, de Lomeña.",
     "claves": [
      "loscos"
     ],
     "doc": [
-     "bautismo-1819"
+     "bautismo-1819",
+     "bautismos-los-cos"
     ]
    },
    {
@@ -4562,6 +4798,18 @@ window.FAMILIA = {
   "mateo-velarde": {
    "donde": "Archivo Histórico Provincial de Cantabria y archivo diocesano de Santander",
    "paso": "Buscar su boda con {{inocencia-alonso|Inocencia}}. Diría quiénes eran sus padres y si es el Mateo bautizado en Los Cos en 1819."
+  },
+  "isidoro-velarde": {
+   "donde": "Registro civil de Madrid y prensa",
+   "paso": "Buscar cuándo murió."
+  },
+  "joaquin-velarde": {
+   "donde": "Archivo diocesano de Santander: libros de Los Cos y de Piasca",
+   "paso": "Buscar su bautismo, antes de 1789, y su boda con {{maria-gomez-piasca|María}}, hacia 1805."
+  },
+  "antonio-velarde-lomena": {
+   "donde": "Archivo diocesano de Santander: libros de Lomeña",
+   "paso": "Buscar su entierro y su boda. Dirían si venía de una de las casas nobles de 1752."
   },
   "inocencia-alonso": {
    "donde": "Archivo diocesano de Santander: libros de Vada",
