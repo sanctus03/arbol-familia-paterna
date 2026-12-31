@@ -493,8 +493,9 @@ window.FAMILIA = {
    "nac": {
     "fecha": "1853",
     "aprox": true,
-    "estado": "probable",
-    "fuente": "palentino"
+    "lugar": "vada",
+    "estado": "confirmado por documento",
+    "fuente": "nacimiento1885"
    },
    "def": {
     "fecha": "1900-11-25",
@@ -507,19 +508,19 @@ window.FAMILIA = {
     "estado": "confirmado por documento",
     "fuente": "palentino"
    },
-   "historia": "Tenía el almacén en la calle Mayor Principal y era del comité republicano de Palencia. Murió con 47 años, y de ahí sale el año en que nació. Su funeral fue en la iglesia de Nuestra Señora de la Calle. Lo presidió un tío suyo, Gonzalo Redondo. Un hermano suyo, José, probablemente, vivía en Cuba en 1888.",
+   "historia": "Tenía el almacén en la calle Mayor Principal y era del comité republicano de Palencia. En enero de 1885 tenía 31 años y ya era comerciante: lo dice la partida de nacimiento de un hijo suyo, que nombra también a sus padres. Murió con 47 años. Su funeral fue en la iglesia de Nuestra Señora de la Calle. Lo presidió un tío suyo, Gonzalo Redondo. Un hermano suyo, José, probablemente, vivía en Cuba en 1888.",
    "estados": {
     "padres": [
-     "probable",
-     "potes"
+     "confirmado por documento",
+     "nacimiento1885"
     ],
     "madre": [
      "confirmado por documento",
      "palentino"
     ],
     "lugares": [
-     "probable",
-     "potes"
+     "confirmado por documento",
+     "nacimiento1885"
     ]
    }
   },
@@ -540,13 +541,19 @@ window.FAMILIA = {
    "lugares": [
     "palencia"
    ],
+   "nac": {
+    "fecha": "1853",
+    "aprox": true,
+    "estado": "confirmado por documento",
+    "fuente": "nacimiento1885"
+   },
    "def": {
     "fecha": "1925",
     "lugar": "madrid",
     "estado": "confirmado por documento",
     "fuente": "rioja1925"
    },
-   "historia": "Enviudó en 1900, con hijos pequeños, y siguió un tiempo con el almacén. En 1914 ya vivía en Madrid, y su casa de la calle Mayor Antigua de Palencia salió a subasta por una deuda. Un periódico contó su muerte el 18 de julio de 1925. Tuvo tres hermanos: Fernanda, Jerónima y Dionisio, que vivía en Torrelavega.",
+   "historia": "Era de Villamuriel y tenía 31 años en enero de 1885. Enviudó en 1900, con hijos pequeños, y siguió un tiempo con el almacén. En 1914 ya vivía en Madrid, y su casa de la calle Mayor Antigua de Palencia salió a subasta por una deuda. Un periódico contó su muerte el 18 de julio de 1925. Tuvo tres hermanos: Fernanda, Jerónima y Dionisio, que vivía en Torrelavega.",
    "estados": {
     "padres": [
      "confirmado por documento",
@@ -570,21 +577,25 @@ window.FAMILIA = {
    "sexo": "h",
    "pareja": "inocencia-alonso",
    "vida": "fallecido",
-   "enlace": "probable",
    "base": [
-    "probable",
-    "potes"
+    "confirmado por documento",
+    "nacimiento1885"
    ],
    "lugares": [
     "vada"
    ],
-   "notaVida": "No tenemos sus fechas. Ya había muerto en julio de 1888.",
+   "nac": {
+    "fecha": "1819-09-17",
+    "estado": "probable",
+    "fuente": "loscos"
+   },
+   "notaVida": "Ya había muerto en julio de 1888.",
    "oficio": {
     "texto": "Maestro de Vada durante casi 40 años",
     "estado": "confirmado por documento",
     "fuente": "maestros"
    },
-   "historia": "Su mujer se llamaba Inocencia y su hijo José se apellidaba Velarde Alonso, como {{angel-velarde-alonso|Ángel}}. Por eso creemos que era el padre de los dos. Falta un papel que lo diga. Empezó de maestro hacia 1845. En 1882 era el número 11 de la provincia, con 36 años y 3 meses de servicio. Dejó de cobrar a finales de mayo de 1884. Al morir dejó deudas, y el juzgado de Potes llamó a José, que vivía en Cuba.",
+   "historia": "Era de Piasca. La partida de un nieto, de 1885, dice que era el padre de {{angel-velarde-alonso|Ángel}} y el marido de {{inocencia-alonso|Inocencia}}. En los libros de Los Cos, al lado de Piasca, está el bautismo de un Mateo, hijo de un Velarde y de una Gómez, nacido el 17 de septiembre de 1819. Encajan los dos apellidos y el sitio. Falta su boda para estar seguros del todo. Empezó de maestro hacia 1845. En 1882 era el número 11 de la provincia, con 36 años y 3 meses de servicio. Dejó de cobrar a finales de mayo de 1884. Al morir dejó deudas, y el juzgado de Potes llamó a José, que vivía en Cuba.",
    "estados": {
     "lugares": [
      "confirmado por documento",
@@ -613,8 +624,8 @@ window.FAMILIA = {
    "historia": "Murió en Vada un lunes. Lo contó el periódico de Palencia, porque allí vivía su hijo {{angel-velarde-alonso|Ángel}}.",
    "estados": {
     "pareja": [
-     "probable",
-     "potes"
+     "confirmado por documento",
+     "nacimiento1885"
     ],
     "lugares": [
      "confirmado por documento",
@@ -634,7 +645,7 @@ window.FAMILIA = {
     "bopalencia"
    ],
    "notaVida": "No tenemos sus fechas. Ya había muerto en 1903.",
-   "historia": "Sale en los papeles de la herencia de su hija Fernanda, hermana de {{juliana-garcia|Juliana}}. No dicen de dónde era."
+   "historia": "Sale en los papeles de la herencia de su hija Fernanda, hermana de {{juliana-garcia|Juliana}}. Era de Villamuriel, según la partida de un nieto."
   },
   {
    "id": "marta-martin",
@@ -652,7 +663,7 @@ window.FAMILIA = {
     "fecha": "1897-09-26",
     "lugar": "palencia"
    },
-   "historia": "El periódico dio la noticia porque era la suegra de {{angel-velarde-alonso|Ángel Velarde}}, el de los curtidos.",
+   "historia": "Era de Villamuriel. El periódico dio la noticia de su muerte porque era la suegra de {{angel-velarde-alonso|Ángel Velarde}}, el de los curtidos.",
    "estados": {
     "pareja": [
      "confirmado por documento",
@@ -2872,6 +2883,55 @@ window.FAMILIA = {
    ]
   },
   {
+   "id": "bautismo-1819",
+   "anio": 1819,
+   "fecha": "21 de septiembre de 1819",
+   "titulo": "El bautismo de un Mateo en Los Cos",
+   "ramas": [
+    "r3"
+   ],
+   "personas": [
+    "mateo-velarde"
+   ],
+   "fuente": [
+    "loscos"
+   ],
+   "que": "El cura de Los Cos bautiza a Mateo Francisco, hijo de Joaquín Velarde y de María Gómez. Creemos que es {{mateo-velarde|Mateo}}, el maestro de Vada.",
+   "procede": "Libro de bautismos de San Julián de Los Cos, 1815-1852. Diócesis de Santander, visto en FamilySearch",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nMateo Francisco nació el 17 de septiembre de 1819 y lo bautizaron el 21.\n\nPadres: Joaquín Velarde, de Los Cos, y María Gómez, de Piasca.\n\nAbuelos paternos: José Velarde y María Alonso.\n\nAbuelos maternos: Sebastián Gómez y Antonia de la Penilla, los dos de Piasca.\n\nEl cura escribe el apellido con B: Belarde."
+    }
+   ]
+  },
+  {
+   "id": "nacimiento-1885",
+   "anio": 1885,
+   "fecha": "26 de enero de 1885",
+   "titulo": "La partida que nombra a los abuelos",
+   "ramas": [
+    "r3"
+   ],
+   "personas": [
+    "angel-velarde-alonso",
+    "juliana-garcia",
+    "mateo-velarde",
+    "inocencia-alonso",
+    "juan-garcia",
+    "marta-martin"
+   ],
+   "fuente": [
+    "nacimiento1885"
+   ],
+   "que": "Un hijo de {{angel-velarde-alonso|Ángel}} y de {{juliana-garcia|Juliana}} nace en Palencia. La partida dice quiénes eran sus cuatro abuelos y de dónde venían.",
+   "procede": "Copia oficial guardada en su expediente de la Universidad de Valladolid, visto en FamilySearch",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nEl niño nació el 24 de enero de 1885 en la calle Mayor Principal de Palencia, número 96.\n\nPadre: Ángel Velarde, natural de Vada, de 31 años, comerciante.\n\nMadre: Juliana García, natural de Villamuriel, de 31 años.\n\nAbuelos paternos: Mateo Velarde, natural de Piasca, e Inocencia Alonso, natural de Vada.\n\nAbuelos maternos: Juan García y Marta Martín, los dos de Villamuriel."
+    }
+   ]
+  },
+  {
    "id": "vada-1888",
    "anio": 1888,
    "fecha": "2 de agosto de 1888",
@@ -3765,6 +3825,28 @@ window.FAMILIA = {
     ]
    },
    {
+    "titulo": "Partida de nacimiento de un hijo de Ángel y Juliana, 1885",
+    "autor": "FamilySearch",
+    "dio": "Que {{angel-velarde-alonso|Ángel}} era hijo de {{mateo-velarde|Mateo}} y de {{inocencia-alonso|Inocencia}}, y de qué pueblo era cada uno.",
+    "claves": [
+     "nacimiento1885"
+    ],
+    "doc": [
+     "nacimiento-1885"
+    ]
+   },
+   {
+    "titulo": "Libros de bautismo de Los Cos, 1777-1852",
+    "autor": "FamilySearch",
+    "dio": "El bautismo de un Mateo Velarde Gómez, en 1819.",
+    "claves": [
+     "loscos"
+    ],
+    "doc": [
+     "bautismo-1819"
+    ]
+   },
+   {
     "titulo": "Boletín Oficial de Santander, 2 de agosto de 1888",
     "dio": "Que {{mateo-velarde|Mateo Velarde}} era maestro de Vada y estaba casado con Inocencia.",
     "claves": [
@@ -4059,6 +4141,8 @@ window.FAMILIA = {
   "roldan": "texto del Heraldrys Institute sobre el apellido Roldán, sin partidas a la vista",
   "palentino": "El Diario Palentino, noticias de 1893, 1894, 1897, 1900 y 1934",
   "potes": "edicto del juzgado de Potes, Boletín Oficial de Santander, 2 de agosto de 1888, página 4",
+  "nacimiento1885": "partida de nacimiento de un hijo de Ángel y Juliana, Palencia, 26 de enero de 1885, en su expediente de la Universidad de Valladolid",
+  "loscos": "libros de bautismo de San Julián de Los Cos, 1777-1816 y 1815-1852, Diócesis de Santander",
   "bopalencia": "Boletín Oficial de Palencia, 24 de septiembre de 1903, 2 de diciembre de 1914 y 12 de enero de 1917",
   "rioja1925": "La Rioja, 18 de julio de 1925, página 2",
   "registro1924": "registro civil de Santa Cruz de Tenerife, en El Progreso, 24 de diciembre de 1924, página 2",
@@ -4153,7 +4237,7 @@ window.FAMILIA = {
      "maestros-1882",
      "vada-1888"
     ],
-    "texto": "{{mateo-velarde|Mateo Velarde}}, probablemente antepasado nuestro, fue maestro en Vada casi cuarenta años. Murió con deudas. En 1888 el juez de Potes buscó a su hijo José para repartir la herencia, pero José estaba en Cuba y nadie sabía dónde."
+    "texto": "{{mateo-velarde|Mateo Velarde}}, antepasado nuestro, fue maestro en Vada casi cuarenta años. Murió con deudas. En 1888 el juez de Potes buscó a su hijo José para repartir la herencia, pero José estaba en Cuba y nadie sabía dónde."
    }
   ],
   "Recuerdos": [
@@ -4469,27 +4553,27 @@ window.FAMILIA = {
   },
   "angel-velarde-alonso": {
    "donde": "Archivo diocesano de Santander: libros de bautismo de Vada, hacia 1853",
-   "paso": "Buscar su bautismo. Diría si {{mateo-velarde|Mateo}} era su padre."
+   "paso": "Buscar su bautismo. Daría el día en que nació."
   },
   "juliana-garcia": {
    "donde": "Archivo diocesano de Palencia",
-   "paso": "Buscar su boda con {{angel-velarde-alonso|Ángel}}, que suele decir de qué pueblo era cada uno."
+   "paso": "Buscar su boda con {{angel-velarde-alonso|Ángel}}, y su bautismo en Villamuriel, hacia 1853."
   },
   "mateo-velarde": {
    "donde": "Archivo Histórico Provincial de Cantabria y archivo diocesano de Santander",
-   "paso": "Buscar su expediente de maestro, su bautismo y su boda. Si no sale en Vada, mirar en Lomeña: en 1752 había allí cuatro casas de Velarde, todas nobles."
+   "paso": "Buscar su boda con {{inocencia-alonso|Inocencia}}. Diría quiénes eran sus padres y si es el Mateo bautizado en Los Cos en 1819."
   },
   "inocencia-alonso": {
    "donde": "Archivo diocesano de Santander: libros de Vada",
    "paso": "Buscar su entierro, del 25 de junio de 1894. Diría su segundo apellido y sus padres."
   },
   "juan-garcia": {
-   "donde": "Palencia: archivo diocesano",
+   "donde": "Palencia: archivo diocesano, libros de Villamuriel",
    "paso": "Buscar los bautismos de sus hijas Fernanda, hacia 1855, y {{juliana-garcia|Juliana}}."
   },
   "marta-martin": {
    "donde": "Registro civil de Palencia",
-   "paso": "Pedir su partida de defunción, del 26 de septiembre de 1897. Diría dónde nació y quiénes eran sus padres."
+   "paso": "Pedir su partida de defunción, del 26 de septiembre de 1897. Diría quiénes eran sus padres."
   },
   "quirino-ruiz": {
    "donde": "Logroño: registro civil y archivo de la Escuela de Artes",
