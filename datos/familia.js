@@ -407,7 +407,7 @@ window.FAMILIA = {
     "hermigua",
     "vallehermoso"
    ],
-   "historia": "Unos árboles dicen que nació en Hermigua, y otros, en Vallehermoso. Su muerte sale en marzo o en junio de 1939. En marzo de 1931 se quedó viuda.",
+   "historia": "Unos árboles dicen que nació en Hermigua, y otros, en Vallehermoso. Su muerte sale en marzo o en junio de 1939. En marzo de 1931 se quedó viuda. Una genealogía de 1956 confirma el matrimonio Trujillo Grasso de Hermigua, pero no la nombra entre sus hijos.",
    "estados": {
     "pareja": [
      "confirmado por documento",
@@ -1599,23 +1599,29 @@ window.FAMILIA = {
    "ap1": "Trujillo",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "aficionados"
+    "confirmado por documento",
+    "nobiliario"
    ],
    "ap2": "Mora",
    "apellidos": "Trujillo y Mora",
    "pareja": "emilia-grasso",
    "padre": "lorenzo-trujillo",
    "madre": "maria-mora",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
+   "firme": "nobiliario",
+   "enlace": "probable",
    "boda": {
     "fecha": "1852-01-03",
-    "lugar": "hermigua"
+    "lugar": "hermigua",
+    "estado": "probable",
+    "fuente": "aficionados"
    },
    "oficio": {
-    "texto": "Propietario"
-   }
+    "texto": "Propietario",
+    "estado": "probable",
+    "fuente": "aficionados"
+   },
+   "historia": "Una genealogía impresa en 1956 confirma a sus padres y a su mujer. De sus hijos nombra a Francisco, Isabel, Margarita, Carlota y Lorenzo, pero no a {{catalina-trujillo|Catalina}}. Por eso ese enlace sigue como probable."
   },
   {
    "id": "emilia-grasso",
@@ -1624,20 +1630,27 @@ window.FAMILIA = {
    "ap1": "Grasso",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "aficionados"
+    "confirmado por documento",
+    "nobiliario"
    ],
    "ap2": "Borsone",
    "apellidos": "Grasso y Borsone",
    "pareja": "miguel-trujillo",
    "padre": "francisco-grasso",
    "madre": "ana-borsone",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
+   "firme": "nobiliario",
+   "enlace": "probable",
    "lugares": [
     "hermigua"
    ],
-   "historia": "Un árbol escribe Bruzón en vez de Borsone."
+   "historia": "Su familia venía de Génova. El segundo apellido sale como Borsona, Borsone o Bruzón, según quién lo escriba.",
+   "estados": {
+    "lugares": [
+     "probable",
+     "aficionados"
+    ]
+   }
   },
   {
    "id": "lorenzo-trujillo",
@@ -1646,23 +1659,24 @@ window.FAMILIA = {
    "ap1": "Trujillo",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "aficionados"
+    "confirmado por documento",
+    "nobiliario"
    ],
    "ap2": "Fernández",
    "apellidos": "Trujillo y Fernández",
    "pareja": "maria-mora",
    "padre": "jose-maria-trujillo",
    "madre": "luz-fernandez",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
+   "firme": "nobiliario",
    "boda": {
     "fecha": "1823-03-03",
     "lugar": "hermigua"
    },
    "oficio": {
-    "texto": "Capitán de milicias de Canarias"
-   }
+    "texto": "Capitán de milicias de Canarias y alcalde mayor de La Gomera en 1824"
+   },
+   "historia": "En 1835 fue también alcalde de Hermigua."
   },
   {
    "id": "maria-mora",
@@ -1671,15 +1685,15 @@ window.FAMILIA = {
    "ap1": "Mora",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "aficionados"
+    "confirmado por documento",
+    "nobiliario"
    ],
    "ap2": "Mora",
    "apellidos": "Mora y Mora",
    "pareja": "lorenzo-trujillo",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
-   "historia": "Un árbol la llama Mora y Salazar."
+   "firme": "nobiliario",
+   "historia": "Era hija de un teniente coronel de las milicias de Canarias. Un árbol la llama Mora y Salazar."
   },
   {
    "id": "jose-maria-trujillo",
@@ -1688,14 +1702,29 @@ window.FAMILIA = {
    "ap1": "Trujillo",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "aficionados"
+    "confirmado por documento",
+    "nobiliario"
    ],
    "ap2": "Manrique de Lara",
    "apellidos": "Trujillo y Manrique de Lara",
    "pareja": "luz-fernandez",
-   "enlace": "probable",
-   "notaVida": "No tenemos sus fechas."
+   "firme": "nobiliario",
+   "nac": {
+    "fecha": "1757-02-09",
+    "lugar": "hermigua"
+   },
+   "def": {
+    "fecha": "1842-11-05",
+    "lugar": "hermigua"
+   },
+   "boda": {
+    "fecha": "1794-10-04",
+    "lugar": "hermigua"
+   },
+   "oficio": {
+    "texto": "Capitán de milicias de Canarias y regidor de La Gomera"
+   },
+   "historia": "Lo bautizaron el 16 de febrero de 1757 en la parroquia de la Encarnación. Murió viudo, con 85 años."
   },
   {
    "id": "luz-fernandez",
@@ -1704,13 +1733,13 @@ window.FAMILIA = {
    "ap1": "Fernández García",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "aficionados"
+    "confirmado por documento",
+    "nobiliario"
    ],
    "pareja": "jose-maria-trujillo",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
-   "historia": "Un árbol añade los apellidos Llarena y Carrasco."
+   "firme": "nobiliario",
+   "historia": "La genealogía de 1956 la llama también Llarena Carrasco, y dice que era de familia de excelente abolengo."
   },
   {
    "id": "francisco-grasso",
@@ -1719,17 +1748,21 @@ window.FAMILIA = {
    "ap1": "Grasso",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "aficionados"
+    "confirmado por documento",
+    "nobiliario"
    ],
    "pareja": "ana-borsone",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
    "lugares": [
     "hermigua"
    ],
-   "historia": "Un periódico de 1837 nombra a un Francisco Grasso con tierras en Hermigua. El nombre, el pueblo y la época encajan. Falta el papel que diga que era el padre de {{emilia-grasso|Emilia}}.",
+   "historia": "Un periódico de 1837 nombra a un Francisco Grasso con tierras en Hermigua. El nombre, el pueblo y la época encajan. La genealogía de 1956 dice que él y su mujer venían de Génova.",
+   "firme": "nobiliario",
    "estados": {
+    "lugares": [
+     "probable",
+     "atlante"
+    ],
     "Hermigua en 1837": [
      "probable",
      "atlante"
@@ -1743,13 +1776,13 @@ window.FAMILIA = {
    "ap1": "Borsone",
    "vida": "fallecido",
    "base": [
-    "probable",
-    "aficionados"
+    "confirmado por documento",
+    "nobiliario"
    ],
    "pareja": "francisco-grasso",
-   "enlace": "probable",
    "notaVida": "No tenemos sus fechas.",
-   "historia": "Otro árbol la llama Ana Bruzón."
+   "firme": "nobiliario",
+   "historia": "Venía de Génova, como su marido. Un árbol la llama Ana Bruzón."
   },
   {
    "id": "maria-catalina-hernandez",
@@ -3040,6 +3073,35 @@ window.FAMILIA = {
    ]
   },
   {
+   "id": "trujillo-1956",
+   "anio": 1956,
+   "fecha": "1956",
+   "titulo": "Los Trujillo de Hermigua",
+   "ramas": [
+    "r1"
+   ],
+   "personas": [
+    "miguel-trujillo",
+    "emilia-grasso",
+    "lorenzo-trujillo",
+    "maria-mora",
+    "jose-maria-trujillo",
+    "luz-fernandez",
+    "francisco-grasso",
+    "ana-borsone"
+   ],
+   "fuente": [
+    "nobiliario"
+   ],
+   "que": "Una genealogía impresa de la familia de {{miguel-trujillo|Miguel Trujillo Mora}}. Su autor, el historiador canario Dacio Darias, usó partidas de la parroquia.",
+   "procede": "Armería y nobiliario de los reinos españoles, páginas 520 a 525. Microfilme 007988397 de FamilySearch, imágenes 438 a 440. La dirección está en la carpeta de notas",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nLos Trujillo eran una familia antigua de La Gomera. El autor dice que allí se los tenía por hidalgos.\n\nJosé María Trujillo nació el 9 de febrero de 1757 en Hermigua. Fue capitán de milicias y regidor de la isla. Se casó el 4 de octubre de 1794 con María de la Luz Fernández García Llarena. Murió, ya viudo, el 5 de noviembre de 1842.\n\nSu hijo Lorenzo también fue capitán. Fue alcalde mayor de La Gomera en 1824 y alcalde de Hermigua en 1835. Se casó el 3 de marzo de 1823 con María de Mora y Mora.\n\nUno de los hijos de Lorenzo, Miguel Trujillo Mora, se casó con Emilia Grasso, hija de Francisco y de Ana. Los Grasso venían de Génova.\n\nDe los hijos de Miguel y Emilia nombra a cinco: Francisco, Isabel, Margarita, Carlota y Lorenzo. No nombra a Catalina. Sus dos apellidos sí salen en la esquela de su marido, de 1931, y el otro matrimonio Trujillo Grasso que cita el libro no tuvo hijos."
+    }
+   ]
+  },
+  {
    "id": "gomera-arboles",
    "anio": 2026,
    "fecha": "Visto en diciembre de 2026",
@@ -4318,6 +4380,17 @@ window.FAMILIA = {
     ]
    },
    {
+    "titulo": "Los Fernández-Trujillo de Hermigua",
+    "autor": "Dacio V. Darias y Padrón, en Armería y nobiliario de los reinos españoles, 1956",
+    "dio": "La familia de {{miguel-trujillo|Miguel Trujillo}}, con sus padres y sus abuelos. El autor vio partidas de la parroquia. También dice que los Grasso venían de Génova.",
+    "claves": [
+     "nobiliario"
+    ],
+    "doc": [
+     "trujillo-1956"
+    ]
+   },
+   {
     "titulo": "Heraldrys Institute, apellido Roldán",
     "dio": "Doce Roldán y parientes de La Gomera, desde 1674. No enseña partidas, así que van como probables.",
     "claves": [
@@ -4374,6 +4447,7 @@ window.FAMILIA = {
   "aficionados": "árboles de aficionados en Geneanet y Geni, sin partidas a la vista",
   "laprensa": "La Prensa, de Santa Cruz de Tenerife, 15 de agosto de 1913 y 14 y 19 de marzo de 1931",
   "maestros": "listas de maestros del Boletín Oficial de Santander, 9 de mayo de 1882 y 13 de junio de 1888, página 2",
+  "nobiliario": "«Fernández-Trujillo», de Dacio V. Darias y Padrón, en Armería y nobiliario de los reinos españoles, 1956, páginas 520 a 525",
   "roldan": "texto del Heraldrys Institute sobre el apellido Roldán, sin partidas a la vista",
   "palentino": "El Diario Palentino, noticias de 1893, 1894, 1897, 1900 y 1934",
   "potes": "edicto del juzgado de Potes, Boletín Oficial de Santander, 2 de agosto de 1888, página 4",
@@ -4945,35 +5019,35 @@ window.FAMILIA = {
   },
   "miguel-trujillo": {
    "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
-   "paso": "Buscar las bodas de 1852 y 1823, que nombran a los padres."
+   "paso": "Buscar el bautismo de {{catalina-trujillo|Catalina}}, de abril de 1858: es el papel que falta para unirla con sus padres."
   },
   "emilia-grasso": {
    "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
-   "paso": "Buscar las bodas de 1852 y 1823, que nombran a los padres."
+   "paso": "Buscar el bautismo de {{catalina-trujillo|Catalina}}, de abril de 1858: es el papel que falta para unirla con sus padres."
   },
   "lorenzo-trujillo": {
    "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
-   "paso": "Buscar las bodas de 1852 y 1823, que nombran a los padres."
+   "paso": "Buscar el bautismo de {{catalina-trujillo|Catalina}}, de abril de 1858: es el papel que falta para unirla con sus padres."
   },
   "maria-mora": {
    "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
-   "paso": "Buscar las bodas de 1852 y 1823, que nombran a los padres."
+   "paso": "Buscar el bautismo de {{catalina-trujillo|Catalina}}, de abril de 1858: es el papel que falta para unirla con sus padres."
   },
   "jose-maria-trujillo": {
    "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
-   "paso": "Buscar las bodas de 1852 y 1823, que nombran a los padres."
+   "paso": "Buscar el bautismo de {{catalina-trujillo|Catalina}}, de abril de 1858: es el papel que falta para unirla con sus padres."
   },
   "luz-fernandez": {
    "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
-   "paso": "Buscar las bodas de 1852 y 1823, que nombran a los padres."
+   "paso": "Buscar el bautismo de {{catalina-trujillo|Catalina}}, de abril de 1858: es el papel que falta para unirla con sus padres."
   },
   "francisco-grasso": {
    "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
-   "paso": "Buscar las bodas de 1852 y 1823, que nombran a los padres."
+   "paso": "Buscar el bautismo de {{catalina-trujillo|Catalina}}, de abril de 1858: es el papel que falta para unirla con sus padres."
   },
   "ana-borsone": {
    "donde": "Archivo diocesano de Tenerife, parroquia de Hermigua",
-   "paso": "Buscar las bodas de 1852 y 1823, que nombran a los padres."
+   "paso": "Buscar el bautismo de {{catalina-trujillo|Catalina}}, de abril de 1858: es el papel que falta para unirla con sus padres."
   },
   "jose-gonzalez-trujillo": {
    "donde": "Libro «Linajes isoranos», de Nelson Díaz Frías, 2012",
