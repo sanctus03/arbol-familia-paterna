@@ -547,7 +547,7 @@ window.FAMILIA = {
    "oficio": {
     "texto": "Abogado y funcionario de Hacienda"
    },
-   "historia": "Era hermano de {{angel-velarde|Ángel}}, el gobernador. Nació en la calle Mayor Principal de Palencia, número 96. Estudió Derecho en Valladolid. No sabemos cuándo murió, pero nació hace más de 140 años."
+   "historia": "Era hermano de {{angel-velarde|Ángel}}, el gobernador. Nació en la calle Mayor Principal de Palencia, número 96. Estudió Derecho en Valladolid y pidió el título en junio de 1910. No sabemos cuándo murió, pero nació hace más de 140 años."
   },
   {
    "id": "juliana-garcia",
@@ -866,14 +866,26 @@ window.FAMILIA = {
    "vida": "fallecido",
    "enlace": "probable",
    "base": [
-    "probable",
-    "repertorio"
+    "confirmado por documento",
+    "logrono1815"
    ],
    "nac": {
     "fecha": "1787",
-    "lugar": "larioja"
+    "lugar": "larioja",
+    "estado": "probable",
+    "fuente": "repertorio"
    },
-   "historia": "Nació en Logroño. En la genealogía de donde sale está escrito «Balentín»."
+   "historia": "El 22 de julio de 1815 fue testigo de una boda en la iglesia de Santiago el Real, en Logroño. La partida lo llama don Valentín Ruiz de Cenzano y Jubera, y dice que era vecino de la ciudad. Falta el papel que diga que era el padre de {{eugenio-ruiz|Eugenio}}.",
+   "estados": {
+    "padres": [
+     "probable",
+     "repertorio"
+    ],
+    "pareja": [
+     "probable",
+     "repertorio"
+    ]
+   }
   },
   {
    "id": "manuela-segura",
@@ -3201,6 +3213,28 @@ window.FAMILIA = {
    ]
   },
   {
+   "id": "valentin-1815",
+   "anio": 1815,
+   "fecha": "22 de julio de 1815",
+   "titulo": "Valentín, testigo de una boda",
+   "ramas": [
+    "r4"
+   ],
+   "personas": [
+    "valentin-ruiz"
+   ],
+   "fuente": [
+    "logrono1815"
+   ],
+   "que": "El primer papel de la época que nombra a {{valentin-ruiz|Valentín Ruiz de Cenzano}}, con sus dos apellidos.",
+   "procede": "Copia guardada en un pleito de hidalguía de la Real Chancillería de Valladolid. Microfilme 004137420 de FamilySearch, imagen 1132",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nManuel Domingo Romero y Ramona Martínez se casan en la parroquia de Santiago el Real de Logroño. Hay tres testigos. Uno es don Valentín Ruiz de Cenzano y Jubera, vecino de Logroño.\n\nEl papel no dice quiénes eran sus padres. Pero su segundo apellido es el mismo que da la genealogía de la familia."
+    }
+   ]
+  },
+  {
    "id": "nacimiento-1885",
    "anio": 1885,
    "fecha": "26 de enero de 1885",
@@ -4391,6 +4425,17 @@ window.FAMILIA = {
     ]
    },
    {
+    "titulo": "Una boda en Santiago el Real de Logroño, 1815",
+    "autor": "Copia en un pleito de la Chancillería de Valladolid, FamilySearch",
+    "dio": "{{valentin-ruiz|Valentín Ruiz de Cenzano y Jubera}} fue testigo. Es el primer papel de la época que lo nombra.",
+    "claves": [
+     "logrono1815"
+    ],
+    "doc": [
+     "valentin-1815"
+    ]
+   },
+   {
     "titulo": "Heraldrys Institute, apellido Roldán",
     "dio": "Doce Roldán y parientes de La Gomera, desde 1674. No enseña partidas, así que van como probables.",
     "claves": [
@@ -4447,6 +4492,7 @@ window.FAMILIA = {
   "aficionados": "árboles de aficionados en Geneanet y Geni, sin partidas a la vista",
   "laprensa": "La Prensa, de Santa Cruz de Tenerife, 15 de agosto de 1913 y 14 y 19 de marzo de 1931",
   "maestros": "listas de maestros del Boletín Oficial de Santander, 9 de mayo de 1882 y 13 de junio de 1888, página 2",
+  "logrono1815": "partida de boda de la parroquia de Santiago el Real de Logroño, 22 de julio de 1815, copiada en un pleito de hidalguía de la Chancillería de Valladolid",
   "nobiliario": "«Fernández-Trujillo», de Dacio V. Darias y Padrón, en Armería y nobiliario de los reinos españoles, 1956, páginas 520 a 525",
   "roldan": "texto del Heraldrys Institute sobre el apellido Roldán, sin partidas a la vista",
   "palentino": "El Diario Palentino, noticias de 1893, 1894, 1897, 1900 y 1934",
