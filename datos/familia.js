@@ -2502,12 +2502,12 @@ window.FAMILIA = {
     "loscos"
    ],
    "pareja": "manuela-diez",
-   "notaVida": "No tenemos sus fechas.",
-   "historia": "Era vecino de Lomeña. Un bautismo de 1801 parece decir que {{manuela-diez|Manuela}} y él ya habían muerto. En 1752 había en Lomeña cuatro casas de Velarde, todas nobles. No sabemos si venía de alguna de ellas.",
+   "notaVida": "Vivía en febrero de 1785 y ya había muerto en abril de 1797.",
+   "historia": "Nació en Lomeña y allí vivía con {{manuela-diez|Manuela}}. En 1785 casaron a otro hijo en Vendejo, el pueblo de al lado. En 1752 había en Lomeña cuatro casas de Velarde, todas nobles. No sabemos si venía de alguna de ellas.",
    "estados": {
-    "si ya habían muerto en 1801": [
-     "probable",
-     "loscos"
+    "que era natural de Lomeña": [
+     "confirmado por documento",
+     "vendejo1785"
     ]
    }
   },
@@ -2522,8 +2522,14 @@ window.FAMILIA = {
     "loscos"
    ],
    "pareja": "antonio-velarde-lomena",
-   "notaVida": "No tenemos sus fechas.",
-   "historia": "Vivía en Lomeña con {{antonio-velarde-lomena|Antonio}}. Tuvieron también una hija, Manuela, que se casó en Los Cos con Marcos de Mediavilla."
+   "notaVida": "Vivía en febrero de 1785 y ya había muerto en abril de 1797.",
+   "estados": {
+    "que era natural de Lomeña": [
+     "confirmado por documento",
+     "vendejo1785"
+    ]
+   },
+   "historia": "Nació en Lomeña y allí vivía con {{antonio-velarde-lomena|Antonio}}. En una boda la llaman Díaz. Tuvieron también una hija, Manuela, que se casó en Los Cos con Marcos de Mediavilla."
   },
   {
    "id": "antonio-alonso-cos",
@@ -2580,7 +2586,13 @@ window.FAMILIA = {
    "oficio": {
     "texto": "Capitán de milicias, alcalde mayor y alférez mayor de La Gomera"
    },
-   "historia": "Lo bautizaron el 4 de enero de 1727. También cuidaba de los montes de la isla, por encargo de la Audiencia. Puede que descendiera de Simón Fernández Trujillo, de Icod de los Vinos, pero el libro no deja claro quién era su padre."
+   "historia": "Lo bautizaron el 4 de enero de 1727. También cuidaba de los montes de la isla, por encargo de la Audiencia. Puede que descendiera de Simón Fernández Trujillo, de Icod de los Vinos, pero el libro no deja claro quién era su padre. En 1773 la Inquisición de Canarias le abrió un proceso por herejía, cuando era alcalde ordinario de la isla.",
+   "estados": {
+    "proceso de la Inquisición": [
+     "confirmado por documento",
+     "inquisicion1773"
+    ]
+   }
   },
   {
    "id": "cecilia-manrique",
@@ -3340,6 +3352,51 @@ window.FAMILIA = {
    ]
   },
   {
+   "id": "inquisicion-1773",
+   "anio": 1773,
+   "fecha": "21 de junio de 1773 a 26 de enero de 1774",
+   "titulo": "Un alcalde de La Gomera ante la Inquisición",
+   "ramas": [
+    "r1"
+   ],
+   "personas": [
+    "lorenzo-fernandez-trujillo"
+   ],
+   "fuente": [
+    "inquisicion1773"
+   ],
+   "que": "La ficha del proceso por herejía contra {{lorenzo-fernandez-trujillo|Lorenzo Fernández Trujillo}}, alcalde ordinario de La Gomera.",
+   "procede": "El Museo Canario, Las Palmas. Archivo de la Inquisición de Canarias, INQ-077.006. La dirección está en la carpeta de notas",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nLa Inquisición de Canarias abrió la causa el 21 de junio de 1773. La última fecha es el 26 de enero de 1774.\n\nLo acusaban de herejía por haber dicho que Dios no tenía que ver con él.\n\nEl museo lo guarda entre los libros de suspensos. No hemos leído el proceso, solo la ficha, así que no sabemos cómo acabó. El museo dice que está digitalizado: se puede pedir."
+    }
+   ]
+  },
+  {
+   "id": "vendejo-1785",
+   "anio": 1785,
+   "fecha": "5 de febrero de 1785",
+   "titulo": "La boda de otro hijo de Antonio Velarde",
+   "ramas": [
+    "r3"
+   ],
+   "personas": [
+    "antonio-velarde-lomena",
+    "manuela-diez"
+   ],
+   "fuente": [
+    "vendejo1785"
+   ],
+   "que": "Dice que {{antonio-velarde-lomena|Antonio Velarde}} y {{manuela-diez|Manuela}} eran vecinos y naturales de Lomeña.",
+   "procede": "Libro de matrimonios de San Miguel de Vendejo, 1724-1854. Diócesis de Santander, visto en FamilySearch",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nJuan Velarde y Josefa Pérez, los dos solteros, se casaron en Vendejo el 5 de febrero de 1785.\n\nÉl era hijo de Antonio Velarde y de Manuela Díaz, vecinos y naturales de Lomeña. De los padres de ella dice que ya habían muerto. De los de él, no.\n\nEn los otros papeles a Manuela la llaman Díez."
+    }
+   ]
+  },
+  {
    "id": "trujillo-1956",
    "anio": 1956,
    "fecha": "1956",
@@ -3440,11 +3497,11 @@ window.FAMILIA = {
    "fuente": [
     "loscos"
    ],
-   "que": "Cinco bautismos que nombran a los padres de {{jose-velarde-diez|José}}, de Lomeña, y a los de {{maria-alonso-madrid|María Alonso}}, de Los Cos.",
+   "que": "Seis bautismos que nombran a los padres de {{jose-velarde-diez|José}}, de Lomeña, y a los de {{maria-alonso-madrid|María Alonso}}, de Los Cos.",
    "procede": "Libro de bautismos de San Julián de Los Cos, 1777-1816. Diócesis de Santander, visto en FamilySearch",
    "paginas": [
     {
-     "texto": "Resumen, con nuestras palabras:\n\nHijos de José Velarde y de María Alonso: Vicenta, 1789. Rosa Mónica, 1792. Mariano Francisco, 1795. Manuel José, 1801. María Manuela, 1803.\n\nAbuelos paternos: Antonio Velarde y Manuela Díez. Varias partidas dicen que eran vecinos de Lomeña.\n\nAbuelos maternos: Antonio Alonso y María de la Madrid, vecinos de Los Cos.\n\nNo ha salido el bautismo de Joaquín, que también era hijo de José y de María. Eso lo dicen los bautismos de los hijos de Joaquín."
+     "texto": "Resumen, con nuestras palabras:\n\nHijos de José Velarde y de María Alonso: Vicenta, 1789. Rosa Mónica, 1792. Mariano Francisco, 1795. Mariano, 1797. Manuel José, 1801. María Manuela, 1803.\n\nAbuelos paternos: Antonio Velarde y Manuela Díez. Varias partidas dicen que eran vecinos de Lomeña. La del 2 de abril de 1797 dice que ya habían muerto los cuatro abuelos.\n\nEn esa partida el cura llama Manuela a la madre. Creemos que es un error: los abuelos son los mismos.\n\nAbuelos maternos: Antonio Alonso y María de la Madrid, vecinos de Los Cos.\n\nNo ha salido el bautismo de Joaquín, que también era hijo de José y de María. Eso lo dicen los bautismos de los hijos de Joaquín."
     }
    ]
   },
@@ -4472,6 +4529,17 @@ window.FAMILIA = {
     ]
    },
    {
+    "titulo": "Libro de matrimonios de Vendejo, 1724-1854",
+    "autor": "FamilySearch",
+    "dio": "Que {{antonio-velarde-lomena|Antonio Velarde}} y {{manuela-diez|Manuela Díez}} eran naturales de Lomeña y seguían allí en 1785.",
+    "claves": [
+     "vendejo1785"
+    ],
+    "doc": [
+     "vendejo-1785"
+    ]
+   },
+   {
     "titulo": "Boletín Oficial de Santander, 2 de agosto de 1888",
     "dio": "Que {{mateo-velarde|Mateo Velarde}} era maestro de Vada y estaba casado con Inocencia.",
     "claves": [
@@ -4718,6 +4786,17 @@ window.FAMILIA = {
     ]
    },
    {
+    "titulo": "Contra Lorenzo Fernández Trujillo Bencomo del Castillo, 1773-1774",
+    "autor": "Inquisición de Canarias, El Museo Canario",
+    "dio": "El proceso por herejía contra {{lorenzo-fernandez-trujillo|Lorenzo}}, alcalde de La Gomera.",
+    "claves": [
+     "inquisicion1773"
+    ],
+    "doc": [
+     "inquisicion-1773"
+    ]
+   },
+   {
     "titulo": "Expediente de viudedad de los Mora de Hermigua, 1880",
     "autor": "Registros de pensiones, FamilySearch",
     "dio": "Los padres de {{domingo-mora-orejon|Domingo de Mora}} y de {{josefa-mora-salazar|Josefa de Mora}}.",
@@ -4820,7 +4899,9 @@ window.FAMILIA = {
   "burgos1972": "Diario de Burgos, 12 de junio de 1971 y 8 de enero de 1972, página 10",
   "gomera": "hojas de servicio de las Milicias de La Gomera, 1786, en el Archivo General de Simancas",
   "manila": "solicitud de Quirino al Ministerio de Ultramar, 1889, Archivo Histórico Nacional",
-  "atlante": "El Atlante, de Santa Cruz de Tenerife, 6 de mayo de 1837"
+  "atlante": "El Atlante, de Santa Cruz de Tenerife, 6 de mayo de 1837",
+  "inquisicion1773": "ficha del proceso INQ-077.006 de la Inquisición de Canarias, 1773-1774, El Museo Canario",
+  "vendejo1785": "libro de matrimonios de Vendejo, boda del 5 de febrero de 1785, Diócesis de Santander"
  },
  "nobleza": {
   "r1": [],
