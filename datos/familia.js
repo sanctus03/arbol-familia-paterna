@@ -1703,6 +1703,8 @@ window.FAMILIA = {
    "ap2": "Mora",
    "apellidos": "Mora y Mora",
    "pareja": "lorenzo-trujillo",
+   "padre": "domingo-mora-orejon",
+   "madre": "josefa-mora-salazar",
    "notaVida": "No tenemos sus fechas.",
    "firme": "nobiliario",
    "historia": "Era hija de un teniente coronel de las milicias de Canarias. Un árbol la llama Mora y Salazar."
@@ -1720,6 +1722,8 @@ window.FAMILIA = {
    "ap2": "Manrique de Lara",
    "apellidos": "Trujillo y Manrique de Lara",
    "pareja": "luz-fernandez",
+   "padre": "lorenzo-fernandez-trujillo",
+   "madre": "cecilia-manrique",
    "firme": "nobiliario",
    "nac": {
     "fecha": "1757-02-09",
@@ -2548,6 +2552,257 @@ window.FAMILIA = {
    "pareja": "antonio-alonso-cos",
    "notaVida": "No tenemos sus fechas.",
    "historia": "Era vecina de Los Cos. Alguna vez la escriben de la Madriz."
+  },
+  {
+   "id": "lorenzo-fernandez-trujillo",
+   "nombre": "Lorenzo",
+   "sexo": "h",
+   "ap1": "Fernández Trujillo",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "nobiliario"
+   ],
+   "ap2": "Bencomo del Castillo",
+   "apellidos": "Fernández Trujillo Bencomo del Castillo",
+   "pareja": "cecilia-manrique",
+   "nac": {
+    "fecha": "1727",
+    "aprox": true
+   },
+   "boda": {
+    "fecha": "1752-01-04",
+    "lugar": "hermigua"
+   },
+   "lugares": [
+    "hermigua"
+   ],
+   "oficio": {
+    "texto": "Capitán de milicias, alcalde mayor y alférez mayor de La Gomera"
+   },
+   "historia": "Lo bautizaron el 4 de enero de 1727. También cuidaba de los montes de la isla, por encargo de la Audiencia. Puede que descendiera de Simón Fernández Trujillo, de Icod de los Vinos, pero el libro no deja claro quién era su padre."
+  },
+  {
+   "id": "cecilia-manrique",
+   "nombre": "Cecilia",
+   "sexo": "m",
+   "ap1": "Manrique de Lara",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "nobiliario"
+   ],
+   "ap2": "Salazar",
+   "apellidos": "Manrique de Lara y Salazar",
+   "pareja": "lorenzo-fernandez-trujillo",
+   "padre": "jacinto-rodriguez-salazar",
+   "madre": "dionisia-manrique",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "hermigua"
+   ],
+   "historia": "Puso delante el apellido de su madre."
+  },
+  {
+   "id": "jacinto-rodriguez-salazar",
+   "nombre": "Jacinto",
+   "sexo": "h",
+   "ap1": "Rodríguez de Salazar",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "nobiliario"
+   ],
+   "pareja": "dionisia-manrique",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "gomera"
+   ],
+   "oficio": {
+    "texto": "Capitán"
+   }
+  },
+  {
+   "id": "dionisia-manrique",
+   "nombre": "Dionisia",
+   "sexo": "m",
+   "ap1": "Manrique de Lara",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "nobiliario"
+   ],
+   "ap2": "Salazar",
+   "apellidos": "Manrique de Lara y Salazar",
+   "pareja": "jacinto-rodriguez-salazar",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "gomera"
+   ]
+  },
+  {
+   "id": "domingo-mora-orejon",
+   "nombre": "Domingo",
+   "sexo": "h",
+   "ap1": "Mora",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "nobiliario"
+   ],
+   "ap2": "Orejón",
+   "apellidos": "Mora y Orejón",
+   "pareja": "josefa-mora-salazar",
+   "padre": "francisco-mora-peraza",
+   "madre": "maria-josefa-orejon",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "hermigua"
+   ],
+   "oficio": {
+    "texto": "Teniente coronel de milicias y alcalde mayor de La Gomera"
+   },
+   "historia": "En la partida de bautismo de su hijo {{domingo-mora-fernandez|Domingo}} lo llaman Mora y Peraza.",
+   "estados": {
+    "padres": [
+     "confirmado por documento",
+     "viudedad1880"
+    ],
+    "alcalde mayor": [
+     "confirmado por documento",
+     "viudedad1880"
+    ]
+   }
+  },
+  {
+   "id": "josefa-mora-salazar",
+   "nombre": "Josefa",
+   "sexo": "m",
+   "ap1": "Mora",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "nobiliario"
+   ],
+   "ap2": "Salazar",
+   "apellidos": "Mora y Salazar",
+   "pareja": "domingo-mora-orejon",
+   "padre": "jose-mora-salazar",
+   "madre": "catalina-fernandez-salazar",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "hermigua"
+   ],
+   "estados": {
+    "padres": [
+     "confirmado por documento",
+     "viudedad1880"
+    ]
+   }
+  },
+  {
+   "id": "francisco-mora-peraza",
+   "nombre": "Francisco",
+   "sexo": "h",
+   "ap1": "Mora",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "viudedad1880"
+   ],
+   "pareja": "maria-josefa-orejon",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "hermigua"
+   ],
+   "oficio": {
+    "texto": "Teniente capitán"
+   }
+  },
+  {
+   "id": "maria-josefa-orejon",
+   "nombre": "María Josefa",
+   "sexo": "m",
+   "ap1": "Orejón",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "viudedad1880"
+   ],
+   "ap2": "Peraza",
+   "apellidos": "Orejón y Peraza",
+   "pareja": "francisco-mora-peraza",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "hermigua"
+   ]
+  },
+  {
+   "id": "jose-mora-salazar",
+   "nombre": "José",
+   "sexo": "h",
+   "ap1": "Mora",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "viudedad1880"
+   ],
+   "pareja": "catalina-fernandez-salazar",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "hermigua"
+   ],
+   "oficio": {
+    "texto": "Capitán"
+   }
+  },
+  {
+   "id": "catalina-fernandez-salazar",
+   "nombre": "Catalina",
+   "sexo": "m",
+   "ap1": "Fernández",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "viudedad1880"
+   ],
+   "ap2": "Salazar",
+   "apellidos": "Fernández y Salazar",
+   "pareja": "jose-mora-salazar",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "hermigua"
+   ]
+  },
+  {
+   "id": "domingo-mora-fernandez",
+   "nombre": "Domingo",
+   "sexo": "h",
+   "ap1": "Mora",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "viudedad1880"
+   ],
+   "ap2": "Fernández",
+   "apellidos": "Mora y Fernández",
+   "padre": "domingo-mora-orejon",
+   "madre": "josefa-mora-salazar",
+   "nac": {
+    "fecha": "1794-04-16",
+    "lugar": "hermigua"
+   },
+   "def": {
+    "fecha": "1879",
+    "aprox": true
+   },
+   "lugares": [
+    "tenerife"
+   ],
+   "oficio": {
+    "texto": "Doctor"
+   },
+   "historia": "Era hermano de {{maria-mora|María}}. Vivía en Santa Cruz de Tenerife. Se casó con María Concepción Moriarty y no tuvieron hijos. Ella pidió una pensión, y en esos papeles está su partida de bautismo."
   }
  ],
  "documentos": [
@@ -3100,7 +3355,13 @@ window.FAMILIA = {
     "jose-maria-trujillo",
     "luz-fernandez",
     "francisco-grasso",
-    "ana-borsone"
+    "ana-borsone",
+    "lorenzo-fernandez-trujillo",
+    "cecilia-manrique",
+    "jacinto-rodriguez-salazar",
+    "dionisia-manrique",
+    "domingo-mora-orejon",
+    "josefa-mora-salazar"
    ],
    "fuente": [
     "nobiliario"
@@ -3110,6 +3371,9 @@ window.FAMILIA = {
    "paginas": [
     {
      "texto": "Resumen, con nuestras palabras:\n\nLos Trujillo eran una familia antigua de La Gomera. El autor dice que allí se los tenía por hidalgos.\n\nJosé María Trujillo nació el 9 de febrero de 1757 en Hermigua. Fue capitán de milicias y regidor de la isla. Se casó el 4 de octubre de 1794 con María de la Luz Fernández García Llarena. Murió, ya viudo, el 5 de noviembre de 1842.\n\nSu hijo Lorenzo también fue capitán. Fue alcalde mayor de La Gomera en 1824 y alcalde de Hermigua en 1835. Se casó el 3 de marzo de 1823 con María de Mora y Mora.\n\nUno de los hijos de Lorenzo, Miguel Trujillo Mora, se casó con Emilia Grasso, hija de Francisco y de Ana. Los Grasso venían de Génova.\n\nDe los hijos de Miguel y Emilia nombra a cinco: Francisco, Isabel, Margarita, Carlota y Lorenzo. No nombra a Catalina. Sus dos apellidos sí salen en la esquela de su marido, de 1931, y el otro matrimonio Trujillo Grasso que cita el libro no tuvo hijos."
+    },
+    {
+     "texto": "Los padres de José María Trujillo eran Lorenzo Fernández Trujillo Bencomo del Castillo, capitán y alcalde mayor de la isla, y Cecilia Manrique de Lara. Se casaron el 4 de enero de 1752.\n\nLos padres de María de Mora eran Domingo de Mora Orejón, teniente coronel de milicias, y Josefa de Mora Salazar.\n\nEl libro empieza la familia en Simón Fernández Trujillo, de Icod de los Vinos. Pero no dice de quién era hijo Lorenzo, así que ahí paramos."
     }
    ]
   },
@@ -3209,6 +3473,35 @@ window.FAMILIA = {
    "paginas": [
     {
      "texto": "Resumen, con nuestras palabras:\n\nMateo Francisco nació el 17 de septiembre de 1819 y lo bautizaron el 21.\n\nPadres: Joaquín Velarde, de Los Cos, y María Gómez, de Piasca.\n\nAbuelos paternos: José Velarde y María Alonso.\n\nAbuelos maternos: Sebastián Gómez y Antonia de la Penilla, los dos de Piasca.\n\nEl cura escribe el apellido con B: Belarde."
+    }
+   ]
+  },
+  {
+   "ramas": [
+    "r1"
+   ],
+   "id": "viudedad-1880",
+   "anio": 1880,
+   "fecha": "De 1794 a 1880",
+   "titulo": "La pensión de una viuda de La Gomera",
+   "personas": [
+    "francisco-mora-peraza",
+    "maria-josefa-orejon",
+    "jose-mora-salazar",
+    "catalina-fernandez-salazar",
+    "domingo-mora-fernandez",
+    "domingo-mora-orejon",
+    "josefa-mora-salazar",
+    "maria-mora"
+   ],
+   "fuente": [
+    "viudedad1880"
+   ],
+   "que": "La viuda de {{domingo-mora-fernandez|Domingo Mora Fernández}} pidió una pensión. Entre los papeles está la partida de bautismo de él, que nombra a sus padres y a sus abuelos.",
+   "procede": "Expediente de pensión, Madrid, en FamilySearch",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nDomingo nació en Hermigua el 16 de abril de 1794 y lo bautizaron el día 24.\n\nSus padres eran Domingo de Mora y Peraza, alcalde mayor, y Josefa de Mora y Salazar.\nSus abuelos paternos, el teniente capitán Francisco de Mora y María Josefa.\nSus abuelos maternos, el capitán José de Mora y Catalina Fernández.\n\nEn 1873 vivía en Santa Cruz de Tenerife con su mujer, María Concepción Moriarty. Él tenía 79 años."
     }
    ]
   },
@@ -4425,6 +4718,17 @@ window.FAMILIA = {
     ]
    },
    {
+    "titulo": "Expediente de viudedad de los Mora de Hermigua, 1880",
+    "autor": "Registros de pensiones, FamilySearch",
+    "dio": "Los padres de {{domingo-mora-orejon|Domingo de Mora}} y de {{josefa-mora-salazar|Josefa de Mora}}.",
+    "claves": [
+     "viudedad1880"
+    ],
+    "doc": [
+     "viudedad-1880"
+    ]
+   },
+   {
     "titulo": "Una boda en Santiago el Real de Logroño, 1815",
     "autor": "Copia en un pleito de la Chancillería de Valladolid, FamilySearch",
     "dio": "{{valentin-ruiz|Valentín Ruiz de Cenzano y Jubera}} fue testigo. Es el primer papel de la época que lo nombra.",
@@ -4493,6 +4797,7 @@ window.FAMILIA = {
   "laprensa": "La Prensa, de Santa Cruz de Tenerife, 15 de agosto de 1913 y 14 y 19 de marzo de 1931",
   "maestros": "listas de maestros del Boletín Oficial de Santander, 9 de mayo de 1882 y 13 de junio de 1888, página 2",
   "logrono1815": "partida de boda de la parroquia de Santiago el Real de Logroño, 22 de julio de 1815, copiada en un pleito de hidalguía de la Chancillería de Valladolid",
+  "viudedad1880": "expediente de pensión de la viuda de Domingo Mora Fernández, 1880, con la partida de bautismo de él, de Hermigua",
   "nobiliario": "«Fernández-Trujillo», de Dacio V. Darias y Padrón, en Armería y nobiliario de los reinos españoles, 1956, páginas 520 a 525",
   "roldan": "texto del Heraldrys Institute sobre el apellido Roldán, sin partidas a la vista",
   "palentino": "El Diario Palentino, noticias de 1893, 1894, 1897, 1900 y 1934",
@@ -5190,6 +5495,50 @@ window.FAMILIA = {
   "maria-catalina-hernandez": {
    "donde": "Registro civil de Guía de Isora",
    "paso": "La partida de matrimonio de {{dalmacia-gonzalez|Dalmacia}}, de 1913, tiene que decir «María Hernández Jorge». Con eso queda confirmada."
+  },
+  "lorenzo-fernandez-trujillo": {
+   "donde": "Archivo diocesano de Tenerife",
+   "paso": "Pedir sus partidas de la parroquia de Hermigua."
+  },
+  "cecilia-manrique": {
+   "donde": "Archivo diocesano de Tenerife",
+   "paso": "Pedir sus partidas de la parroquia de Hermigua."
+  },
+  "jacinto-rodriguez-salazar": {
+   "donde": "Archivo diocesano de Tenerife",
+   "paso": "Pedir sus partidas de la parroquia de Hermigua."
+  },
+  "dionisia-manrique": {
+   "donde": "Archivo diocesano de Tenerife",
+   "paso": "Pedir sus partidas de la parroquia de Hermigua."
+  },
+  "domingo-mora-orejon": {
+   "donde": "Archivo diocesano de Tenerife",
+   "paso": "Pedir sus partidas de la parroquia de Hermigua."
+  },
+  "josefa-mora-salazar": {
+   "donde": "Archivo diocesano de Tenerife",
+   "paso": "Pedir sus partidas de la parroquia de Hermigua."
+  },
+  "francisco-mora-peraza": {
+   "donde": "Archivo diocesano de Tenerife",
+   "paso": "Pedir sus partidas de la parroquia de Hermigua."
+  },
+  "maria-josefa-orejon": {
+   "donde": "Archivo diocesano de Tenerife",
+   "paso": "Pedir sus partidas de la parroquia de Hermigua."
+  },
+  "jose-mora-salazar": {
+   "donde": "Archivo diocesano de Tenerife",
+   "paso": "Pedir sus partidas de la parroquia de Hermigua."
+  },
+  "catalina-fernandez-salazar": {
+   "donde": "Archivo diocesano de Tenerife",
+   "paso": "Pedir sus partidas de la parroquia de Hermigua."
+  },
+  "domingo-mora-fernandez": {
+   "donde": "Archivo diocesano de Tenerife",
+   "paso": "Pedir sus partidas de la parroquia de Hermigua."
   }
  },
  "titulos": {
