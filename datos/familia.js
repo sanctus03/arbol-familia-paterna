@@ -2714,6 +2714,8 @@ window.FAMILIA = {
     "estudio1928"
    ],
    "pareja": "sebastiana-fernandez-carrillo",
+   "padre": "hernan-diaz-aguiar",
+   "madre": "leonor-peraza-ayala",
    "nac": {
     "fecha": "1646",
     "aprox": true,
@@ -2730,6 +2732,10 @@ window.FAMILIA = {
    },
    "historia": "En el censo de 1680 tenía 34 años. Unas notas de familia dicen que nació en 1643. En su casa vivían también dos sobrinos, Gaspar y Fernando.",
    "estados": {
+    "padres": [
+     "probable",
+     "casanova"
+    ],
     "la casa de 1680": [
      "confirmado por documento",
      "padron1680"
@@ -2870,7 +2876,7 @@ window.FAMILIA = {
    "lugares": [
     "cantabria"
    ],
-   "historia": "Era de Los Cos. Hay dos bautismos que pueden ser el suyo. Se casó con Catalina de Rábago y tuvieron un hijo, Felipe, que vivía en Lerones.",
+   "historia": "Era de Los Cos. Hay dos bautismos que pueden ser el suyo. Se casó con Catalina de Rábago y tuvieron un hijo, {{felipe-velarde-rabago|Felipe}}, que vivía en Lerones.",
    "estados": {
     "su mujer y su hijo": [
      "confirmado por documento",
@@ -2902,7 +2908,7 @@ window.FAMILIA = {
    "def": {
     "fecha": "1813-08-06"
    },
-   "historia": "Se fue a Cuba y vivió primero en Camarones. Se casó con María de la Candelaria González de Arbelo, nacida en 1764. Hizo testamento en mayo de 1813 y murió en Santa Clara. Su hijo Joaquín nació en 1786.",
+   "historia": "Se fue a Cuba y vivió primero en Camarones. Se casó con María de la Candelaria González de Arbelo, nacida en 1764. Hizo testamento en mayo de 1813 y murió en Santa Clara. Tuvieron al menos cuatro hijos.",
    "estados": {
     "padres": [
      "probable",
@@ -3235,6 +3241,759 @@ window.FAMILIA = {
     "texto": "Doctor"
    },
    "historia": "Era hermano de {{maria-mora|María}}. Vivía en Santa Cruz de Tenerife. Se casó con María Concepción Moriarty y no tuvieron hijos. Ella pidió una pensión, y en esos papeles está su partida de bautismo."
+  },
+  {
+   "id": "hernan-diaz-aguiar",
+   "nombre": "Hernán",
+   "sexo": "h",
+   "ap1": "Díaz de Aguiar",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "casanova"
+   ],
+   "pareja": "leonor-peraza-ayala",
+   "padre": "luis-madrid",
+   "madre": "maria-aguiar",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "gomera"
+   ],
+   "oficio": {
+    "texto": "Capitán y regidor perpetuo de La Gomera"
+   },
+   "historia": "También usaba el apellido Madrid."
+  },
+  {
+   "id": "leonor-peraza-ayala",
+   "nombre": "Leonor",
+   "sexo": "m",
+   "ap1": "Peraza de Ayala",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "casanova"
+   ],
+   "pareja": "hernan-diaz-aguiar",
+   "padre": "hernan-peraza-ayala",
+   "madre": "magdalena-bohorques",
+   "enlace": "probable",
+   "lugares": [
+    "gomera"
+   ],
+   "nac": {
+    "fecha": "1604",
+    "lugar": "gomera"
+   }
+  },
+  {
+   "id": "luis-madrid",
+   "nombre": "Luis",
+   "sexo": "h",
+   "ap1": "de Madrid",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "casanova"
+   ],
+   "pareja": "maria-aguiar",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "gomera"
+   ],
+   "oficio": {
+    "texto": "Regidor de La Gomera y familiar de la Inquisición"
+   }
+  },
+  {
+   "id": "maria-aguiar",
+   "nombre": "María",
+   "sexo": "m",
+   "ap1": "de Aguiar",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "casanova"
+   ],
+   "pareja": "luis-madrid",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "gomera"
+   ]
+  },
+  {
+   "id": "hernan-peraza-ayala",
+   "nombre": "Hernán",
+   "sexo": "h",
+   "ap1": "Peraza de Ayala",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "casanova"
+   ],
+   "pareja": "magdalena-bohorques",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "gomera"
+   ],
+   "oficio": {
+    "texto": "Capitán y regidor de La Gomera"
+   },
+   "historia": "Las notas dicen que venía de los condes de La Gomera, pero no explican los pasos. No está probado."
+  },
+  {
+   "id": "magdalena-bohorques",
+   "nombre": "Magdalena",
+   "sexo": "m",
+   "ap1": "Bohorques",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "casanova"
+   ],
+   "pareja": "hernan-peraza-ayala",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "gomera"
+   ]
+  },
+  {
+   "id": "francisca-albelo",
+   "nombre": "Francisca",
+   "sexo": "m",
+   "ap1": "Albelo",
+   "vida": "fallecido",
+   "base": [
+    "probable",
+    "casanova"
+   ],
+   "ap2": "Peraza",
+   "apellidos": "Albelo y Peraza",
+   "padre": "juan-mora-melian",
+   "madre": "magdalena-peraza",
+   "enlace": "probable",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "hermigua"
+   ],
+   "boda": {
+    "fecha": "1739-02-22",
+    "lugar": "hermigua"
+   },
+   "historia": "Era hermana de {{leonor-peraza|Leonor}}. Se casó con José Rodríguez Casanova."
+  },
+  {
+   "id": "domingo-roldan-peraza",
+   "nombre": "Domingo",
+   "sexo": "h",
+   "ap1": "Roldán",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "estudio1928"
+   ],
+   "ap2": "Peraza",
+   "apellidos": "Roldán y Peraza",
+   "padre": "sebastian-roldan-manzano",
+   "madre": "francisca-peraza",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "gomera"
+   ],
+   "oficio": {
+    "texto": "Alcalde mayor de La Gomera, elegido en 1798"
+   },
+   "historia": "Era hermano de {{jose-maria-roldan|José María}}. Se casó con su sobrina {{maria-roldan-castilla|María}}. Administraba las rentas del conde de La Gomera. En 1808 lo arrestaron y le pusieron una multa por defender los derechos del conde. En 1827 lo saquearon y le robaron su dinero."
+  },
+  {
+   "id": "fernando-mora-peraza",
+   "nombre": "Fernando",
+   "sexo": "h",
+   "ap1": "Mora",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "estudio1928"
+   ],
+   "ap2": "Peraza de Ayala",
+   "apellidos": "de Mora y Peraza de Ayala",
+   "padre": "juan-mora-melian",
+   "madre": "magdalena-peraza",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "gomera"
+   ],
+   "historia": "Era hermano de {{leonor-peraza|Leonor}}. Se casó con Rita Francisca de Torres."
+  },
+  {
+   "id": "maria-roldan-castilla",
+   "nombre": "María",
+   "sexo": "m",
+   "ap1": "Roldán",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "estudio1928"
+   ],
+   "ap2": "Castilla",
+   "apellidos": "Roldán y Castilla",
+   "padre": "jose-maria-roldan",
+   "madre": "manuela-castilla",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "gomera"
+   ],
+   "historia": "Se casó con su tío {{domingo-roldan-peraza|Domingo}}, hermano de su padre."
+  },
+  {
+   "id": "francisco-roldan-castilla",
+   "nombre": "Francisco",
+   "sexo": "h",
+   "ap1": "Roldán",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "estudio1928"
+   ],
+   "ap2": "Castilla",
+   "apellidos": "Roldán y Castilla",
+   "padre": "jose-maria-roldan",
+   "madre": "manuela-castilla",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "gomera"
+   ],
+   "historia": "Se casó con María Peraza y Manrique."
+  },
+  {
+   "id": "maria-manuela-roldan",
+   "nombre": "María Manuela",
+   "sexo": "m",
+   "ap1": "Roldán",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "estudio1928"
+   ],
+   "ap2": "Castilla",
+   "apellidos": "Roldán y Castilla",
+   "padre": "jose-maria-roldan",
+   "madre": "manuela-castilla",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "gomera"
+   ],
+   "historia": "Se casó con Juan Cabrera y Rodríguez."
+  },
+  {
+   "id": "josefa-roldan-castilla",
+   "nombre": "Josefa",
+   "sexo": "m",
+   "ap1": "Roldán",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "estudio1928"
+   ],
+   "ap2": "Castilla",
+   "apellidos": "Roldán y Castilla",
+   "padre": "jose-maria-roldan",
+   "madre": "manuela-castilla",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "gomera"
+   ],
+   "historia": "Se casó con Domingo García de Castilla."
+  },
+  {
+   "id": "rafaela-roldan-castilla",
+   "nombre": "Rafaela",
+   "sexo": "m",
+   "ap1": "Roldán",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "estudio1928"
+   ],
+   "ap2": "Castilla",
+   "apellidos": "Roldán y Castilla",
+   "padre": "jose-maria-roldan",
+   "madre": "manuela-castilla",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "gomera"
+   ],
+   "historia": "Se casó con José Antonio de Cabrera."
+  },
+  {
+   "id": "ramon-roldan-castilla",
+   "nombre": "Ramón",
+   "sexo": "h",
+   "ap1": "Roldán",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "estudio1928"
+   ],
+   "ap2": "Castilla",
+   "apellidos": "Roldán y Castilla",
+   "padre": "jose-maria-roldan",
+   "madre": "manuela-castilla",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "gomera"
+   ],
+   "boda": {
+    "fecha": "1802",
+    "lugar": "vallehermoso"
+   },
+   "historia": "Se casó con Tomasa González Fernández."
+  },
+  {
+   "id": "juan-roldan-manuel",
+   "nombre": "Juan",
+   "sexo": "h",
+   "ap1": "Roldán",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "padron1680"
+   ],
+   "ap2": "Manuel",
+   "apellidos": "Roldán y Manuel",
+   "padre": "sebastian-roldan-arvelo",
+   "madre": "maria-manuel",
+   "lugares": [
+    "hermigua"
+   ],
+   "nac": {
+    "fecha": "1677",
+    "aprox": true,
+    "lugar": "hermigua"
+   },
+   "historia": "En el censo de 1680 tenía tres años."
+  },
+  {
+   "id": "francisco-roldan-manuel",
+   "nombre": "Francisco",
+   "sexo": "h",
+   "ap1": "Roldán",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "padron1680"
+   ],
+   "ap2": "Manuel",
+   "apellidos": "Roldán y Manuel",
+   "padre": "sebastian-roldan-arvelo",
+   "madre": "maria-manuel",
+   "lugares": [
+    "hermigua"
+   ],
+   "nac": {
+    "fecha": "1679",
+    "aprox": true,
+    "lugar": "hermigua"
+   },
+   "historia": "En el censo de 1680 tenía un año."
+  },
+  {
+   "id": "baltasar-roldan-manuel",
+   "nombre": "Baltasar",
+   "sexo": "h",
+   "ap1": "Roldán",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "padron1680"
+   ],
+   "ap2": "Manuel",
+   "apellidos": "Roldán y Manuel",
+   "padre": "sebastian-roldan-arvelo",
+   "madre": "maria-manuel",
+   "lugares": [
+    "hermigua"
+   ],
+   "nac": {
+    "fecha": "1680",
+    "aprox": true,
+    "lugar": "hermigua"
+   },
+   "historia": "En el censo de 1680 tenía tres meses."
+  },
+  {
+   "id": "maria-peraza-fernandez",
+   "nombre": "María",
+   "sexo": "m",
+   "ap1": "Peraza de Ayala",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "padron1680"
+   ],
+   "ap2": "Fernández",
+   "apellidos": "Peraza de Ayala y Fernández",
+   "padre": "melchor-peraza",
+   "madre": "sebastiana-fernandez-carrillo",
+   "lugares": [
+    "gomera"
+   ],
+   "nac": {
+    "fecha": "1668",
+    "aprox": true
+   },
+   "historia": "En el censo de 1680 tenía doce años."
+  },
+  {
+   "id": "andres-peraza-fernandez",
+   "nombre": "Andrés",
+   "sexo": "h",
+   "ap1": "Peraza de Ayala",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "padron1680"
+   ],
+   "ap2": "Fernández",
+   "apellidos": "Peraza de Ayala y Fernández",
+   "padre": "melchor-peraza",
+   "madre": "sebastiana-fernandez-carrillo",
+   "lugares": [
+    "gomera"
+   ],
+   "nac": {
+    "fecha": "1674",
+    "aprox": true
+   },
+   "historia": "En el censo de 1680 tenía seis años."
+  },
+  {
+   "id": "francisco-trujillo-grasso",
+   "nombre": "Francisco",
+   "sexo": "h",
+   "ap1": "Trujillo",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "nobiliario"
+   ],
+   "ap2": "Grasso",
+   "apellidos": "Trujillo y Grasso",
+   "padre": "miguel-trujillo",
+   "madre": "emilia-grasso",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "hermigua"
+   ],
+   "historia": "Sale en la genealogía de 1956 como hijo de {{miguel-trujillo|Miguel}} y {{emilia-grasso|Emilia}}."
+  },
+  {
+   "id": "isabel-trujillo-grasso",
+   "nombre": "Isabel",
+   "sexo": "m",
+   "ap1": "Trujillo",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "nobiliario"
+   ],
+   "ap2": "Grasso",
+   "apellidos": "Trujillo y Grasso",
+   "padre": "miguel-trujillo",
+   "madre": "emilia-grasso",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "hermigua"
+   ],
+   "historia": "Sale en la genealogía de 1956 como hija de {{miguel-trujillo|Miguel}} y {{emilia-grasso|Emilia}}."
+  },
+  {
+   "id": "margarita-trujillo-grasso",
+   "nombre": "Margarita",
+   "sexo": "m",
+   "ap1": "Trujillo",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "nobiliario"
+   ],
+   "ap2": "Grasso",
+   "apellidos": "Trujillo y Grasso",
+   "padre": "miguel-trujillo",
+   "madre": "emilia-grasso",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "hermigua"
+   ],
+   "historia": "Sale en la genealogía de 1956 como hija de {{miguel-trujillo|Miguel}} y {{emilia-grasso|Emilia}}."
+  },
+  {
+   "id": "carlota-trujillo-grasso",
+   "nombre": "Carlota",
+   "sexo": "m",
+   "ap1": "Trujillo",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "nobiliario"
+   ],
+   "ap2": "Grasso",
+   "apellidos": "Trujillo y Grasso",
+   "padre": "miguel-trujillo",
+   "madre": "emilia-grasso",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "hermigua"
+   ],
+   "historia": "Sale en la genealogía de 1956 como hija de {{miguel-trujillo|Miguel}} y {{emilia-grasso|Emilia}}."
+  },
+  {
+   "id": "lorenzo-trujillo-grasso",
+   "nombre": "Lorenzo",
+   "sexo": "h",
+   "ap1": "Trujillo",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "nobiliario"
+   ],
+   "ap2": "Grasso",
+   "apellidos": "Trujillo y Grasso",
+   "padre": "miguel-trujillo",
+   "madre": "emilia-grasso",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "hermigua"
+   ],
+   "historia": "Sale en la genealogía de 1956 como hijo de {{miguel-trujillo|Miguel}} y {{emilia-grasso|Emilia}}."
+  },
+  {
+   "id": "joaquin-mora-gonzalez",
+   "nombre": "Joaquín",
+   "sexo": "h",
+   "ap1": "Mora",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "moracuba"
+   ],
+   "ap2": "González de Arbelo",
+   "apellidos": "Mora y González de Arbelo",
+   "padre": "jose-mora-fernandez",
+   "nac": {
+    "fecha": "1786"
+   },
+   "def": {
+    "fecha": "1852"
+   },
+   "historia": "Nació en Camarones, en Cuba. Se casó con Bárbara González de Ávila y Meza."
+  },
+  {
+   "id": "jose-maria-mora-gonzalez",
+   "nombre": "José María",
+   "sexo": "h",
+   "ap1": "Mora",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "moracuba"
+   ],
+   "ap2": "González de Arbelo",
+   "apellidos": "Mora y González de Arbelo",
+   "padre": "jose-mora-fernandez",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Vivió en Cuba."
+  },
+  {
+   "id": "maria-manuela-mora-gonzalez",
+   "nombre": "María Manuela",
+   "sexo": "m",
+   "ap1": "Mora",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "moracuba"
+   ],
+   "ap2": "González de Arbelo",
+   "apellidos": "Mora y González de Arbelo",
+   "padre": "jose-mora-fernandez",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Vivió en Cuba."
+  },
+  {
+   "id": "nieves-mora-gonzalez",
+   "nombre": "María de las Nieves",
+   "sexo": "m",
+   "ap1": "Mora",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "moracuba"
+   ],
+   "ap2": "González de Arbelo",
+   "apellidos": "Mora y González de Arbelo",
+   "padre": "jose-mora-fernandez",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Nació en Camarones, en Cuba."
+  },
+  {
+   "id": "manuela-velarde-diez",
+   "nombre": "Manuela",
+   "sexo": "m",
+   "ap1": "Velarde",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "loscos"
+   ],
+   "ap2": "Díez",
+   "apellidos": "Velarde y Díez",
+   "padre": "antonio-velarde-lomena",
+   "madre": "manuela-diez",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "cantabria"
+   ],
+   "historia": "Era hermana de {{jose-velarde-diez|José}}. Se casó en Los Cos con Marcos de Mediavilla."
+  },
+  {
+   "id": "vicenta-velarde-alonso",
+   "nombre": "Vicenta",
+   "sexo": "m",
+   "ap1": "Velarde",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "loscos"
+   ],
+   "ap2": "Alonso",
+   "apellidos": "Velarde y Alonso",
+   "padre": "jose-velarde-diez",
+   "madre": "maria-alonso-madrid",
+   "lugares": [
+    "cantabria"
+   ],
+   "nac": {
+    "fecha": "1789",
+    "lugar": "cantabria"
+   },
+   "historia": "La bautizaron en Los Cos."
+  },
+  {
+   "id": "rosa-velarde-alonso",
+   "nombre": "Rosa Mónica",
+   "sexo": "m",
+   "ap1": "Velarde",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "loscos"
+   ],
+   "ap2": "Alonso",
+   "apellidos": "Velarde y Alonso",
+   "padre": "jose-velarde-diez",
+   "madre": "maria-alonso-madrid",
+   "lugares": [
+    "cantabria"
+   ],
+   "nac": {
+    "fecha": "1792",
+    "lugar": "cantabria"
+   },
+   "historia": "La bautizaron en Los Cos."
+  },
+  {
+   "id": "francisco-geronimo-velarde-alonso",
+   "nombre": "Francisco Gerónimo",
+   "sexo": "h",
+   "ap1": "Velarde",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "loscos"
+   ],
+   "ap2": "Alonso",
+   "apellidos": "Velarde y Alonso",
+   "padre": "jose-velarde-diez",
+   "madre": "maria-alonso-madrid",
+   "lugares": [
+    "cantabria"
+   ],
+   "nac": {
+    "fecha": "1799",
+    "lugar": "cantabria"
+   },
+   "historia": "Lo bautizaron en Los Cos."
+  },
+  {
+   "id": "manuel-jose-velarde-alonso",
+   "nombre": "Manuel José",
+   "sexo": "h",
+   "ap1": "Velarde",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "loscos"
+   ],
+   "ap2": "Alonso",
+   "apellidos": "Velarde y Alonso",
+   "padre": "jose-velarde-diez",
+   "madre": "maria-alonso-madrid",
+   "lugares": [
+    "cantabria"
+   ],
+   "nac": {
+    "fecha": "1801",
+    "lugar": "cantabria"
+   },
+   "historia": "Lo bautizaron en Los Cos."
+  },
+  {
+   "id": "maria-manuela-velarde-alonso",
+   "nombre": "María Manuela",
+   "sexo": "m",
+   "ap1": "Velarde",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "loscos"
+   ],
+   "ap2": "Alonso",
+   "apellidos": "Velarde y Alonso",
+   "padre": "jose-velarde-diez",
+   "madre": "maria-alonso-madrid",
+   "lugares": [
+    "cantabria"
+   ],
+   "nac": {
+    "fecha": "1803",
+    "lugar": "cantabria"
+   },
+   "historia": "La bautizaron en Los Cos."
+  },
+  {
+   "id": "felipe-velarde-rabago",
+   "nombre": "Felipe",
+   "sexo": "h",
+   "ap1": "Velarde",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "lerones1861"
+   ],
+   "ap2": "Rábago",
+   "apellidos": "Velarde y Rábago",
+   "padre": "mariano-velarde-alonso",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "cantabria"
+   ],
+   "historia": "Su madre era Catalina de Rábago. Vivía en Lerones. Se casó con Lorenza Herrero y luego con Gregoria Gómez."
   }
  ],
  "documentos": [
@@ -3826,6 +4585,14 @@ window.FAMILIA = {
     "r1"
    ],
    "personas": [
+    "domingo-roldan-peraza",
+    "fernando-mora-peraza",
+    "maria-roldan-castilla",
+    "francisco-roldan-castilla",
+    "maria-manuela-roldan",
+    "josefa-roldan-castilla",
+    "rafaela-roldan-castilla",
+    "ramon-roldan-castilla",
     "jose-maria-roldan",
     "manuela-castilla",
     "sebastian-roldan",
@@ -3864,6 +4631,9 @@ window.FAMILIA = {
     },
     {
      "texto": "Los padres que nombra:\n\nSebastián Roldán de Arvelo y Juan de Mora Melián eran hermanos, hijos de Salvador de Arvelo, alcalde de Hermigua hacia 1664, y de María de la Concepción.\n\nJuan se casó en 1694 con Magdalena Peraza, hija de Melchor Peraza de Ayala y de Sebastiana Fernández Carrillo. Leonor Peraza era hija de ellos.\n\nJuan de Febles era hijo de Domingo Febles y de Francisca de Espinosa, de El Hierro.\n\nMaría Manuela de Castilla era hija del capitán Sebastián de Castilla y de Clara de Armas."
+    },
+    {
+     "texto": "Lo que cuenta de Domingo Roldán:\n\nEra hermano de José María. Fue alcalde mayor en 1798 y administrador del conde de La Gomera. En 1808 la junta de la isla lo arrestó y le puso una multa.\n\nEn 1827 mandaba el destacamento de la villa un teniente del regimiento de Albuera, apellidado Guerra. Domingo lo había tratado muy bien. El teniente se puso de acuerdo con un barco de contrabandistas, le saqueó de noche la casa y los almacenes, y embarcó hacia Portugal con casi todos sus soldados."
     }
    ]
   },
@@ -3876,6 +4646,11 @@ window.FAMILIA = {
     "r1"
    ],
    "personas": [
+    "juan-roldan-manuel",
+    "francisco-roldan-manuel",
+    "baltasar-roldan-manuel",
+    "maria-peraza-fernandez",
+    "andres-peraza-fernandez",
     "sebastian-roldan-arvelo",
     "maria-manuel",
     "francisca-manuel",
@@ -3903,6 +4678,10 @@ window.FAMILIA = {
     "r1"
    ],
    "personas": [
+    "joaquin-mora-gonzalez",
+    "jose-maria-mora-gonzalez",
+    "maria-manuela-mora-gonzalez",
+    "nieves-mora-gonzalez",
     "jose-mora-fernandez",
     "gaspar-mora-fernandez",
     "francisca-mora-fernandez",
@@ -3916,7 +4695,7 @@ window.FAMILIA = {
    "procede": "Documentos de Francisco Xavier de Santa Cruz y Mallén, conde de Jaruco. Microfilme 008204996 de FamilySearch",
    "paginas": [
     {
-     "texto": "Resumen, con nuestras palabras:\n\nLa familia se fue a Cuba en la segunda mitad del siglo XVIII. Vivieron en Camarones, en Santa Clara y en Santa Isabel de las Lajas.\n\nEl capitán José de Mora y Catalina Fernández, de Vallehermoso, tuvieron a José, a Gaspar y a Francisca.\n\nJosé hizo testamento en mayo de 1813 y murió en Santa Clara el 6 de agosto. Su mujer, María de la Candelaria González de Arbelo, vivió de 1764 a 1854. Su hijo Joaquín, de 1786 a 1852.\n\nCreemos que los padres son los del árbol: coinciden los nombres, los apellidos, el cargo, la isla y la época."
+     "texto": "Resumen, con nuestras palabras:\n\nLa familia se fue a Cuba en la segunda mitad del siglo XVIII. Vivieron en Camarones, en Santa Clara y en Santa Isabel de las Lajas.\n\nEl capitán José de Mora y Catalina Fernández, de Vallehermoso, tuvieron a José, a Gaspar y a Francisca.\n\nJosé hizo testamento en mayo de 1813 y murió en Santa Clara el 6 de agosto. Su mujer, María de la Candelaria González de Arbelo, vivió de 1764 a 1854. Sus hijos fueron María Manuela, María de las Nieves, José María y Joaquín. Joaquín vivió de 1786 a 1852.\n\nCreemos que los padres son los del árbol: coinciden los nombres, los apellidos, el cargo, la isla y la época."
     }
    ]
   },
@@ -3929,6 +4708,7 @@ window.FAMILIA = {
     "r3"
    ],
    "personas": [
+    "felipe-velarde-rabago",
     "mariano-velarde-alonso"
    ],
    "fuente": [
@@ -3943,6 +4723,37 @@ window.FAMILIA = {
    ]
   },
   {
+   "id": "notas-casanova",
+   "anio": 2001,
+   "fecha": "Sin fecha",
+   "titulo": "Los Peraza de Ayala, según unas notas de familia",
+   "ramas": [
+    "r1"
+   ],
+   "personas": [
+    "melchor-peraza",
+    "magdalena-peraza",
+    "juan-mora-melian",
+    "francisca-albelo",
+    "hernan-diaz-aguiar",
+    "leonor-peraza-ayala",
+    "luis-madrid",
+    "maria-aguiar",
+    "hernan-peraza-ayala",
+    "magdalena-bohorques"
+   ],
+   "fuente": [
+    "casanova"
+   ],
+   "que": "Unas notas a máquina sobre los Casanova de La Gomera. Dan los padres y los abuelos de {{melchor-peraza|Melchor Peraza de Ayala}}.",
+   "procede": "«Noticias sobre la familia Casanova en la isla de La Gomera», en FamilySearch",
+   "paginas": [
+    {
+     "texto": "Resumen, con nuestras palabras:\n\nMelchor Peraza de Ayala era hijo de Hernán Díaz de Aguiar, regidor de La Gomera, y de Leonor Peraza de Ayala, nacida en 1604.\n\nHernán era hijo de Luis de Madrid, regidor, y de María de Aguiar.\n\nLeonor era hija de Hernán Peraza de Ayala, también regidor, y de Magdalena Bohorques.\n\nUna hija de Juan de Mora y de Magdalena Peraza, Francisca, se casó con José Rodríguez Casanova en Hermigua el 22 de febrero de 1739.\n\nLas notas no citan papeles, y por eso van todos como probables."
+    }
+   ]
+  },
+  {
    "id": "trujillo-1956",
    "anio": 1956,
    "fecha": "1956",
@@ -3951,6 +4762,11 @@ window.FAMILIA = {
     "r1"
    ],
    "personas": [
+    "francisco-trujillo-grasso",
+    "isabel-trujillo-grasso",
+    "margarita-trujillo-grasso",
+    "carlota-trujillo-grasso",
+    "lorenzo-trujillo-grasso",
     "miguel-trujillo",
     "emilia-grasso",
     "lorenzo-trujillo",
@@ -4033,6 +4849,12 @@ window.FAMILIA = {
     "r3"
    ],
    "personas": [
+    "manuela-velarde-diez",
+    "vicenta-velarde-alonso",
+    "rosa-velarde-alonso",
+    "francisco-geronimo-velarde-alonso",
+    "manuel-jose-velarde-alonso",
+    "maria-manuela-velarde-alonso",
     "jose-velarde-diez",
     "mariano-velarde-alonso",
     "maria-alonso-madrid",
@@ -4044,11 +4866,11 @@ window.FAMILIA = {
    "fuente": [
     "loscos"
    ],
-   "que": "Seis bautismos que nombran a los padres de {{jose-velarde-diez|José}}, de Lomeña, y a los de {{maria-alonso-madrid|María Alonso}}, de Los Cos.",
+   "que": "Siete bautismos que nombran a los padres de {{jose-velarde-diez|José}}, de Lomeña, y a los de {{maria-alonso-madrid|María Alonso}}, de Los Cos.",
    "procede": "Libro de bautismos de San Julián de Los Cos, 1777-1816. Diócesis de Santander, visto en FamilySearch",
    "paginas": [
     {
-     "texto": "Resumen, con nuestras palabras:\n\nHijos de José Velarde y de María Alonso: Vicenta, 1789. Rosa Mónica, 1792. Mariano Francisco, 1795. Mariano, 1797. Manuel José, 1801. María Manuela, 1803.\n\nAbuelos paternos: Antonio Velarde y Manuela Díez. Varias partidas dicen que eran vecinos de Lomeña. La del 2 de abril de 1797 dice que ya habían muerto los cuatro abuelos.\n\nEn esa partida el cura llama Manuela a la madre. Creemos que es un error: los abuelos son los mismos.\n\nAbuelos maternos: Antonio Alonso y María de la Madrid, vecinos de Los Cos.\n\nNo ha salido el bautismo de Joaquín, que también era hijo de José y de María. Eso lo dicen los bautismos de los hijos de Joaquín."
+     "texto": "Resumen, con nuestras palabras:\n\nHijos de José Velarde y de María Alonso: Vicenta, 1789. Rosa Mónica, 1792. Mariano Francisco, 1795. Mariano, 1797. Francisco Gerónimo, 1799. Manuel José, 1801. María Manuela, 1803.\n\nAbuelos paternos: Antonio Velarde y Manuela Díez. Varias partidas dicen que eran vecinos de Lomeña. La del 2 de abril de 1797 dice que ya habían muerto los cuatro abuelos.\n\nEn esa partida el cura llama Manuela a la madre. Creemos que es un error: los abuelos son los mismos.\n\nAbuelos maternos: Antonio Alonso y María de la Madrid, vecinos de Los Cos.\n\nNo ha salido el bautismo de Joaquín, que también era hijo de José y de María. Eso lo dicen los bautismos de los hijos de Joaquín."
     }
    ]
   },
@@ -5355,6 +6177,17 @@ window.FAMILIA = {
     ]
    },
    {
+    "titulo": "Noticias sobre la familia Casanova en la isla de La Gomera",
+    "autor": "FamilySearch",
+    "dio": "Los padres y los abuelos de {{melchor-peraza|Melchor Peraza}}. No cita papeles, así que van como probables.",
+    "claves": [
+     "casanova"
+    ],
+    "doc": [
+     "notas-casanova"
+    ]
+   },
+   {
     "titulo": "Padrones de La Gomera de 1680",
     "autor": "Copia de José Antonio Cebrián Latasa",
     "dio": "La casa de {{sebastian-roldan-arvelo|Sebastián Roldán}} y {{maria-manuel|María Manuel}} en Hermigua, y la de {{melchor-peraza|Melchor Peraza}} en San Sebastián, con las edades de todos.",
@@ -5492,6 +6325,7 @@ window.FAMILIA = {
   "manila": "solicitud de Quirino al Ministerio de Ultramar, 1889, Archivo Histórico Nacional",
   "atlante": "El Atlante, de Santa Cruz de Tenerife, 6 de mayo de 1837",
   "estudio1928": "«Antecedentes sobre las familias gomeras», de Luis Fernández Pérez, cronista de La Gomera, Revista de Historia, octubre de 1928",
+  "casanova": "«Noticias sobre la familia Casanova en la isla de La Gomera», notas a máquina en FamilySearch, sin papeles a la vista",
   "padron1680": "padrones de La Gomera de 1680, copiados por José Antonio Cebrián Latasa, Archivo Diocesano de La Laguna",
   "moracuba": "papeles sobre los Mora de Francisco Xavier de Santa Cruz y Mallén, hacia 1946",
   "lerones1861": "libro de bautismos de Lerones, 1858 y 1861, Diócesis de Santander",
@@ -5529,6 +6363,22 @@ window.FAMILIA = {
     ],
     "rama": "r3",
     "texto": "{{angel-velarde|Ángel}} cruzó los Pirineos y la nieve lo dejó ciego. Tuvo que bajar esquiando sin ver, y así llegó a Francia."
+   },
+   {
+    "titulo": "El teniente ladrón",
+    "rama": "r1",
+    "doc": [
+     "estudio-1928"
+    ],
+    "texto": "En 1827, un teniente llamado Guerra mandaba a los soldados de San Sebastián de La Gomera. {{domingo-roldan-peraza|Domingo Roldán}}, hermano de nuestro antepasado {{jose-maria-roldan|José María}}, lo había tratado muy bien. El teniente se puso de acuerdo con un barco de contrabandistas. Una noche le saqueó la casa y los almacenes, y huyó hacia Portugal con casi todos sus soldados."
+   },
+   {
+    "titulo": "El alcalde y la Inquisición",
+    "rama": "r1",
+    "doc": [
+     "inquisicion-1773"
+    ],
+    "texto": "En 1773, {{lorenzo-fernandez-trujillo|Lorenzo Fernández Trujillo}} era alcalde de La Gomera. La Inquisición de Canarias le abrió un proceso por herejía, por haber dicho que Dios no tenía que ver con él. Lo guardan en El Museo Canario. No sabemos cómo acabó."
    }
   ],
   "Suerte, negocios y oficios": [
@@ -5593,6 +6443,21 @@ window.FAMILIA = {
      "boda-1913"
     ],
     "texto": "En agosto de 1913, La Prensa de Tenerife contó la boda de {{miguel-mora|Miguel Mora}} y {{dalmacia-gonzalez|Dalmacia González}} en Guía de Isora. A ella la llamó «bella y simpática señorita». En septiembre volvió a hablar de ellos: estaban de visita en Vallehermoso, en La Gomera, con tres hermanos de él y uno de ella."
+   },
+   {
+    "titulo": "Una niña en el censo de 1680",
+    "rama": "r1",
+    "doc": [
+     "padron-1680"
+    ],
+    "texto": "En 1680, los curas de La Gomera apuntaron a todos los vecinos, casa por casa. {{magdalena-peraza|Magdalena Peraza}} tenía cuatro años y era hija del corregidor. En Hermigua vivían {{sebastian-roldan-arvelo|Sebastián Roldán}} y {{maria-manuel|María Manuel}}, con tres niños pequeños. Años después, Magdalena se casó con un hermano de Sebastián, {{juan-mora-melian|Juan de Mora}}. Los hermanos no compartían apellido, y era normal en la isla."
+   }
+  ],
+  "Palacios y leyendas": [
+   {
+    "titulo": "La serpiente y la infanta",
+    "rama": "r3",
+    "texto": "En la familia se cuenta que venimos de los Velarde de Pedro Velarde, el héroe del Dos de Mayo. Su lema es «Velarde, el que la sierpe mató y con la infanta casó». Dice la leyenda que un caballero Velarde salvó a una infanta de Castilla de una enorme serpiente. El héroe murió soltero, así que no puede ser antepasado directo. El parentesco con nuestros Velarde, los de {{mateo-velarde|Mateo}}, está sin confirmar."
    }
   ]
  },
