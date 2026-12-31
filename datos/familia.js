@@ -1303,6 +1303,8 @@ window.FAMILIA = {
    "ap2": "Espinosa",
    "apellidos": "Febles y Espinosa",
    "pareja": "leonor-peraza",
+   "padre": "domingo-febles",
+   "madre": "francisca-espinosa-martel",
    "notaVida": "No tenemos sus fechas.",
    "boda": {
     "fecha": "1723"
@@ -1320,6 +1322,8 @@ window.FAMILIA = {
     "estudio1928"
    ],
    "pareja": "juan-febles",
+   "padre": "juan-mora-melian",
+   "madre": "magdalena-peraza",
    "notaVida": "No tenemos sus fechas.",
    "boda": {
     "fecha": "1723"
@@ -1342,6 +1346,8 @@ window.FAMILIA = {
    "ap2": "Arvelo",
    "apellidos": "Roldán de Arvelo",
    "pareja": "maria-manuel",
+   "padre": "salvador-arvelo",
+   "madre": "maria-concepcion-arvelo",
    "nac": {
     "fecha": "1648",
     "aprox": true,
@@ -1637,9 +1643,10 @@ window.FAMILIA = {
    "ap2": "Armas",
    "apellidos": "Castilla y Armas",
    "pareja": "jose-maria-roldan",
+   "padre": "sebastian-castilla",
+   "madre": "clara-armas",
    "notaVida": "No tenemos sus fechas.",
-   "firme": "estudio1928",
-   "historia": "Era hija de un capitán."
+   "firme": "estudio1928"
   },
   {
    "id": "miguel-trujillo",
@@ -2595,6 +2602,231 @@ window.FAMILIA = {
    "pareja": "antonio-alonso-cos",
    "notaVida": "No tenemos sus fechas.",
    "historia": "Era vecina de Los Cos. Alguna vez la escriben de la Madriz."
+  },
+  {
+   "id": "salvador-arvelo",
+   "nombre": "Salvador",
+   "sexo": "h",
+   "ap1": "Arvelo",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "estudio1928"
+   ],
+   "ap2": "Brito",
+   "apellidos": "de Arvelo y Brito",
+   "pareja": "maria-concepcion-arvelo",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "hermigua"
+   ],
+   "oficio": {
+    "texto": "Alcalde de Hermigua hacia 1664"
+   },
+   "historia": "Sus hijos usaron apellidos distintos, como era costumbre en la isla: {{sebastian-roldan-arvelo|Sebastián}} fue Roldán, y {{juan-mora-melian|Juan}}, Mora."
+  },
+  {
+   "id": "maria-concepcion-arvelo",
+   "nombre": "María",
+   "sexo": "m",
+   "ap1": "de la Concepción",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "estudio1928"
+   ],
+   "pareja": "salvador-arvelo",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "hermigua"
+   ],
+   "historia": "Fue la madre de {{sebastian-roldan-arvelo|Sebastián Roldán}} y de {{juan-mora-melian|Juan de Mora}}."
+  },
+  {
+   "id": "juan-mora-melian",
+   "nombre": "Juan",
+   "sexo": "h",
+   "ap1": "Mora",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "estudio1928"
+   ],
+   "ap2": "Melián",
+   "apellidos": "de Mora Melián",
+   "pareja": "magdalena-peraza",
+   "padre": "salvador-arvelo",
+   "madre": "maria-concepcion-arvelo",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "hermigua"
+   ],
+   "boda": {
+    "fecha": "1694",
+    "lugar": "hermigua"
+   },
+   "historia": "Era hermano de {{sebastian-roldan-arvelo|Sebastián Roldán}}. Unas notas de familia lo llaman Juan de Mora Albelo."
+  },
+  {
+   "id": "magdalena-peraza",
+   "nombre": "Magdalena",
+   "sexo": "m",
+   "ap1": "Peraza de Ayala",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "estudio1928"
+   ],
+   "ap2": "Fernández",
+   "apellidos": "Peraza de Ayala y Fernández",
+   "pareja": "juan-mora-melian",
+   "padre": "melchor-peraza",
+   "madre": "sebastiana-fernandez-carrillo",
+   "nac": {
+    "fecha": "1676",
+    "aprox": true,
+    "estado": "confirmado por documento",
+    "fuente": "padron1680"
+   },
+   "boda": {
+    "fecha": "1694",
+    "lugar": "hermigua"
+   },
+   "lugares": [
+    "gomera"
+   ],
+   "historia": "En 1680 tenía cuatro años y vivía en San Sebastián de La Gomera con sus padres y dos hermanos, María y Andrés.",
+   "estados": {
+    "la casa de 1680": [
+     "confirmado por documento",
+     "padron1680"
+    ]
+   }
+  },
+  {
+   "id": "melchor-peraza",
+   "nombre": "Melchor",
+   "sexo": "h",
+   "ap1": "Peraza de Ayala",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "estudio1928"
+   ],
+   "pareja": "sebastiana-fernandez-carrillo",
+   "nac": {
+    "fecha": "1646",
+    "aprox": true,
+    "estado": "confirmado por documento",
+    "fuente": "padron1680"
+   },
+   "lugares": [
+    "gomera"
+   ],
+   "oficio": {
+    "texto": "Capitán. Corregidor de La Gomera en 1680",
+    "estado": "confirmado por documento",
+    "fuente": "padron1680"
+   },
+   "historia": "En el censo de 1680 tenía 34 años. Unas notas de familia dicen que nació en 1643. En su casa vivían también dos sobrinos, Gaspar y Fernando.",
+   "estados": {
+    "la casa de 1680": [
+     "confirmado por documento",
+     "padron1680"
+    ]
+   }
+  },
+  {
+   "id": "sebastiana-fernandez-carrillo",
+   "nombre": "Sebastiana",
+   "sexo": "m",
+   "ap1": "Fernández",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "estudio1928"
+   ],
+   "ap2": "Carrillo",
+   "apellidos": "Fernández y Carrillo",
+   "pareja": "melchor-peraza",
+   "nac": {
+    "fecha": "1648",
+    "aprox": true,
+    "estado": "confirmado por documento",
+    "fuente": "padron1680"
+   },
+   "lugares": [
+    "gomera"
+   ],
+   "historia": "En 1680 tenía 32 años. Unas notas de familia la llaman Fernández Méndez."
+  },
+  {
+   "id": "domingo-febles",
+   "nombre": "Domingo",
+   "sexo": "h",
+   "ap1": "Febles",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "estudio1928"
+   ],
+   "ap2": "Arteaga",
+   "apellidos": "Febles y Arteaga",
+   "pareja": "francisca-espinosa-martel",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Era de la isla de El Hierro y vivía allí. También escriben su apellido Febres."
+  },
+  {
+   "id": "francisca-espinosa-martel",
+   "nombre": "Francisca",
+   "sexo": "m",
+   "ap1": "Espinosa",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "estudio1928"
+   ],
+   "ap2": "Martel",
+   "apellidos": "Espinosa y Martel",
+   "pareja": "domingo-febles",
+   "notaVida": "No tenemos sus fechas.",
+   "historia": "Era de la isla de El Hierro y vivía allí."
+  },
+  {
+   "id": "sebastian-castilla",
+   "nombre": "Sebastián",
+   "sexo": "h",
+   "ap1": "Castilla",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "estudio1928"
+   ],
+   "pareja": "clara-armas",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "gomera"
+   ],
+   "oficio": {
+    "texto": "Capitán"
+   },
+   "historia": "El estudio dice que los Castilla de La Gomera descendían del rey Pedro I, pero no explica los pasos. No está probado."
+  },
+  {
+   "id": "clara-armas",
+   "nombre": "Clara",
+   "sexo": "m",
+   "ap1": "Armas",
+   "vida": "fallecido",
+   "base": [
+    "confirmado por documento",
+    "estudio1928"
+   ],
+   "pareja": "sebastian-castilla",
+   "notaVida": "No tenemos sus fechas.",
+   "lugares": [
+    "gomera"
+   ]
   },
   {
    "id": "juan-velarde-diez",
@@ -3609,16 +3841,29 @@ window.FAMILIA = {
     "lorenzo-manzano",
     "catalina-rios",
     "antonio-fernandez-mendez",
-    "francisca-manuel"
+    "francisca-manuel",
+    "salvador-arvelo",
+    "maria-concepcion-arvelo",
+    "juan-mora-melian",
+    "magdalena-peraza",
+    "melchor-peraza",
+    "sebastiana-fernandez-carrillo",
+    "domingo-febles",
+    "francisca-espinosa-martel",
+    "sebastian-castilla",
+    "clara-armas"
    ],
    "fuente": [
     "estudio1928"
    ],
-   "que": "Un estudio impreso que sigue a los Roldán desde una boda de 1674 hasta {{sebastian-roldan|Sebastián Roldán de Castilla}}. Confirma a dieciséis personas del árbol.",
+   "que": "Un estudio impreso que sigue a los Roldán desde una boda de 1674 hasta {{sebastian-roldan|Sebastián Roldán de Castilla}}. Da también a los padres de varios de ellos.",
    "procede": "«Antecedentes sobre las familias gomeras», de Luis Fernández Pérez, Revista de Historia, páginas 113 a 116. Biblioteca digital de la Universidad de Las Palmas",
    "paginas": [
     {
      "texto": "Resumen, con nuestras palabras:\n\nSebastián Roldán de Arvelo se casó en Hermigua el 2 de diciembre de 1674 con María Manuel, hija del capitán Antonio Fernández Méndez y de Francisca Manuel.\n\nSu hijo, también Sebastián, se casó en 1719 con Josefa Manzano. Cuando enviudó se hizo fraile dominico.\n\nEl hijo de estos, otro Sebastián, fue escribano mayor del Cabildo. Se casó con Francisca Teresa Peraza, hija de Juan de Febles y de Leonor Peraza.\n\nDe ellos nació José María Roldán, alcalde mayor, elegido en 1803. Se casó con María Manuela de Castilla y Armas.\n\nUno de sus hijos fue Sebastián, que se casó primero con Catalina González Fernández y luego con Francisca Mora y Mora."
+    },
+    {
+     "texto": "Los padres que nombra:\n\nSebastián Roldán de Arvelo y Juan de Mora Melián eran hermanos, hijos de Salvador de Arvelo, alcalde de Hermigua hacia 1664, y de María de la Concepción.\n\nJuan se casó en 1694 con Magdalena Peraza, hija de Melchor Peraza de Ayala y de Sebastiana Fernández Carrillo. Leonor Peraza era hija de ellos.\n\nJuan de Febles era hijo de Domingo Febles y de Francisca de Espinosa, de El Hierro.\n\nMaría Manuela de Castilla era hija del capitán Sebastián de Castilla y de Clara de Armas."
     }
    ]
   },
@@ -3626,23 +3871,26 @@ window.FAMILIA = {
    "id": "padron-1680",
    "anio": 1680,
    "fecha": "1680",
-   "titulo": "Los Roldán en el censo de La Gomera",
+   "titulo": "Los Roldán y los Peraza en el censo de La Gomera",
    "ramas": [
     "r1"
    ],
    "personas": [
     "sebastian-roldan-arvelo",
     "maria-manuel",
-    "francisca-manuel"
+    "francisca-manuel",
+    "melchor-peraza",
+    "sebastiana-fernandez-carrillo",
+    "magdalena-peraza"
    ],
    "fuente": [
     "padron1680"
    ],
-   "que": "La lista de vecinos de Hermigua, casa por casa, con la edad de cada uno. Ahí están {{sebastian-roldan-arvelo|Sebastián Roldán}} y {{maria-manuel|María Manuel}}.",
+   "que": "La lista de vecinos de la isla, casa por casa, con la edad de cada uno. Ahí están {{sebastian-roldan-arvelo|Sebastián Roldán}} y {{maria-manuel|María Manuel}}.",
    "procede": "Padrones de La Gomera de 1680, copiados por José Antonio Cebrián Latasa. Archivo Histórico Diocesano de San Cristóbal de La Laguna",
    "paginas": [
     {
-     "texto": "Resumen, con nuestras palabras:\n\nEn casa de los Roldán vivían Sebastián, de 32 años, y su mujer María Manuel, de 35.\n\nSus hijos eran Juan, de 3 años, Francisco, de 1, y Baltasar, de 3 meses. También vivía allí una criada, Beatriz, de 21.\n\nEn otra casa de Hermigua vivía Francisca Manuel, viuda, de 52 años. Seguramente era la madre de María.\n\nLas edades de estos censos son aproximadas."
+     "texto": "Resumen, con nuestras palabras:\n\nEn casa de los Roldán vivían Sebastián, de 32 años, y su mujer María Manuel, de 35.\n\nSus hijos eran Juan, de 3 años, Francisco, de 1, y Baltasar, de 3 meses. También vivía allí una criada, Beatriz, de 21.\n\nEn otra casa de Hermigua vivía Francisca Manuel, viuda, de 52 años. Seguramente era la madre de María.\n\nEn San Sebastián vivía el capitán Melchor Peraza, corregidor de la isla, de 34 años, con su mujer Sebastiana Fernández, de 32. Tenían tres hijos: María, de 12 años, Andrés, de 6, y Magdalena, de 4.\n\nLas edades de estos censos son aproximadas."
     }
    ]
   },
@@ -5098,7 +5346,7 @@ window.FAMILIA = {
    {
     "titulo": "Antecedentes sobre las familias gomeras",
     "autor": "Luis Fernández Pérez, Revista de Historia, 1928",
-    "dio": "Los Roldán de La Gomera, desde 1674. Confirma a dieciséis personas.",
+    "dio": "Los Roldán de La Gomera, desde 1674, y los padres de varios de ellos.",
     "claves": [
      "estudio1928"
     ],
@@ -5109,7 +5357,7 @@ window.FAMILIA = {
    {
     "titulo": "Padrones de La Gomera de 1680",
     "autor": "Copia de José Antonio Cebrián Latasa",
-    "dio": "La casa de {{sebastian-roldan-arvelo|Sebastián Roldán}} y {{maria-manuel|María Manuel}} en Hermigua, con las edades de todos.",
+    "dio": "La casa de {{sebastian-roldan-arvelo|Sebastián Roldán}} y {{maria-manuel|María Manuel}} en Hermigua, y la de {{melchor-peraza|Melchor Peraza}} en San Sebastián, con las edades de todos.",
     "claves": [
      "padron1680"
     ],
